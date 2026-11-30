@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026113009
+抓取时间: 2026113020
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
-- What could move stocks this week, from chips to checkout lines
-- Microchip Technology to spin off, list data center-focused unit
-- Hassett says AI companies are nothing like 2000's dot-coms
-- Microchip Technology to spin off, list data center-focused unit
-- Hassett says AI companies are nothing like 2000's dot-coms
-- Top earners are outrunning Social Security's tax cap. The trust fund pays.
-- Democrats to target tax loophole beloved by US tech billionaires
-- Black Friday 2026 sales up despite slower foot traffic
+- U.S. markets open in 2h 30m
+- Stocks rise as stocks look to build on last week's gains
 - 3 reasons investors will want to take another look at Nvidia stock
-- Bond traders turn to the jobs report for Fed rate-hike clues
-- Marty Zweig's two famous stock rules are set to collide
+- Jensen Huang's comeback tour takes him to a hostile Congress
+- 3 reasons investors will want to take another look at Nvidia stock
+- Will Texas Democrats stop Elon Musk's building boom?
+- Jensen Huang's comeback tour takes him to a hostile Congress
+- Microchip Technology to spin off, list data center-focused unit
+- Oil gains but heads for first monthly loss since June on Middle East exports
+- Dollar hovers near 20-month high on AI rally, hawkish Fed bets
+- Gold advances as risk appetite recovers ahead of US jobs data
+- China's factory activity extends decline as slowdown spreads
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
-- Your Money
-- How to snag cheaper flights while your cash earns interest
-- Some people will get two SSI payments this December
-- Mortgage rate predictions for the next 5 years
-- Paying $139 for Prime? These 6 hidden perks get you more value
+- Tech & AI
+- Giant AI stock listings undercut key source of support for US stocks
+- Amazon challenges Microsoft with document, spreadsheet Apps
+- ASML's 2028 sales face 10% cut under Match Act: JPMorgan
+- Samsung prepares first humanoid robot reveal for CES in January
 - Popular
-- Tech drives a nearly 6% jump in Black Friday spending
-- SEC plans to mandate use of 'super intelligence' term: Trump
+- Holiday shipping deadlines and UPS, FedEx rate hikes
+- Dollar's winning streak faces a traditional December challenge
 
 ## Benzinga (EN)
 
@@ -37,32 +37,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting
+- Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up
 - Politics
-- Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid
-- Society
-- Hackers have AI, but does Hong Kong’s privacy law have teeth?
-- Diplomacy
-- Will China lose a key European backer as Spain swings to the right?
+- Taipei plans a key dialogue with Shanghai but uncertainties remain on both sides
+- Policy
+- As gold’s strategic appeal grows, China’s SOEs look deeper into Africa
+- Education
+- Hong Kong unveils merger incentives for well-established schools
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Top analysts unpack the unprecedented great-power summit, weighing who benefited and what comes next in the new multipolar reality.
-- Pedro Sanchez concedes after centre-right People’s Party tops vote, with leader Alberto Nunez Feijoo expected to form coalition government.
-- Tech War
-- China Telecom trains AI model on Huawei chips as US tightens export curbs
-- Chinese telecoms giant says its latest AI model was trained using Huawei’s Ascend chips, as Beijing’s self-reliance drive gains urgency.
-- Hong Kong
-- Cancer survivor Tong battles nerves, angry seas in Hong Kong dragon sailing finale
-- The 41-year-old, who was diagnosed in 2013, became a cancer patient advocate and has ‘been afraid of nothing’ since regaining her health.
-- ‘Filled with excitement and gratitude’: Hong Kong astronaut returns to Earth
-- Lai Ka-ying returns to Earth at 5.22am on Monday, with source saying she will need three to six months of recovery before returning to Hong Kong.
+- JPMorgan estimates locally made chips could meet 80 per cent of domestic AI infrastructure demand by 2028.
+- Proposals include flexible campus use and transfer of remaining government subsidies from closing schools to merged institutions.
+- China Economy
+- How will EU anti-dumping probe into sustainable aviation fuel affect China?
+- Analysts say Chinese suppliers have met most of European demand this year for SAF, a low-carbon alternative made from feedstock.
+- Competition for China’s civil service exam fiercer as authorities cut 2,400 jobs
+- A total of 2.7 million hopefuls sat the guokao, with 76 applicants competing for each position in a coveted sector offering fewer openings.
+- Military
+- China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show
+- Chief designer says single-seat J-10CE, which made its combat debut in India-Pakistan conflict, has at least two decades of life left.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 中东地缘风险升温油价连日回升，三桶油止跌可再吼？
-- 发改委：成品油价格 今起再下调
-- 感恩节食材成本飙 美零售商仍推促销大餐
-- 百万卫星谷算力，太空三峡筑电网
+- 美团第三季扭亏为盈兼收入胜预期,大行看法分歧可再吼?
+- 东风着陆场就绪 迎黎家盈等3航天员
+- 美黑五网购额破千亿 增11%胜预期
+- “国家队”奉召出征，“少年股神”豪赌奇点
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -71,9 +71,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22694.77+467.89(+2.11%)
+- 恒生指数22902.43+207.66(+0.92%)
                     etnet.com.hk@copyright
-- 国企指数7644.18+150.84(+2.01%)
+- 国企指数7708.72+64.54(+0.84%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,33 +84,35 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | SpaceX否認伊朗軍方曾使用星鏈；SpaceX和特斯拉接近合併，目前重點敲定換股比例；波蘭與Palantir簽署3億美元防務AI協議；英偉達GTC大會、亞馬遜AWS技術大會今日開幕
-- 爆倉的「AI股神」寫了一封167頁的長信：信仰不變，向天再借一年
-- 胡塞武裝遞交停火倡議，巴基斯坦派兵增援沙特，也門局勢出現新變量！
-- 一週前瞻 | 非農牽動加息預期！黃仁勳國會作證外加GTC大會，英偉達迎關鍵考驗；特斯拉股東大會來襲
-- 新華時評｜穩市場才能更好穩預期強信心
-- 左右AI交易！國會聽證會和英偉達GTC大會在「同一天」，黃仁勳下週如何亮相？
-- 國常會定調資本市場，罕見多個「破例」，券商最新解讀
-- 「馬斯克帝國」成型！特斯拉與SpaceX接近年底前合併，細節逐步流出
+- 左右AI交易！國會聽證會和英偉達GTC大會在「同一天」，黃仁勳本週如何亮相？
+- 一圖前瞻 | 邁威爾科技2027財年Q3業績12月1日盤後揭曉！1150億併購豪賭引發股價劇震後，AI數據中心增長能否再超預期？
+- 中東供應恢復、全球過剩預期升溫，油價或迎六月以來首個月度下跌
+- 大摩Wilson：投資者對聯儲局加息擔憂過頭了，應立即抄底美股
+- 當AI交易出現裂縫，本週軟件股業績將回答一個最急切的問題：投出去的錢到底變成了多少收入
+- 騰訊發佈AI原生語音助手Chatterfly，口述內容結合場景整理成稿
+- 瑞銀看漲白銀至65美元：一旦聯儲局暫停加息，買家將重新入場
+- 閃迪異動期權指南：盤前股價大漲，DRAM供應緊張預期提振市場情緒
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 加力發揮「國家隊」穩市作用 券商首席解讀「如何更有效出手」
-- 伊朗被曝利用星鏈支持襲擊美軍！馬斯克旗下SpaceX強硬否認
-- 美銀「撕報告」後總結：「基本面」還重要嗎？敘事爲先！
-- 韓國股市劇烈震盪，救市基金規模或翻倍至20萬億韓元
-- 野村下調英偉達Rubin今年出貨預期19%，SpaceX撐起明年增長
-- 價格跌超70%之後，白銀供應轉向過剩？摩根大通最新研判
-- 美股抄底力量消失了？散戶11月個股淨賣出創疫情以來最差紀錄
-- 新勢力「全能」出擊：蔚來三品牌同台，小鵬IRON上崗
-- 美國「黑五」購物節線上消費創紀錄 實體店客流卻出現降溫
-- 高盛交易員：市場等着「沃什救市」
+- 北水加倉港股近53億港元，中芯國際、華虹宏力、小米集團分別獲淨買入超13億、11億、8億港元；騰訊控股遭淨賣出近4億港元
+- 文檔、表格、幻燈片三線出擊! 亞馬遜攜Quick直攻微軟Office，企業軟件市場要變天?
+- 期權收租｜特朗普再挺英偉達並預告兩款新晶片，NVDA止跌企穩，高波動下收租機會浮現？
+- 美銀稱抄底良機已至？金融「極端壓力」警報觸發：歷史16次有15次指向市場底部
+- 英偉達於200週均線開啟反彈，能否企穩？
+- 收市速睇 | 三大指數齊漲，科指漲0.93%；物理AI、AI硬件股表現亮眼，凱樂士科技飆漲72%，兆易創新漲近15%，長飛光纖光纜漲超13%
+- 特斯拉再度觸及通道上沿，向上突破還是回落？短線關注這些關鍵點位
+- QQQ單日升2.69%，能否重回上升通道？接下來這些點位值得關注
+- 關稅與能源通脹難解，辜朝明：聯儲局加息路徑或「更慢但更長」
+- 創新藥概念股午後漲幅擴大，行業商業化進程加速，機構指看好板塊後續超跌反彈潛力
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 伊朗/中东: 经济通 (繁中), 富途资讯 (繁中)
-- 油价/霍尔木兹: 经济通 (繁中)
-- 就业数据: Yahoo Finance (EN)
+- 油价/霍尔木兹: Yahoo Finance (EN), SCMP (EN/中)
+- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
+- 黄金/大宗: Yahoo Finance (EN), SCMP (EN/中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 伊朗/中东: SCMP (EN/中)
+- 美国关税: 富途资讯 (繁中)
 - 美联储: Yahoo Finance (EN)
-- 中国/欧盟: SCMP (EN/中)
-- 中国政策/两会: 经济通 (繁中)
+- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
