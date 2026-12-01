@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026113020
+抓取时间: 2026120109
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Stocks rise as stocks look to build on last week's gains
-- 3 reasons investors will want to take another look at Nvidia stock
-- Jensen Huang's comeback tour takes him to a hostile Congress
-- 3 reasons investors will want to take another look at Nvidia stock
-- Will Texas Democrats stop Elon Musk's building boom?
-- Jensen Huang's comeback tour takes him to a hostile Congress
-- Microchip Technology to spin off, list data center-focused unit
-- Oil gains but heads for first monthly loss since June on Middle East exports
-- Dollar hovers near 20-month high on AI rally, hawkish Fed bets
-- Gold advances as risk appetite recovers ahead of US jobs data
-- China's factory activity extends decline as slowdown spreads
+- U.S. markets closed
+- Stocks rally to cap volatile month, Anthropic stock surges as AI trade reignites
+- Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
+- The CEO behind Dunkin', Arby's, and Buffalo Wild Wings is walking away from his restaurant empire
+- Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
+- The CEO behind Dunkin', Arby's, and Buffalo Wild Wings is walking away from his restaurant empire
+- Nvidia and partners plan to install over 200,000 GPUs in Israel by 2030
+- Google stock jumps amid plan to make Search a 'personal knowledge agent'
+- US spent $235M paying Energy Department staff now to work
+- The Strategic Petroleum Reserve is on the cusp of a significant symbolic milestone
+- Dell asks parents to claim their kids' Trump Accounts — 90% haven't
+- Bank that made $10B from SVB collapse just bought another failed lender
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Giant AI stock listings undercut key source of support for US stocks
-- Amazon challenges Microsoft with document, spreadsheet Apps
-- ASML's 2028 sales face 10% cut under Match Act: JPMorgan
-- Samsung prepares first humanoid robot reveal for CES in January
+- Google-tied prepaid energy deal cut by $1B after delay
+- Allstate’s tech outage enters second week as some systems come back online
+- Deutsche Bank: 3 warning signs on AI stocks are flashing red
+- Tesla and SpaceX stocks climb as merger talks swirl
 - Popular
-- Holiday shipping deadlines and UPS, FedEx rate hikes
-- Dollar's winning streak faces a traditional December challenge
+- AI financial scams are getting harder to spot. Here's how to protect yourself.
+- Cathie Wood's costly Nvidia exit holds a lesson for your retirement
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up
-- Politics
-- Taipei plans a key dialogue with Shanghai but uncertainties remain on both sides
-- Policy
-- As gold’s strategic appeal grows, China’s SOEs look deeper into Africa
-- Education
-- Hong Kong unveils merger incentives for well-established schools
+- In Focus | After Nvidia’s crisis, how high will the US chip wall against China go?
+- Diplomacy
+- Trump administration warns China could punish firms for complying with US laws
+- Society
+- SMEs fear cost of Hong Kong’s proposed data breach reporting rules
+- China
+- ‘Is it because I am a Chinese woman?’: flier questions removal from first class
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- JPMorgan estimates locally made chips could meet 80 per cent of domestic AI infrastructure demand by 2028.
-- Proposals include flexible campus use and transfer of remaining government subsidies from closing schools to merged institutions.
-- China Economy
-- How will EU anti-dumping probe into sustainable aviation fuel affect China?
-- Analysts say Chinese suppliers have met most of European demand this year for SAF, a low-carbon alternative made from feedstock.
-- Competition for China’s civil service exam fiercer as authorities cut 2,400 jobs
-- A total of 2.7 million hopefuls sat the guokao, with 76 applicants competing for each position in a coveted sector offering fewer openings.
-- Military
-- China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show
-- Chief designer says single-seat J-10CE, which made its combat debut in India-Pakistan conflict, has at least two decades of life left.
+- After Nvidia’s turmoil and the Democrats’ midterm sweep, analysts say the Biden-era ‘small yard, high fence’ strategy may be poised for a return.
+- Woman claims incident occurred as another seat in first-class cabin was broken and no other passengers in the section were asked to move.
+- North Korean leader Kim Jong-un departs for China visit, Pyongyang says
+- It will be the second time Kim has crossed the border this year after a one-day trip in October over new bridge linking the countries.
+- Lame-duck US Congress races to pass China-related laws before Democrat takeover
+- Lawmakers need to pass a defence funding bill before the end of the year and are trying to add controls on chip exports to the legislation.
+- China Business
+- Is Hong Kong the answer to China-US biotech ‘regulatory rivalry’?
+- Industry experts debate the city’s role as both Beijing and Washington weigh tighter controls.
+- Business
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -84,35 +84,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 左右AI交易！國會聽證會和英偉達GTC大會在「同一天」，黃仁勳本週如何亮相？
-- 一圖前瞻 | 邁威爾科技2027財年Q3業績12月1日盤後揭曉！1150億併購豪賭引發股價劇震後，AI數據中心增長能否再超預期？
-- 中東供應恢復、全球過剩預期升溫，油價或迎六月以來首個月度下跌
-- 大摩Wilson：投資者對聯儲局加息擔憂過頭了，應立即抄底美股
-- 當AI交易出現裂縫，本週軟件股業績將回答一個最急切的問題：投出去的錢到底變成了多少收入
-- 騰訊發佈AI原生語音助手Chatterfly，口述內容結合場景整理成稿
-- 瑞銀看漲白銀至65美元：一旦聯儲局暫停加息，買家將重新入場
-- 閃迪異動期權指南：盤前股價大漲，DRAM供應緊張預期提振市場情緒
+- 富途早報 | 聯儲局鮑曼稱即將敲定巴塞爾協議方案；Anthropic推遲新模型發佈，亞馬遜和微軟雲服務將納入歐盟DMA監管；黃仁勳今日接受衆議院閉門問詢，聽證會範圍縮小；MRVL、CRDO今日盤後業績
+- 傑富瑞官宣谷歌「模型競賽領先」：Gemini 4 Neon上架、雲收入單季翻倍，400美元目標價跟上
+- 特朗普踩剎車，以色列襲伊朗計劃擱淺
+- 一圖前瞻 | 邁威爾科技Q3業績今日盤後揭曉！1150億併購豪賭引發股價劇震後，AI數據中心增長能否再超預期？
+- AI時代爭奪優質內容 蘋果攜20多家新聞出版商升級Siri
+- AI能力逼近密碼學紅線，OpenAI與Anthropic劃出安全邊界
+- 1個月來第一次周度淨買入！高盛稱對沖基金回歸美股
+- 反彈而非反轉，貴金屬抄底需謹慎
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 北水加倉港股近53億港元，中芯國際、華虹宏力、小米集團分別獲淨買入超13億、11億、8億港元；騰訊控股遭淨賣出近4億港元
-- 文檔、表格、幻燈片三線出擊! 亞馬遜攜Quick直攻微軟Office，企業軟件市場要變天?
-- 期權收租｜特朗普再挺英偉達並預告兩款新晶片，NVDA止跌企穩，高波動下收租機會浮現？
-- 美銀稱抄底良機已至？金融「極端壓力」警報觸發：歷史16次有15次指向市場底部
-- 英偉達於200週均線開啟反彈，能否企穩？
-- 收市速睇 | 三大指數齊漲，科指漲0.93%；物理AI、AI硬件股表現亮眼，凱樂士科技飆漲72%，兆易創新漲近15%，長飛光纖光纜漲超13%
-- 特斯拉再度觸及通道上沿，向上突破還是回落？短線關注這些關鍵點位
-- QQQ單日升2.69%，能否重回上升通道？接下來這些點位值得關注
-- 關稅與能源通脹難解，辜朝明：聯儲局加息路徑或「更慢但更長」
-- 創新藥概念股午後漲幅擴大，行業商業化進程加速，機構指看好板塊後續超跌反彈潛力
+- 若SpaceX與特斯拉合併，贏家將是馬斯克，而非投資者
+- MSCI中國指數，調整生效
+- 中金2027年度展望 | 生物醫藥：創新藥械依舊主線，重點關注全球商業化落地
+- Bloom Energy暴漲！SpaceX擬採用其燃料電池，總容量達4.3吉瓦
+- 美股收盤 | Anthropic大漲16%！股指齊漲，標普納指月線兩連跌；網安股PANW大漲10%，CRWD漲超8%；比特幣11月累跌24%，黃金衝高轉跌
+- 高盛：量化2850億美元拋售近尾聲，美股或迎年末反彈
+- IMF估算人工智能循環融資規模已超1萬億美元，約三分之二由債務支撐
+- 成交額TOP20｜Anthropic無懼模型延期漲近16%創收新高；英偉達或改組董事會，在以色列部署20萬顆芯片；SpaceX採用BE供電系統；谷歌大漲7%
+- Anthropic將宣佈破解抗量子加密算法，密碼學家稱比特幣不受影響
+- 英偉達宣佈在以色列建設AI基礎設施，2030年前部署逾20萬顆芯片
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 油价/霍尔木兹: Yahoo Finance (EN), SCMP (EN/中)
-- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
-- 黄金/大宗: Yahoo Finance (EN), SCMP (EN/中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 伊朗/中东: SCMP (EN/中)
-- 美国关税: 富途资讯 (繁中)
-- 美联储: Yahoo Finance (EN)
-- 中国政策/两会: 富途资讯 (繁中)
+- 伊朗/中东: 富途资讯 (繁中)
+- 美国关税: SCMP (EN/中)
+- 油价/霍尔木兹: SCMP (EN/中)
 
 --- 粘贴结束 ---
