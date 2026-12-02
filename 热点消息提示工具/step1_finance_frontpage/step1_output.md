@@ -3,49 +3,45 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets open in 2h 31m | Nvidia debuts orbital AI servers for space data centers | Stocks edge higher as AI trade steadies | Palantir bears are winning in 2026. One Wall Street analyst isn't buying it | Stocks edge higher as AI trade steadies | Palantir bears are winning in 2026. One Wall Street analyst isn't buying it | Nvidia reportedly considering 'sweeping changes' to its board | Gold Reserve asks US court to reopen Citgo auction to new bids
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Anthropic stock holds gains after stunning rally | Nvidia's Jensen Huang rally can't hide the AI trade's downward bias
+  - 头版/首屏: U.S. markets closed | Legendary investor Warren Buffett dies at age 96 | Kindness 'compounds': Read Warren Buffett's final Thanksgiving letter | Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' | Kindness 'compounds': Read Warren Buffett's final Thanksgiving letter | Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' | Lutnick 'no longer willing to appear' before Congress in Nvidia hearings | Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Marvell stock tumbles as Q3 results narrowly top estimates | Microsoft CEO Satya Nadella offers condolences to Buffetts family, friends
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | China solicits views on countering EU carbon levy ahead of March talks | Tech War | Despite US scrutiny, China pours billions into optical chips for AI data centres | Markets | Hong Kong stocks face bumpy start to 2027 before gains speed up, Goldman says | China Economy | How Spain’s right-wing shift will – and will not – reshape Chinese investment
-  - 其他: China has long criticised CBAM, which makes it more expensive for trade partners with higher levels of emissions, as a tariff barrier. | Chinese embassy in Madrid expects no major change on investment, source says. But SAIC’s Ferrol plant, Huawei will test the new government. | Military | Taiwan’s new F-16 fighters at risk because of delays in building shelters | Legislative watchdog says key facilities needed to house the planes will not be ready for another two years.
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | In Focus | Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags | Diplomacy | Snubbing Trump, courting Xi: how Kim’s Beijing visit is shaped by Asian security | Society | Data of millions of Hongkongers on dark web amid surge in breaches, experts warn | United States & Canada | Warren Buffett, legendary investor and billionaire philanthropist, dies at 96
+  - 其他: Despite Beijing and Ottawa’s favourable trade deal, Chinese carmakers say limited import permits, certification rules are impeding expansion. | Berkshire Hathaway’s ‘Oracle of Omaha’ became one of the world’s richest people, but gave away much of his wealth to charity. | FBI accuses Chinese citizen of gathering critical intel in US | Di Jin was reportedly instructed to use a Beijing-based think tank as cover for her information-gathering activities. | Trump touts US space tests after report of Chinese anti-satellite weapon
 
 - **经济通 (繁中)** ✓
-  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 美团第三季扭亏为盈兼收入胜预期,大行看法分歧可再吼? | 神23着陆 中巴联合实验蓝藻首批样本返回 | 2027油组产量产能 OPEC+延后决定 | “国家队”奉召出征，“少年股神”豪赌奇点 | 指数环球商品外汇 | 国金观点 | 港股大市分析
-  - 其他: 恒生指数22758.09-144.34(-0.63%)
-                    etnet.com.hk@copyright | 国企指数7661.71-47.01(-0.61%)
+  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 传Anthropic11月经常性收入胜预期，智谱可否再吼？ | 神23着陆 中巴联合实验蓝藻首批样本返回 | 2027油组产量产能 OPEC+延后决定 | Anthropic“不嫌事大”，港银“换锁”更显硬仗 | 指数环球商品外汇 | 国金观点 | 港股大市分析
+  - 其他: 恒生指数22800.89-101.54(-0.44%)
+                    etnet.com.hk@copyright | 国企指数7676.59-32.13(-0.42%)
                     etnet.com.hk@copyright | 理财/管理 | 时尚艺术 | 健康人生
 
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 報道：特朗普考慮讓美國政府入股英偉達 | 苦等接電的AI數據中心迎政策曙光! 美國能源許可改革闖關衆議院，跨州輸電網擴建有望提速 | GTC大會重磅佈局：英偉達連發15篇公告，加碼AI推理、太空算力與美國本土製造...... | 高盛援引調研機構：明年底NAND均價或跌20%—25% DRAM漲勢料放緩 | 機會速遞 | 谷歌多重利好共振！AI時代的「平台之王」正在歸來？ | 存儲芯片股強勁反彈！華爾街駁斥「超級週期見頂論」，晨星警告2028年後價格或暴跌75% | 蔚來：2026年Q3營收同比增長55.8%，經調整淨利潤8.38億元 | 英偉達及合作伙伴計劃在美國生產最高5000億美元AI基礎設施
-  - 其他: 機會速遞 | SpaceX擬採用4.3吉瓦燃料電池！Bloom Energy大漲18%，超級項目能否兌現盈利？ | Strategy(MSTR.US)異動期權指南：盤前明顯走強，加密資產股同步回暖 | 北水加倉港股13億港元，淨買入康方生物近5億港元，淨賣出中芯國際超9億港元 | 明年AI贏家大洗牌？經歷10月暴跌後，大摩重構量化選股策略 | 收市速睇 | 三大指數齊跌，科指跌2.31%；科網、半導體股走弱，美團、中芯國際跌超4%；康方生物大漲近31%
+  - 头版/首屏: 富途早報 | 特朗普稱美不再尋求與伊達成協議；「股神」巴菲特逝世，享年96歲；英偉達GTC大會發布多項AI領域進展、特朗普考慮讓美國政府入股；邁威爾科技、Credo Technology績後下跌；賽富時、Snowflake盤後發業績 | 一代傳奇落幕！巴菲特去世享年96歲，執掌伯克希爾60年複合年回報近20% | GTC大會重磅佈局：英偉達連發15篇公告，加碼AI推理、太空算力與美國本土製造...... | 邁威爾科技Q3財季營收創歷史新高，數據中心業務增長75%，Q4指引低於分析師最高預期 | 加息聲浪中反向下注：交易員大額期權押注聯儲局最早2027年底減息 | 日元跌破160關口、創7月以來新低，日本匯市干預警報再度拉響 | 機會速遞 | 谷歌多重利好共振！AI時代的「平台之王」正在歸來？
+  - 其他: 「股神」巴菲特逝世，享年96歲 | 機會速遞 | SpaceX擬採用4.3吉瓦燃料電池！Bloom Energy大漲18%，超級項目能否兌現盈利？ | 美股收盤 | 納指、標普500指數三連漲，道指日線六連漲；AI交易持續回暖，AMD漲超8%，英特爾漲超5%；美債收益率重返5%，地緣風險推升油價近5% | Cerebras「化敵爲友」、聯手英偉達加速AI智能體推理，股價大漲17% | 成交額TOP20｜5000億！英偉達攜供應鏈加碼AI基建，存儲鏈爆發美光漲近6%；BE再度拉升18%；谷歌推出開放模型CellGemma
 
 ## 二、跨站主题（多站出现 = 更重要）
 
 - **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
-- **油价/能源/霍尔木兹** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
-- **黄金/大宗商品** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
 - **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
-- **伊朗/中东局势** — 出现于: SCMP (EN/中) (1 站)
 - **美国关税（15%等）** — 出现于: SCMP (EN/中) (1 站)
-- **加密货币** — 出现于: Yahoo Finance (EN) (1 站)
-- **就业/经济数据** — 出现于: SCMP (EN/中) (1 站)
+- **美联储/利率** — 出现于: Yahoo Finance (EN) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
 - 科技股/个股（3 站）
-- 油价/能源（2 站）
-- 黄金/大宗商品（2 站）
 - 中国/欧盟（2 站）
-- 伊朗/中东局势（1 站）
 - 关税/贸易政策（1 站）
-- 加密货币（1 站）
-- 就业/经济数据（1 站）
-- 美联储/利率（0 站）
+- 美联储/利率（1 站）
+- 伊朗/中东局势（0 站）
+- 油价/能源（0 站）
+- 加密货币（0 站）
+- 就业/经济数据（0 站）
+- 黄金/大宗商品（0 站）
 - 中国政策（0 站）
