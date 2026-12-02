@@ -3,45 +3,43 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets closed | Legendary investor Warren Buffett dies at age 96 | Kindness 'compounds': Read Warren Buffett's final Thanksgiving letter | Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' | Kindness 'compounds': Read Warren Buffett's final Thanksgiving letter | Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' | Lutnick 'no longer willing to appear' before Congress in Nvidia hearings | Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Marvell stock tumbles as Q3 results narrowly top estimates | Microsoft CEO Satya Nadella offers condolences to Buffetts family, friends
+  - 头版/首屏: U.S. markets open in 2h 30m | Legendary investor Warren Buffett dies at age 96 | Jensen Huang thinks he doesn't need a successor. Warren Buffett knew better | Kindness 'compounds': Read Warren Buffett's final Thanksgiving letter | Jensen Huang thinks he doesn't need a successor. Warren Buffett knew better | Kindness 'compounds': Read Warren Buffett's final Thanksgiving letter | Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' | Huang argues chip sales to China will help the US. Not everyone agrees.
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Jensen Huang: Nvidia AI chips were diverted to China | 'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | In Focus | Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags | Diplomacy | Snubbing Trump, courting Xi: how Kim’s Beijing visit is shaped by Asian security | Society | Data of millions of Hongkongers on dark web amid surge in breaches, experts warn | United States & Canada | Warren Buffett, legendary investor and billionaire philanthropist, dies at 96
-  - 其他: Despite Beijing and Ottawa’s favourable trade deal, Chinese carmakers say limited import permits, certification rules are impeding expansion. | Berkshire Hathaway’s ‘Oracle of Omaha’ became one of the world’s richest people, but gave away much of his wealth to charity. | FBI accuses Chinese citizen of gathering critical intel in US | Di Jin was reportedly instructed to use a Beijing-based think tank as cover for her information-gathering activities. | Trump touts US space tests after report of Chinese anti-satellite weapon
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Sino-Russian nuclear project in China nears top global rank as unit goes online | Diplomacy | Kim’s Beijing entourage signals economy and geopolitics top Pyongyang’s agenda | Tech Trends | As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips | Health & Environment | Hong Kong to study legislation enforcing mainland courier packaging standards
+  - 其他: Tianwan’s total installed capacity will exceed 9GW once eighth unit, which completed tests last week, commences operation. | Green group says proposal will fill regulatory gaps and further reduce packaging waste. | China accuses Britain of failing to protect London embassy in stun baton row | The dispute adds fresh friction to ties following the UK government’s approval of China’s long-delayed mega embassy. | China Economy
 
 - **经济通 (繁中)** ✓
-  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 传Anthropic11月经常性收入胜预期，智谱可否再吼？ | 神23着陆 中巴联合实验蓝藻首批样本返回 | 2027油组产量产能 OPEC+延后决定 | Anthropic“不嫌事大”，港银“换锁”更显硬仗 | 指数环球商品外汇 | 国金观点 | 港股大市分析
-  - 其他: 恒生指数22800.89-101.54(-0.44%)
-                    etnet.com.hk@copyright | 国企指数7676.59-32.13(-0.42%)
+  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 蔚来第三季亏损大幅收窄，股价插近一成可否博反弹？ | “中餐”申遗成功 中国46项非遗冠全球 | 加国政府网络 疑遭黑客利用AI攻击 | 毕生败笔因斗气,21岁仍社恐,股神反差人生与十大箴言 | 指数环球商品外汇 | 国金观点 | 港股大市分析
+  - 其他: 恒生指数22663.35-137.54(-0.60%)
+                    etnet.com.hk@copyright | 国企指数7605.91-70.68(-0.92%)
                     etnet.com.hk@copyright | 理财/管理 | 时尚艺术 | 健康人生
 
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 富途早報 | 特朗普稱美不再尋求與伊達成協議；「股神」巴菲特逝世，享年96歲；英偉達GTC大會發布多項AI領域進展、特朗普考慮讓美國政府入股；邁威爾科技、Credo Technology績後下跌；賽富時、Snowflake盤後發業績 | 一代傳奇落幕！巴菲特去世享年96歲，執掌伯克希爾60年複合年回報近20% | GTC大會重磅佈局：英偉達連發15篇公告，加碼AI推理、太空算力與美國本土製造...... | 邁威爾科技Q3財季營收創歷史新高，數據中心業務增長75%，Q4指引低於分析師最高預期 | 加息聲浪中反向下注：交易員大額期權押注聯儲局最早2027年底減息 | 日元跌破160關口、創7月以來新低，日本匯市干預警報再度拉響 | 機會速遞 | 谷歌多重利好共振！AI時代的「平台之王」正在歸來？
-  - 其他: 「股神」巴菲特逝世，享年96歲 | 機會速遞 | SpaceX擬採用4.3吉瓦燃料電池！Bloom Energy大漲18%，超級項目能否兌現盈利？ | 美股收盤 | 納指、標普500指數三連漲，道指日線六連漲；AI交易持續回暖，AMD漲超8%，英特爾漲超5%；美債收益率重返5%，地緣風險推升油價近5% | Cerebras「化敵爲友」、聯手英偉達加速AI智能體推理，股價大漲17% | 成交額TOP20｜5000億！英偉達攜供應鏈加碼AI基建，存儲鏈爆發美光漲近6%；BE再度拉升18%；谷歌推出開放模型CellGemma
+  - 头版/首屏: 黃仁勳12小時馬拉松聽證會：認婚外情但否認泄密，頻稱「記不清」，被指「蓄意無視」 | 對沖基金倉位降至極低水平，AI交易反而不擁擠了？ | 10年期美債收益率重返5%! 「快錢」化身「影子交易商」，美債劇烈波動期才剛開始? | 馬斯克談超級智能：數字智能終將遠超人類，但人類仍是文明的「兜底」 | 美股「聖誕行情」恐難一帆風順！機構忙着鎖定年度收益，不敢貿然追漲 | 鎧俠CEO：NAND「從商品化到定製化」，長協「設置價格下限」，追求利潤而非市場份額 | 北水掃貨港股超75億港元，淨買入長飛光纖光纜超6億港元，加倉中芯國際超5億港元；淨賣出騰訊控股逾2億港元 | 249:176，美國一項重磅法案剛剛闖關成功，AI的「電力賬」要重新算了
+  - 其他: 英偉達華盛頓GTC奏響「AI商業化狂想曲」! Rubin月出貨逾千櫃 智能體加速滲透 物理AI拉開生產率變革序幕 | Salesforce業績期權指南：AI智能體商業化能否帶動增長，扭轉股價弱勢？ | 期權收租｜攜手英偉達發力AI推理，Cerebras Systems單日漲超17% | 收市速睇 | 三大指數齊跌，科指跌1.3%；新能源車、科網股下行，蔚來跌超8%，小米跌近3%，京東跌近2%；光通信股長飛光纖光纜漲近6% | 美股存儲板塊跌落神壇 超低估值是抄底機會還是週期陷阱？
 
 ## 二、跨站主题（多站出现 = 更重要）
 
-- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
+- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中) (4 站)
 - **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
-- **美国关税（15%等）** — 出现于: SCMP (EN/中) (1 站)
-- **美联储/利率** — 出现于: Yahoo Finance (EN) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
-- 科技股/个股（3 站）
+- 科技股/个股（4 站）
 - 中国/欧盟（2 站）
-- 关税/贸易政策（1 站）
-- 美联储/利率（1 站）
 - 伊朗/中东局势（0 站）
+- 关税/贸易政策（0 站）
 - 油价/能源（0 站）
 - 加密货币（0 站）
 - 就业/经济数据（0 站）
 - 黄金/大宗商品（0 站）
+- 美联储/利率（0 站）
 - 中国政策（0 站）
