@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026120320
+抓取时间: 2026120409
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 31m
-- Stocks fall before Nvidia CEO hearing
-- Elon Musk just perfectly explained why bitcoin prices have plunged
-- Novo's major FDA win could make the Ozempic pill bigger
-- Elon Musk just perfectly explained why bitcoin prices have plunged
-- Novo's major FDA win could make the Ozempic pill bigger
-- Amazon to buy 120 Blue Origin launches for satellites
-- Goldman Sachs is seeing the first signs of AI taking American jobs
-- NSA's chilling warning sends cybersecurity stocks soaring
-- Companies announce more job cuts, but layoffs are still down from 2025
-- Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead
-- Nvidia is now cheaper than the company that makes Uncrustables
+- U.S. markets closed
+- Jensen Huang faces bruising questions in Nvidia chip smuggling testimony
+- Tesla leaves shareholders in the dark on potential SpaceX merger
+- Flock Safety cuts 28% of workforce, vows new safeguards amid public backlash
+- Tesla leaves shareholders in the dark on potential SpaceX merger
+- Flock Safety cuts 28% of workforce, vows new safeguards amid public backlash
+- Dow slips, S&P 500 and Nasdaq edge higher amid crypto crash, Huang hearing
+- Nvidia says CEO Huang's testimony shows commitment to 'promote national security'
+- Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks
+- Why an NSA encryption warning has investors fleeing crypto
+- Friday's jobs report is expected to show slow growth in labor market
+- Consumer Reports' best car brands: Subaru, BMW lead again and Tesla earns fifth
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Anthropic stock eyes an all-time high
-- AI shopping agents are fueling a holiday shopping boom
-- Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal
-- Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates
+- Waymo in talks for about $140 billion value in tender offer
+- Vibe-coding startups look to advertising for growth, but spam risks loom
+- Elon Musk is giving kids SpaceX shares. Here's how to get them.
+- Huang details calls with Trump and Vance
 - Popular
-- Macy's will cover postponed parade costs: CEO
-- 'Full retirement age' is out: Social Security's new terms, explained
+- How Buffett's $157B fortune will be split among his heirs
+- YouTube TV raises its base plan price by $7 a month
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- PBOC chief warns of global risks from debt-driven AI investment
-- Politics
-- China’s Communist Party takes aim at ‘ostrich-like’ officials over cover-ups
+- Shing-Tung Yau: my thoughts on AI and mathematics
 - Diplomacy
-- China declares Scarborough Shoal reefs ‘healthy and vigorous’ after survey
-- Wealth
-- Young Hongkongers need to save HK$1 million for ‘sense of security’: study
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- IMF official echoes concerns over mounting financial vulnerabilities, also flagging ‘herd behaviour’ among AI agents as a risk.
-- Young working adults in Hong Kong are saving far harder than the rest of the population, as they strive to gain a ‘sense of security’, study says.
-- Tech Trends
-- AI’s hunger for memory chips is making smartphones even pricier in 2027
-- AI demand is devouring memory chip supply, driving up handset prices and threatening to push 2027 global shipments below 1 billion, IDC says.
+- US senators grill Jensen Huang over security risks, his affairs
 - Military
-- Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass
-- New rules build on Communist Party’s fifth plenum and more than a decade of institutional tightening in the People’s Liberation Army.
-- How Modi paired women’s quotas with a map redraw in India to box in rivals
-- Bundling boundary redraws with women’s quotas gives Modi’s party an edge, yet job and price anger could still test the coalition by 2029.
+- Pentagon’s tougher China mineral rules risk disrupting US weapons supply
+- China vows to engage both US parties in Congress as chip curbs loom
+- Society
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- World-leading Fields medallist says AI could help crack the most complicated mathematical problems – but it will never replace humans.
+- Senior Chinese diplomat calls for better ties as US lawmakers push legislation targeting Beijing’s semiconductor and car industries.
+- Spirit of Hong Kong Awards: cancer survivor, Gaza-born nurse among winners
+- Unsung heroes recognised for their contributions to society at a ceremony organised by the South China Morning Post and Sino Group.
+- Science
+- Chinese firm launches commercial space station to test manufacturing in orbit
+- Linked spacecraft are carrying experiments from universities, research institutes and businesses, as AZSPACE looks to develop full outpost.
+- United States & Canada
+- Carney concedes Canada will miss climate targets, unveils investment-led plan
+- Meanwhile, the House of Commons passed a bill to fast-track key projects, like pipelines, in a push to make the country an energy superpower.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -84,32 +84,32 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 特斯拉股東大會前瞻：一場董事選舉的「墊場」，與一場萬億美元合併的「主戲」
-- OpenAI、Anthropic等八大科技巨頭聯合聲明稱「超級智能正在動搖現有密碼學，全網防禦必須立刻重構」
-- 全面追趕星鏈！亞馬遜向藍色起源加購120次發射任務，瞄準7000顆衛星網絡
-- AI破解加密算法？美政府警告比特幣私鑰或面臨風險
-- AI的「達摩克利斯之劍」高懸，加密體系轉向後量子密碼刻不容緩？
-- 北水加倉港股超12億港元，淨買入小米集團超4億港元；淨賣出華虹宏力超3億港元
-- 閃迪CEO：NAND現貨價下跌不代表需求，大客戶不走現貨、數據中心才是真正買家
-- SOXL處於下降通道上沿，能否突破扭轉趨勢？以下點位值得關注
+- 富途早報 | 今晚21:30公佈非農；美安全局發出加密警告，幣圈重挫，網安、量子計算概念大漲；黃仁勳出席參議院聽證會，特朗普稱沒查出問題就結束調查；特斯拉董事長稱不能保證與SpaceX達成合並
+- 極限拷問！黃仁勳3小時連答200餘問，都談了什麼？
+- 今晚11月非農數據會改寫聯儲局加息劇本嗎？新增就業預計回落至8.6萬人、失業率持穩於4.1%
+- 特斯拉股東支持馬斯克薪酬，董事會主席獲連任、稱不能保證與SpaceX達成合並
+- 特朗普稱沃什來電稱讚美國經濟與就業，頻繁溝通引聯儲局獨立性審視
+- 應對網絡安全風險，銀行要「砸大錢」
+- 加密暴跌、黃金暴漲！金價收復3700美元后，今晚21:30非農定方向
+- 避險資金瘋狂湧入！黃金再度大漲，金價中長期支撐邏輯未改
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 英偉達均線「死亡交叉」，短線哪些關鍵點位值得關注？
-- 期權收租｜數據中心營收同比暴增75%，邁威爾科技績後放量劇震、重返20日均線上方
-- 港交所發佈交易時段延長討論文件
-- 收市速睇 | 三大指數齊跌，科指跌0.64%；科網股走低，美團跌超2%；生物技術股上行，藥捷安康漲超23%，康方生物漲近11%；MINIMAX大漲超19%
-- 納指處於關鍵阻力位，能否突破短期下降趨勢？接下來重點關注這些點位
-- 暗盤情報 | 「中國工業具身智能機器人領軍者」微億智造現漲近87%，一手賺1047港元
-- AI基建投入再升級：Meta五年租用谷歌芯片，谷歌170億押注佐治亞州數據中心
-- AI攻破密碼、挖掘漏洞能力躍升，網絡安全有望成爲大模型落地新場景
-- 股價大漲超20%！MiniMax M4「未發先火」，3D生成能力據稱堪比一線
-- 報道：英偉達AI服務器發貨審核超8周，供應商要求買家最高預付100%貨款
+- 摩通預判2027年全球股市迎來1.35萬億美元供需缺口！機構補倉潮能否點燃AI牛市？
+- 加密貨幣要變“解密“貨幣? AI技術突破引發比特幣暴跌，量子、網安股飆升
+- 恒生科技指數成份股擴容下週一生效，向「互聯網科技+硬科技」並行格局切換
+- 美股收盤 | 「加密安全」恐慌席捲市場，量子計算、網安概念全線飆升，Quantum X爆拉108%，PANW漲逾14%；Anthropic再漲8%，股價續創新高；比特幣重挫，黃金漲近3%
+- Salesforce業績拖累美股軟件集體承壓，AI變現焦慮加劇
+- 量子加密取得突破，Quantum X收漲109%！藉助IBM、IonQ技術驗證抗量子攻擊方案
+- 美股回購創紀錄：科技巨頭收縮，銀行與能源加碼，AI資本開支改變企業現金分配格局
+- OpenAI、Anthropic技術突破觸發美國加密安全預警，但RSA-2048尚未失守，比特幣短線拉升
+- 成交額 TOP20｜AI加密預警引爆網安股，PANW飆14%，Strategy重挫15%；黃仁勳國會遭「拷問」，英偉達盤中一度轉漲；閃迪大漲12%領漲存儲股
+- SpaceX與特斯拉力爭聖誕節前敲定合併，極端估值落差引發「買貴」擔憂
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 美国关税: 富途资讯 (繁中)
+- 油价/霍尔木兹: Yahoo Finance (EN)
 - 加密货币: Yahoo Finance (EN)
 - 就业数据: Yahoo Finance (EN)
-- 黄金/大宗: Yahoo Finance (EN)
-- 中国政策/两会: SCMP (EN/中)
+- 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---

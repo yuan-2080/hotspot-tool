@@ -3,16 +3,16 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets open in 2h 31m | Stocks fall before Nvidia CEO hearing | Elon Musk just perfectly explained why bitcoin prices have plunged | Novo's major FDA win could make the Ozempic pill bigger | Elon Musk just perfectly explained why bitcoin prices have plunged | Novo's major FDA win could make the Ozempic pill bigger | Amazon to buy 120 Blue Origin launches for satellites | Goldman Sachs is seeing the first signs of AI taking American jobs
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Anthropic stock eyes an all-time high | AI shopping agents are fueling a holiday shopping boom
+  - 头版/首屏: U.S. markets closed | Jensen Huang faces bruising questions in Nvidia chip smuggling testimony | Tesla leaves shareholders in the dark on potential SpaceX merger | Flock Safety cuts 28% of workforce, vows new safeguards amid public backlash | Tesla leaves shareholders in the dark on potential SpaceX merger | Flock Safety cuts 28% of workforce, vows new safeguards amid public backlash | Dow slips, S&P 500 and Nasdaq edge higher amid crypto crash, Huang hearing | Nvidia says CEO Huang's testimony shows commitment to 'promote national security'
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Waymo in talks for about $140 billion value in tender offer | Vibe-coding startups look to advertising for growth, but spam risks loom
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | PBOC chief warns of global risks from debt-driven AI investment | Politics | China’s Communist Party takes aim at ‘ostrich-like’ officials over cover-ups | Diplomacy | China declares Scarborough Shoal reefs ‘healthy and vigorous’ after survey | Wealth | Young Hongkongers need to save HK$1 million for ‘sense of security’: study
-  - 其他: IMF official echoes concerns over mounting financial vulnerabilities, also flagging ‘herd behaviour’ among AI agents as a risk. | Young working adults in Hong Kong are saving far harder than the rest of the population, as they strive to gain a ‘sense of security’, study says. | Tech Trends | AI’s hunger for memory chips is making smartphones even pricier in 2027 | AI demand is devouring memory chip supply, driving up handset prices and threatening to push 2027 global shipments below 1 billion, IDC says.
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Shing-Tung Yau: my thoughts on AI and mathematics | Diplomacy | US senators grill Jensen Huang over security risks, his affairs | Military | Pentagon’s tougher China mineral rules risk disrupting US weapons supply | China vows to engage both US parties in Congress as chip curbs loom | Society
+  - 其他: World-leading Fields medallist says AI could help crack the most complicated mathematical problems – but it will never replace humans. | Senior Chinese diplomat calls for better ties as US lawmakers push legislation targeting Beijing’s semiconductor and car industries. | Spirit of Hong Kong Awards: cancer survivor, Gaza-born nurse among winners | Unsung heroes recognised for their contributions to society at a ceremony organised by the South China Morning Post and Sino Group. | Science
 
 - **经济通 (繁中)** ✓
   - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 憧憬依沃西上市康方生物飙逾一成,仲有边只生科股可吼? | DeepSeek开源框架支援升腾 成本看齐B200 | 美通过能源许可法 加快基建审批 | 广电砍“霸总”，TVB闯前海 | 指数环球商品外汇 | 国金观点 | 港股大市分析
@@ -23,27 +23,27 @@
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 特斯拉股東大會前瞻：一場董事選舉的「墊場」，與一場萬億美元合併的「主戲」 | OpenAI、Anthropic等八大科技巨頭聯合聲明稱「超級智能正在動搖現有密碼學，全網防禦必須立刻重構」 | 全面追趕星鏈！亞馬遜向藍色起源加購120次發射任務，瞄準7000顆衛星網絡 | AI破解加密算法？美政府警告比特幣私鑰或面臨風險 | AI的「達摩克利斯之劍」高懸，加密體系轉向後量子密碼刻不容緩？ | 北水加倉港股超12億港元，淨買入小米集團超4億港元；淨賣出華虹宏力超3億港元 | 閃迪CEO：NAND現貨價下跌不代表需求，大客戶不走現貨、數據中心才是真正買家 | SOXL處於下降通道上沿，能否突破扭轉趨勢？以下點位值得關注
-  - 其他: 英偉達均線「死亡交叉」，短線哪些關鍵點位值得關注？ | 期權收租｜數據中心營收同比暴增75%，邁威爾科技績後放量劇震、重返20日均線上方 | 港交所發佈交易時段延長討論文件 | 收市速睇 | 三大指數齊跌，科指跌0.64%；科網股走低，美團跌超2%；生物技術股上行，藥捷安康漲超23%，康方生物漲近11%；MINIMAX大漲超19% | 納指處於關鍵阻力位，能否突破短期下降趨勢？接下來重點關注這些點位
+  - 头版/首屏: 富途早報 | 今晚21:30公佈非農；美安全局發出加密警告，幣圈重挫，網安、量子計算概念大漲；黃仁勳出席參議院聽證會，特朗普稱沒查出問題就結束調查；特斯拉董事長稱不能保證與SpaceX達成合並 | 極限拷問！黃仁勳3小時連答200餘問，都談了什麼？ | 今晚11月非農數據會改寫聯儲局加息劇本嗎？新增就業預計回落至8.6萬人、失業率持穩於4.1% | 特斯拉股東支持馬斯克薪酬，董事會主席獲連任、稱不能保證與SpaceX達成合並 | 特朗普稱沃什來電稱讚美國經濟與就業，頻繁溝通引聯儲局獨立性審視 | 應對網絡安全風險，銀行要「砸大錢」 | 加密暴跌、黃金暴漲！金價收復3700美元后，今晚21:30非農定方向 | 避險資金瘋狂湧入！黃金再度大漲，金價中長期支撐邏輯未改
+  - 其他: 摩通預判2027年全球股市迎來1.35萬億美元供需缺口！機構補倉潮能否點燃AI牛市？ | 加密貨幣要變“解密“貨幣? AI技術突破引發比特幣暴跌，量子、網安股飆升 | 恒生科技指數成份股擴容下週一生效，向「互聯網科技+硬科技」並行格局切換 | 美股收盤 | 「加密安全」恐慌席捲市場，量子計算、網安概念全線飆升，Quantum X爆拉108%，PANW漲逾14%；Anthropic再漲8%，股價續創新高；比特幣重挫，黃金漲近3% | Salesforce業績拖累美股軟件集體承壓，AI變現焦慮加劇
 
 ## 二、跨站主题（多站出现 = 更重要）
 
 - **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
-- **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
+- **美国关税（15%等）** — 出现于: 富途资讯 (繁中) (1 站)
+- **油价/能源/霍尔木兹** — 出现于: Yahoo Finance (EN) (1 站)
 - **加密货币** — 出现于: Yahoo Finance (EN) (1 站)
 - **就业/经济数据** — 出现于: Yahoo Finance (EN) (1 站)
-- **黄金/大宗商品** — 出现于: Yahoo Finance (EN) (1 站)
-- **中国重大政策/两会** — 出现于: SCMP (EN/中) (1 站)
+- **中国/欧盟** — 出现于: SCMP (EN/中) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
 - 科技股/个股（3 站）
-- 中国/欧盟（2 站）
+- 关税/贸易政策（1 站）
+- 油价/能源（1 站）
 - 加密货币（1 站）
 - 就业/经济数据（1 站）
-- 黄金/大宗商品（1 站）
-- 中国政策（1 站）
+- 中国/欧盟（1 站）
 - 伊朗/中东局势（0 站）
-- 关税/贸易政策（0 站）
-- 油价/能源（0 站）
+- 黄金/大宗商品（0 站）
 - 美联储/利率（0 站）
+- 中国政策（0 站）
