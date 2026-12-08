@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：早间**
-**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
+**当前模式：晚间**
+**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`早间热点线索 · 2026年12月8日`
+`晚间热点线索 · 2026年12月8日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 早间模式操作指令
+## 晚间模式操作指令
 
-聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
+聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
 
 重点关注（按重要性排序写入）：
-1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
-2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
-3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
-4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
+1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
+2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
+3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
+4. 其他值得今晚关注的美股消息
 
 ---
 
@@ -104,30 +104,30 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026120809
+抓取时间: 2026120814
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
+- U.S. markets open in 7h 43m
 - Huang’s odds of exiting Nvidia again are nearly a coin flip
+- Schumer vows 'total overhaul' of tax code on Democratic agenda
 - Stocks slide ahead of busy week, bitcoin stabilizes
-- Tesla's record $168 billion wipeout erases its entire SpaceX merger run
+- Schumer vows 'total overhaul' of tax code on Democratic agenda
 - Stocks slide ahead of busy week, bitcoin stabilizes
+- Trump administration moves to boost cyber threat reporting
 - Tesla's record $168 billion wipeout erases its entire SpaceX merger run
-- Five Iron Golf bets big on America's golf boom
-- Musk misfire? Tesla-SpaceX merger called off as dream hits reality
+- 33,000 truck drivers are off the road. Trucking was already shaky.
+- China set to notch record trade surplus for second year in a row
 - Bitcoin bust is a sideshow to Wall Street's new casino economy
-- Trump demands 'giant' Fed cut as Wall Street expects a hike
-- Citi cuts Nvidia target 20% on governance, chip curbs
-- The Fed is set to raise rates this week. Its next move is less clear.
+- Trump says there's no inflation, blames Fed for 'dead' housing market
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
+- Allstate's tech outage wasn't an accident, its CEO says
+- Ex-Meta exec Clara Shih gives Gen Z jobseekers free AI credits
 - Nvidia stock lower following 'secret agreement,' shareholder lawsuit
-- AI stocks have been crushed. JPMorgan says the supercycle isn't over.
-- Accenture fires CEO of US operations over employee relationship
-- Chip stocks are sliding. Nvidia and Micron are leading the charge.
+- Read the closed-door testimony of Nvidia’s top lawyer
 - Popular
 - 23-hour stock trading has begun. What it means for investors
 - IRS outlines details on new tax credit worth up to $1.7K
@@ -140,31 +140,31 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- In Focus | The populist scramble for the voters the West forgot
-- Policy
-- US suppliers land bigger roles in China’s C929 project despite tech-ban risks
+- The great reversal: how Europe’s free traders turned into China hawks
+- China Economy
+- China’s oil and coal use may have peaked, survey of energy experts finds
+- China’s exports jump, imports surge as trade surplus nears record
+- Education
+- HK$150 million from Solina Chau charity for women in graduate-entry medical degrees
+- The ‘important aspect’ behind why China just isn’t consuming like it used to
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- New trade weapons are about to be unveiled that seek to curb dependency on China, rebalance trade ties and give Brussels powers to hit back.
+- Donation from long-time Li Ka-shing associate to fund scholarships at city’s medical universities.
+- Nation’s working-age population has been growing since 2023, even as the total population continues to fall, ANZ Research strategist says.
+- Tech Trends
+- Why China plays down immediate threat from AI’s ability to crack encryption
+- State media and researchers brush off the risks even as the US reportedly weighs research curbs.
 - Law and Crime
 - How sesame-sized spot of blood snared Abby Choi killers before evidence was lost
-- Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang
-- China Economy
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- On both sides of the Atlantic, people feeling powerless to shape the decisions affecting their lives are turning to the left and right.
-- Brooklyn prosecutor says current evidence does not support a hate-crime charge, as mayor announces Trump agreed to grant visas for Liang’s family to attend funeral.
-- Student to master: China set to overtake France in installed nuclear power
-- China leaned on French technology to build its nuclear power sector. Now, the roles are reversing as China emerges as an industry leader.
-- Chinese students struggle with US visa limbo, seek Beijing’s help
-- Dozens sign letter calling for clearer rules, faster reviews and an appeals process as Washington tightens scrutiny of applicants.
-- Politics
-- Philippines eyes South Korean model for its defence industry. Can it succeed?
-- Manila’s weak industrial base, financial constraints and hands-off approach are key hurdles to achieving the goal, analysts say.
-- Hong Kong
+- Ex-detective Alan Chung recalls racing against time as CCTV and a tiny bloodstain pointed police to suspects before evidence was wiped out.
+- Business
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
 - MiniMax推新模型M4股价曾飙47%，AI大模型股可再吼？
-- 世界最快高铁 CR450动车完成设计定型
-- 特威胁征300%关税 韩半导体企受压
+- 珠海航展首日歼-35A亮相 中国商飞签250架大单
+- 黑客利用英伟达漏洞 侵韩数据中心
 - “老店”港交所四面受敌，“加时”进退皆忧
 - 指数环球商品外汇
 - 国金观点
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22351.86+79.34(+0.36%)
+- 恒生指数22580.91+229.05(+1.02%)
                     etnet.com.hk@copyright
-- 国企指数7495.19+36.07(+0.48%)
+- 国企指数7564.39+69.20(+0.92%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,32 +187,33 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 年內最後一次議息決議臨近，大摩料政策表態趨於溫和；英偉達叫停超微多項潛在交易，萬斯呼籲國會加強芯片出口管制；SpaceX數據中心保密協議遭國會問詢
-- 與SpaceX合併交易告吹，特斯拉股價重挫10%！Cybercab與Optimus能否撐起估值？
 - 中金解讀中央政治局會議：防風險任務提前，或更重地產、城投和資本市場風險；科技創新表述更積極
-- 美光跌近7%，高盛剛喊買入Bernstein就砸盤？兩家投行四天內唱反調
-- 美股收盤 | 英偉達風波持續發酵，三大指數集體收跌；存儲概念領跌，閃迪重挫11%；中概股逆勢走強，拼多多漲超3%；比特幣企穩
-- 特朗普威脅政府停擺就撤軍、停援！烏克蘭也將受影響，駐歐約8萬美軍面臨變數
-- 美國民主黨盯上馬斯克：SpaceX數據中心遭國會調查，保密協議成焦點
-- 成交額 TOP20｜Meta逆勢拉升4%，旗下Muse下載量近乎翻倍；合併談判終止，特斯拉重挫10%；Anthropic結束7連漲；英偉達連續4個交易日下跌
+- 與SpaceX合併交易告吹，特斯拉股價重挫！Cybercab與Optimus能否撐起估值？
+- 一圖前瞻 | 博通第四財季AI晶片收入料按年猛增236%！華爾街預期打滿，緊盯谷歌訂單與利潤率
+- 英偉達擬在週三截止日提交10-Q，同日撞上聯儲局議息，市場將迎多重衝擊！
+- 大摩首席：聯儲局本週會議是今年「最後一關」，或助美股年末反攻！
+- 留任還是離場？預測市場押注：黃仁勳明年底前離職概率接近五成
+- 300%關稅威脅！特朗普施壓半導體行業，三星、SK海力士面臨兩難
+- 逢高就賣？甲骨文債單日大擴30個點子，十年期利差已像垃圾債
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 萬斯爲遊說英偉達董事會復聘黃仁勳辯護：強調對方未受聯邦調查
-- AI債務狂潮顛覆美國債市40年格局：投資級公司債規模超過抵押貸款支持證券
-- 美股空頭重新集結：標普500期貨下跌，未平倉合約回升，12月反彈面臨考驗
-- 今年每月都有巨頭中招！美企網絡攻擊頻發，盤點從耐克到DoorDash數十家「受害者」
-- 美股三大指數集體收跌，納指跌1.49%，標普500指數跌1.02%，道指跌0.67%。存儲股大跌，閃迪跌超11%，希捷科技、美光科技跌逾7%，SK海力士跌超5%。英偉達跌超5%，連跌4個交易日。
-- 黃仁勳復職惹官司！英偉達董事會遭股東起訴，指調查未完便倉促決定
-- 紐約聯儲調查：一年期通脹預期降至3.49%，創18個月最大降幅，失業擔憂升至3月來最高
-- 從銀行到律所，AI威脅加密安全的消息讓諮詢電話響到午夜
-- 瑞銀交易台：沃什若比市場更鷹，美股回前低；不鷹則黃金贏
-- 該跌不跌？黃金兩週漲近一成，美元或已見頂
+- 港股午評 | 三大指數齊漲，科指漲1.61%；科網股普漲，小米漲超4%，騰訊漲近4%；半導體股走高，瀾起科技漲超7%；酷芯上市首日大漲近110%
+- 存儲熱潮持續！三星DRAM四季度再漲價20% 較一年前貴近3倍
+- 後量子遷移倒計時：約兩成美國園區網絡設備、四成以上服務器面臨更換
+- 阿里巴巴發佈視頻生成大模型HappyWan，支持單次直出45秒視頻，標準版API最低0.3元/秒
+- 高盛：AI撐起半壁盈利，2028年成爲多空焦點，未來兩年盈利逐步放緩而非崩塌
+- 「存儲週期見頂論」甚囂塵上！伯恩斯坦降級報告重創存儲芯片，2027年DRAM/NAND供需邏輯生變?
+- 每個人都在討論「AI資本開支下調」，彭博率先「開炮」：「AI雲」大砍40%，削減5000億美元
+- 港股開市：科指漲0.36%，網易漲近2%
+- 新股首日 | 「視覺處理AI SoC供應商」酷芯首日高開近100%，一手賺6520港元
+- 富途早報 | 年內最後一次議息決議臨近，大摩料政策表態趨於溫和；英偉達叫停超微多項潛在交易，萬斯呼籲國會加強芯片出口管制；SpaceX數據中心保密協議遭國會問詢
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 美国关税: 经济通 (繁中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 油价/霍尔木兹: SCMP (EN/中)
 - 加密货币: Yahoo Finance (EN)
+- 就业数据: Yahoo Finance (EN)
 - 美联储: Yahoo Finance (EN)
-- 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
