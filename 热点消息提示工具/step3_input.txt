@@ -104,30 +104,30 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026120814
+抓取时间: 2026120820
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 7h 43m
-- Huang’s odds of exiting Nvidia again are nearly a coin flip
-- Schumer vows 'total overhaul' of tax code on Democratic agenda
-- Stocks slide ahead of busy week, bitcoin stabilizes
-- Schumer vows 'total overhaul' of tax code on Democratic agenda
-- Stocks slide ahead of busy week, bitcoin stabilizes
-- Trump administration moves to boost cyber threat reporting
+- U.S. markets open in 2h 30m
+- Strategy is more than $20 billion underwater on bitcoin: Chart of the Day
+- Stocks creep higher as chip stocks recover, Fed meeting looms
 - Tesla's record $168 billion wipeout erases its entire SpaceX merger run
-- 33,000 truck drivers are off the road. Trucking was already shaky.
-- China set to notch record trade surplus for second year in a row
+- Stocks creep higher as chip stocks recover, Fed meeting looms
+- Tesla's record $168 billion wipeout erases its entire SpaceX merger run
+- Mamdani seeks $8B tax hike on Wall Street and NY's rich
+- Schumer vows 'total overhaul' of tax code on Democratic agenda
+- Tesla slides again as Musk's SpaceX dream falls apart
+- Global airline profits tumble on soaring jet fuel costs
+- China approves first US gallium shipment since 2023
 - Bitcoin bust is a sideshow to Wall Street's new casino economy
-- Trump says there's no inflation, blames Fed for 'dead' housing market
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Allstate's tech outage wasn't an accident, its CEO says
-- Ex-Meta exec Clara Shih gives Gen Z jobseekers free AI credits
-- Nvidia stock lower following 'secret agreement,' shareholder lawsuit
-- Read the closed-door testimony of Nvidia’s top lawyer
+- Micron bull slashes price target by a third
+- Nvidia blocked Super Micro deals over smuggling fears
+- New York Times sues SpaceX over alleged Grok copyright breaches
+- Nvidia board sued by investor for rehiring Huang after affairs
 - Popular
 - 23-hour stock trading has begun. What it means for investors
 - IRS outlines details on new tax credit worth up to $1.7K
@@ -140,32 +140,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- The great reversal: how Europe’s free traders turned into China hawks
-- China Economy
-- China’s oil and coal use may have peaked, survey of energy experts finds
-- China’s exports jump, imports surge as trade surplus nears record
+- China showcases export version of Atlas AI drone swarm at Zhuhai air show
+- China
+- China’s subsidies fuel global industrial policy arms race, report finds
+- Military
+- Defence-linked universities lead as China secures 75% of global drone patents
 - Education
-- HK$150 million from Solina Chau charity for women in graduate-entry medical degrees
-- The ‘important aspect’ behind why China just isn’t consuming like it used to
+- Organiser of Japanese-language exam investigates mass-cheating claims
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- New trade weapons are about to be unveiled that seek to curb dependency on China, rebalance trade ties and give Brussels powers to hit back.
-- Donation from long-time Li Ka-shing associate to fund scholarships at city’s medical universities.
-- Nation’s working-age population has been growing since 2023, even as the total population continues to fall, ANZ Research strategist says.
-- Tech Trends
-- Why China plays down immediate threat from AI’s ability to crack encryption
-- State media and researchers brush off the risks even as the US reportedly weighs research curbs.
-- Law and Crime
-- How sesame-sized spot of blood snared Abby Choi killers before evidence was lost
-- Ex-detective Alan Chung recalls racing against time as CCTV and a tiny bloodstain pointed police to suspects before evidence was wiped out.
-- Business
+- The ATLUSS-A180 system can fire dozens of attack drones from trucks and lets a single operator control the swarm.
+- Several candidates reportedly caught using micro-earpieces to get correct answers and ‘guaranteed pass’ in Japanese-Language Proficiency Test.
+- Policy
+- Spending arms race: China’s US$5 trillion industry push spurs US to ‘run faster’
+- New report says China remains the world’s biggest industrial policy spender, prompting other top economies to ramp up support.
+- Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side
+- First-person-view attack devices were paired with US-made tanks and artillery in Tuesday’s exercise in Taitung county.
+- Politics
+- Ganges water deadlock adds to India–Bangladesh friction over Hasina
+- Millions of Bangladeshis who depend on the river for their livelihoods and transport could be hit hard during the next dry season.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- MiniMax推新模型M4股价曾飙47%，AI大模型股可再吼？
+- 美股实施23小时交易恐吸走港股资金，港交所仍可吼？
 - 珠海航展首日歼-35A亮相 中国商飞签250架大单
 - 黑客利用英伟达漏洞 侵韩数据中心
-- “老店”港交所四面受敌，“加时”进退皆忧
+- 出口动能见缓，“稳字诀”藏攻防
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22580.91+229.05(+1.02%)
+- 恒生指数22552.78+200.92(+0.90%)
                     etnet.com.hk@copyright
-- 国企指数7564.39+69.20(+0.92%)
+- 国企指数7552.32+57.13(+0.76%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,32 +187,30 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 中金解讀中央政治局會議：防風險任務提前，或更重地產、城投和資本市場風險；科技創新表述更積極
-- 與SpaceX合併交易告吹，特斯拉股價重挫！Cybercab與Optimus能否撐起估值？
-- 一圖前瞻 | 博通第四財季AI晶片收入料按年猛增236%！華爾街預期打滿，緊盯谷歌訂單與利潤率
 - 英偉達擬在週三截止日提交10-Q，同日撞上聯儲局議息，市場將迎多重衝擊！
-- 大摩首席：聯儲局本週會議是今年「最後一關」，或助美股年末反攻！
-- 留任還是離場？預測市場押注：黃仁勳明年底前離職概率接近五成
-- 300%關稅威脅！特朗普施壓半導體行業，三星、SK海力士面臨兩難
-- 逢高就賣？甲骨文債單日大擴30個點子，十年期利差已像垃圾債
+- 標普CTA買盤只剩12億美元！高盛交易台：「聖誕反彈」或推遲至明年
+- 存儲芯片行業拐點漸近，伯恩斯坦下調美光目標價逾四成
+- 伯恩斯坦解讀AI時代的比特幣：破解一把私鑰，可能要花數十億美元
+- 阿里HappyWan對決字節Seedance，首輪PK結果出爐！
+- 一圖前瞻 | 博通第四財季AI晶片收入料按年猛增236%！華爾街預期打滿，緊盯谷歌訂單與利潤率
+- 摩通-政治局會議觀察：科技仍是核心主線，消費位次前移，2027年配置維持"啞鈴型"
+- 中國黃金儲備躍居全球第三，僅次於美國和德國
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 港股午評 | 三大指數齊漲，科指漲1.61%；科網股普漲，小米漲超4%，騰訊漲近4%；半導體股走高，瀾起科技漲超7%；酷芯上市首日大漲近110%
-- 存儲熱潮持續！三星DRAM四季度再漲價20% 較一年前貴近3倍
-- 後量子遷移倒計時：約兩成美國園區網絡設備、四成以上服務器面臨更換
-- 阿里巴巴發佈視頻生成大模型HappyWan，支持單次直出45秒視頻，標準版API最低0.3元/秒
-- 高盛：AI撐起半壁盈利，2028年成爲多空焦點，未來兩年盈利逐步放緩而非崩塌
-- 「存儲週期見頂論」甚囂塵上！伯恩斯坦降級報告重創存儲芯片，2027年DRAM/NAND供需邏輯生變?
-- 每個人都在討論「AI資本開支下調」，彭博率先「開炮」：「AI雲」大砍40%，削減5000億美元
-- 港股開市：科指漲0.36%，網易漲近2%
-- 新股首日 | 「視覺處理AI SoC供應商」酷芯首日高開近100%，一手賺6520港元
-- 富途早報 | 年內最後一次議息決議臨近，大摩料政策表態趨於溫和；英偉達叫停超微多項潛在交易，萬斯呼籲國會加強芯片出口管制；SpaceX數據中心保密協議遭國會問詢
+- 中金：收益率曲線倒掛之後
+- 北水掃貨港股超98億港元，淨買入MINIMAX超4億港元，淨賣出智譜近10億港元
+- 期權收租｜比特幣風暴引發Strategy期權異動放量，如何博弈高波動？
+- 同一場量子恐慌：比特幣按最壞定價，網安股按最好定價
+- 美股「全天候交易」首秀：亞洲資金搶灘，華爾街的定價權要變天了？
+- 期权收租｜存储周期見頂論發酵，美光單日重挫6.7%跌破20日均線
+- 「搶不過」AI數據中心！車企「缺芯危機」再度浮現？
+- 低AI敞口及低估值成最強「助攻」！小盤股沉寂五年後迎來翻身良機
+- AI交易情緒降溫，摩根大通將韓國Kospi指數目標價砍掉42%
+- 微軟AI CEO：我們是故意落後OpenAI和Anthropic的
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
+- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 油价/霍尔木兹: SCMP (EN/中)
 - 加密货币: Yahoo Finance (EN)
-- 就业数据: Yahoo Finance (EN)
 - 美联储: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
