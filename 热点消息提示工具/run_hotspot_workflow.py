@@ -14,6 +14,7 @@ import argparse
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -181,12 +182,18 @@ def _call_llm_for_summary(prompt: str) -> str:
     for label, api_key in [("主 Key", primary), ("备用 Key", backup)]:
         if not api_key:
             continue
-        print("[Step 3] 正在用 %s 调用 LLM（%s）..." % (label, model))
-        out = _call_llm_once(OpenAI(api_key=api_key, base_url=base_url) if base_url else OpenAI(api_key=api_key), model, prompt)
-        if out:
-            print("[Step 3] LLM 返回成功，字数:", len(out))
-            return out
-        print("[Step 3] %s 未返回有效内容，尝试备用 Key" % label)
+        client = OpenAI(api_key=api_key, base_url=base_url) if base_url else OpenAI(api_key=api_key)
+        for attempt in range(1, LLM_MAX_ATTEMPTS + 1):
+            print("[Step 3] 正在用 %s 调用 LLM（%s），第 %d/%d 次 ..." % (
+                label, model, attempt, LLM_MAX_ATTEMPTS), flush=True)
+            out, _finish_reason = _call_llm_once(client, model, prompt)
+            if out:
+                print("[Step 3] LLM 返回成功，字数:", len(out))
+                return out
+            if attempt < LLM_MAX_ATTEMPTS:
+                print("[Step 3] %s 第 %d 次未返回有效内容，%d 秒后重试" % (label, attempt, LLM_RETRY_WAIT_SECONDS), flush=True)
+                time.sleep(LLM_RETRY_WAIT_SECONDS)
+        print("[Step 3] %s 重试 %d 次仍未返回有效内容" % (label, LLM_MAX_ATTEMPTS))
     return ""
 
 
@@ -197,8 +204,14 @@ def _strip_pending_tags(text: str) -> str:
     return re.sub(r"[ \t]+([。；，])", r"\1", text)
 
 
-def _call_llm_once(client, model: str, prompt: str) -> str:
-    """单次调用 LLM，失败或无效返回空字符串。"""
+LLM_MAX_ATTEMPTS = 3
+LLM_MAX_TOKENS = 16000  # 带思考的模型（DeepSeek）思考也占输出额度，留足
+LLM_RETRY_WAIT_SECONDS = 5
+
+
+def _call_llm_once(client, model: str, prompt: str, max_tokens: int = LLM_MAX_TOKENS) -> tuple[str, str]:
+    """单次调用 LLM，返回 (正文, 结束原因)；失败或无效时正文为空字符串，并把原因打到日志。"""
+    finish_reason = ""
     try:
         r = client.chat.completions.create(
             model=model,
@@ -211,12 +224,21 @@ def _call_llm_once(client, model: str, prompt: str) -> str:
                 )},
                 {"role": "user", "content": prompt},
             ],
-            max_tokens=16000,
+            max_tokens=max_tokens,
         )
         if isinstance(r, str):
             out = r.strip()
         elif hasattr(r, "choices") and r.choices:
-            out = (r.choices[0].message.content or "").strip()
+            choice = r.choices[0]
+            out = (choice.message.content or "").strip()
+            finish_reason = str(getattr(choice, "finish_reason", "") or "")
+            if not out:
+                usage = getattr(r, "usage", None)
+                print("[Step 3] LLM 返回空正文：结束原因=%s，用量=%s，拒答=%s" % (
+                    finish_reason or "未知",
+                    usage if usage is not None else "未返回",
+                    getattr(choice.message, "refusal", None) or "无",
+                ))
         elif isinstance(r, dict):
             choices = r.get("choices") or []
             if choices and isinstance(choices[0], dict):
@@ -226,13 +248,14 @@ def _call_llm_once(client, model: str, prompt: str) -> str:
                 out = (r.get("content") or r.get("text") or "").strip()
         else:
             out = ""
+            print("[Step 3] LLM 返回了无法识别的结构（没有 choices）:", type(r).__name__, str(r)[:300])
         if out and (out.lstrip().lower().startswith("<!") or "<html" in out[:200].lower() or "<body" in out[:500].lower()):
             print("[Step 3] LLM 返回了 HTML 页面而非摘要，请检查 API 地址与 Key")
-            return ""
-        return out
+            return "", finish_reason
+        return out, finish_reason
     except Exception as e:
         print("[Step 3] LLM 调用失败:", type(e).__name__, str(e))
-        return ""
+        return "", finish_reason
 
 
 def main():
