@@ -1,33 +1,10 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026120909
+抓取时间: 2026120920
 
 ## Yahoo Finance (EN)
-头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
-- Justice Department indicts Chinese executive in Nvidia chip smuggling case
-- $80M record ransom in Nestlé employee data hack
-- IRS pays record award to whistleblowers in $1B tax scam
-- $80M record ransom in Nestlé employee data hack
-- IRS pays record award to whistleblowers in $1B tax scam
-- Anthropic hits bump on road to rapid index entry
-- Mamdani: 'It's time to tax the rich and end the cost of living crisis'
-- Fed meeting updates: Fed meets for final interest rate decision of 2026
-- Wall Street joins race to save crypto from existential AI threat
-- Trump's fortune has lost $3 billion in 2026 to crypto and Truth Social
-- The next big trade may have nothing to do with AI
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Top Stories
-- Markets & Economy
-- Tech & AI
-- AI supercycle shows signs of winding down far faster-than-expected
-- Anthropic will begin banning code-breaking users
-- Vevo is shutting down in 2027
-- Nvidia's accountants are going to be 'really, really worried' about lawsuits: Expert
-- Popular
-- Musk pushes Hamilton to make donations for starving people, offers nothing
-- Retirees with $1M-$3M saved may face the 'tax torpedo'
+（抓取失败: HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out. (read timeout=30)）
 
 ## Benzinga (EN)
 
@@ -37,32 +14,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- In Focus | As shoppers move online, high-end stores seek new niches in China
-- What to expect when Xi and Trump meet for a 4th time in 2026
-- Society
-- Chronic leaks: Fairview Park residents in conflict over HK$500m pipe repairs
-- Military
-- Chinese J-10 fighter aborts landing at last moment during Zhuhai air show
-- New York expands National Guard subway patrols after Chinese chef’s killing
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Experts say the ones doing well are transforming from places that simply sell stuff to gateways offering distinctive experiences.
-- Footage shows Bayi aerobatics team jet pulling up with landing gear extended, while questions remain about what prompted the manoeuvre.
-- Governor Kathy Hochul extends deployments to more than 200 stations as Mayor Zohran Mamdani sends additional police officers.
-- China a ‘very good partner’ in US campaign to isolate Iran, Bessent says
-- US Treasury secretary touts Beijing’s cooperation in squeezing Tehran’s oil trade and financial lifelines ahead of Trump-Xi meeting.
+- China will take until 2028 to scale up AI memory chip volume: analysts
+- Diplomacy
+- Asian-American stars face pressure to speak out over killing of Jacky Liang
+- Hong Kong Economy
+- Experienced fintech talent approvals in Hong Kong more than triple
+- China ‘seriously concerned’ by reports CIA is sharing intelligence with AI firms
 - China
-- Diving star Quan Hongchan ‘incredible’ on snow and ‘a big talent’, Su Yiming says
-- Already a triple Olympic champion in the pool, the Chinese diver’s skills have caught the attention of snowboard gold medallist Su Yiming.
-- Hong Kong
-- Female leaders’ shared vision for more inclusive future champions opportunity and competitiveness
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- Ambition to take on global leaders in HBM chips will be hampered by technical and geopolitical factors, TrendForce says.
+- US intelligence agency is reported to be helping leading tech companies by giving them secret information about their Chinese rivals.
+- Death of chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora
+- Residents in Liang’s hometown mourn his fatal attack and call for overseas Chinese to speak up for safety and justice.
+- China Business
+- Chinese EVs lose global market share despite export surge as domestic sales fall
+- Even as shipments jump 140 per cent, China’s global share in electric vehicle market has dipped as it sees falling demand at home.
+- Politics
+- Symbolic support or real shift? Decoding new Philippine-Vietnam military pact
+- Manila’s first such deal with another Asean member enables joint exercises and emergency support but is not a defence alliance, analysts say.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 美股实施23小时交易恐吸走港股资金，港交所仍可吼？
-- 珠海航展首日歼-35A亮相 中国商飞签250架大单
-- 黑客利用英伟达漏洞 侵韩数据中心
-- 出口动能见缓，“稳字诀”藏攻防
+- 政治局要求努力稳楼市，内房股再落镬可以点部署？
+- 首11月贸易顺差1.16万亿美元 全年望新高
+- 特：华府倘停摆 削援乌撤驻外美军
+- 英伟达10-Q大限近，完美风暴酝二次出局？
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -71,9 +48,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22552.78+200.92(+0.90%)
+- 恒生指数22443.29-109.49(-0.49%)
                     etnet.com.hk@copyright
-- 国企指数7552.32+57.13(+0.76%)
+- 国企指数7518.95-33.37(-0.44%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,34 +61,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 市場料12月加息25個點子，明年預測與聲明措辭成焦點；英偉達逼近10Q提交最後期限，普華永道被爆考慮辭任核數師；「大空頭」伯裏披露做空網安股龍頭
+- 今夜聯儲局加息已無懸念，1月加息「五五開」：週四的CPI將無比關鍵！
+- SemiAnalysis大幅下調2028年AI算力需求預測：OpenAI獨佔近半降幅，Meta資本開支或削減四成
+- 亞馬遜Trainium3是英偉達GB300「平替」？
+- 博通業績期權指南：期權隱含業績日波動±10.15%，AI營收有望同比大增236%，高預期下增長能否延續？
+- 高盛研判黃金走勢：聯儲局今晚成關鍵變量，三大結構性力量長期託底
+- 聯儲局2026「最後一舞」：今晚這幾大看點比加息更重要
+- 期權收租｜英偉達內控危機與10-Q截止日夾擊，五連跌後如何博弈高波動？
 - Anthropic收緊Claude使用規則：禁止所有用戶利用AI開發密碼破解方法
-- 中金2027年度展望 | 匯率：強美元或逐步退坡
-- 聯儲局決議公佈前，特朗普髮長文呼籲減息
-- 新CEO首份業績即下調全年預期，Lululemon三季度可比銷售降13%
-- 一圖前瞻 | 博通第四財季AI晶片收入料按年猛增236%！華爾街預期打滿，緊盯谷歌訂單與利潤率
-- Anthropic本月入指遭美國五州發難：快速納入規則再掀爭議，官員呼籲重設「上市觀察期」
-- 標普CTA買盤只剩12億美元！高盛交易台：「聖誕反彈」或推遲至明年
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美股收盤 | 聯儲局決策前夕，三大指數V型收漲；網安股再度走強，飛塔信息漲10%，CrowdStrike漲近5%；英偉達五連跌；美債匯與金屬市場集體觀望
-- 白宮超級智能工作組召集企業CEO舉行網絡安全圓桌會議
-- 美股抄底資金退潮：高盛稱標普期貨融資成本降至七個月低點，野村稱市場「買家罷工」
-- 蘋果據悉力爭2027年底前推出桌面機器人 機械臂托起9英寸屏幕
-- 見過宏觀圖這樣走、最後還能沒事嗎？美科技業資本開支佔比已超互聯網泡沫峰值
-- 成交額 TOP20｜無懼做空威脅，Applovin大漲11%；SpaceX漲超5%，馬斯克稱其有望在2028年載人登月；蘋果力爭在2027年推出桌面AI機器人
-- 政府與AI企業競逐資本，全球債務總存量攀升至372萬億美元歷史新高
-- 谷歌改寫AI成圖創作邏輯：發佈第三代圖像模型Nano Banana 3，實現精準編輯與多輪一致性
-- 美股三大指數集體收漲，納指漲0.84%，道指漲0.63%，標普500指數漲0.48%。SpaceX漲超5%，微軟漲約4%。
-- 網絡攻擊驚魂！摩根大通被曝數據泄露，三大美股指「閃跌」
+- 北水加倉港股近37億港元，淨買入智譜超4億港元，淨賣出百濟神州逾5億港元
+- 中國信通院模型測試結果：MiniMax M4躋身全球前十 位列國產模型第一
+- AI交易退潮之際甲骨文業績大考將至，花旗下調目標價但看好Q2業績表現穩定
+- 大摩展望2027年美股IT硬件股：AI資本開支與企業IT需求成關鍵，TD SYNNEX獲評首選股
+- 機會速遞 | 特許通訊單日暴漲11%！美國寬頻競爭迎轉機，千億債務能否扭轉估值？
+- 機會速遞 | 納斯達克股價創歷史新高！美股正式進入23小時交易時代，能否打開新的增長空間？
+- 聯儲局利率路徑前景未明！市場押注鷹派立場或已見頂 2027年美股有望迎來反彈窗口
+- 收市速睇 | 三大指數齊跌，科指跌0.73%，快手、小米跌超1%；汽車、內房股走低，理想汽車跌近4%，華潤置地跌近9%；MINIMAX逆市漲超4%
+- OpenRouter年度報告：Agent消耗近八成Token，中國大模型拿下流量，閉源巨頭賺走75%收入
+- 微軟於200日均線展開反彈，能否延續反彈趨勢？
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 加密货币: Yahoo Finance (EN), SCMP (EN/中)
-- 伊朗/中东: SCMP (EN/中)
-- 美国关税: SCMP (EN/中)
+- 科技/个股: SCMP (EN/中), 富途资讯 (繁中)
+- 美国关税: 富途资讯 (繁中)
 - 油价/霍尔木兹: SCMP (EN/中)
-- 黄金/大宗: SCMP (EN/中)
-- 美联储: Yahoo Finance (EN)
+- 就业数据: SCMP (EN/中)
 - 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---
