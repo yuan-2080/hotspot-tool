@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：晚间**
-**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
+**当前模式：早间**
+**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`晚间热点线索 · 2026年12月8日`
+`早间热点线索 · 2026年12月9日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 晚间模式操作指令
+## 早间模式操作指令
 
-聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
+聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
 
 重点关注（按重要性排序写入）：
-1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
-2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
-3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
-4. 其他值得今晚关注的美股消息
+1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
+2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
+3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
+4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026120820
+抓取时间: 2026120909
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Strategy is more than $20 billion underwater on bitcoin: Chart of the Day
-- Stocks creep higher as chip stocks recover, Fed meeting looms
-- Tesla's record $168 billion wipeout erases its entire SpaceX merger run
-- Stocks creep higher as chip stocks recover, Fed meeting looms
-- Tesla's record $168 billion wipeout erases its entire SpaceX merger run
-- Mamdani seeks $8B tax hike on Wall Street and NY's rich
-- Schumer vows 'total overhaul' of tax code on Democratic agenda
-- Tesla slides again as Musk's SpaceX dream falls apart
-- Global airline profits tumble on soaring jet fuel costs
-- China approves first US gallium shipment since 2023
-- Bitcoin bust is a sideshow to Wall Street's new casino economy
+- U.S. markets closed
+- Justice Department indicts Chinese executive in Nvidia chip smuggling case
+- $80M record ransom in Nestlé employee data hack
+- IRS pays record award to whistleblowers in $1B tax scam
+- $80M record ransom in Nestlé employee data hack
+- IRS pays record award to whistleblowers in $1B tax scam
+- Anthropic hits bump on road to rapid index entry
+- Mamdani: 'It's time to tax the rich and end the cost of living crisis'
+- Fed meeting updates: Fed meets for final interest rate decision of 2026
+- Wall Street joins race to save crypto from existential AI threat
+- Trump's fortune has lost $3 billion in 2026 to crypto and Truth Social
+- The next big trade may have nothing to do with AI
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Micron bull slashes price target by a third
-- Nvidia blocked Super Micro deals over smuggling fears
-- New York Times sues SpaceX over alleged Grok copyright breaches
-- Nvidia board sued by investor for rehiring Huang after affairs
+- AI supercycle shows signs of winding down far faster-than-expected
+- Anthropic will begin banning code-breaking users
+- Vevo is shutting down in 2027
+- Nvidia's accountants are going to be 'really, really worried' about lawsuits: Expert
 - Popular
-- 23-hour stock trading has begun. What it means for investors
-- IRS outlines details on new tax credit worth up to $1.7K
+- Musk pushes Hamilton to make donations for starving people, offers nothing
+- Retirees with $1M-$3M saved may face the 'tax torpedo'
 
 ## Benzinga (EN)
 
@@ -140,24 +140,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- China showcases export version of Atlas AI drone swarm at Zhuhai air show
-- China
-- China’s subsidies fuel global industrial policy arms race, report finds
+- In Focus | As shoppers move online, high-end stores seek new niches in China
+- What to expect when Xi and Trump meet for a 4th time in 2026
+- Society
+- Chronic leaks: Fairview Park residents in conflict over HK$500m pipe repairs
 - Military
-- Defence-linked universities lead as China secures 75% of global drone patents
-- Education
-- Organiser of Japanese-language exam investigates mass-cheating claims
+- Chinese J-10 fighter aborts landing at last moment during Zhuhai air show
+- New York expands National Guard subway patrols after Chinese chef’s killing
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- The ATLUSS-A180 system can fire dozens of attack drones from trucks and lets a single operator control the swarm.
-- Several candidates reportedly caught using micro-earpieces to get correct answers and ‘guaranteed pass’ in Japanese-Language Proficiency Test.
-- Policy
-- Spending arms race: China’s US$5 trillion industry push spurs US to ‘run faster’
-- New report says China remains the world’s biggest industrial policy spender, prompting other top economies to ramp up support.
-- Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side
-- First-person-view attack devices were paired with US-made tanks and artillery in Tuesday’s exercise in Taitung county.
-- Politics
-- Ganges water deadlock adds to India–Bangladesh friction over Hasina
-- Millions of Bangladeshis who depend on the river for their livelihoods and transport could be hit hard during the next dry season.
+- Experts say the ones doing well are transforming from places that simply sell stuff to gateways offering distinctive experiences.
+- Footage shows Bayi aerobatics team jet pulling up with landing gear extended, while questions remain about what prompted the manoeuvre.
+- Governor Kathy Hochul extends deployments to more than 200 stations as Mayor Zohran Mamdani sends additional police officers.
+- China a ‘very good partner’ in US campaign to isolate Iran, Bessent says
+- US Treasury secretary touts Beijing’s cooperation in squeezing Tehran’s oil trade and financial lifelines ahead of Trump-Xi meeting.
+- China
+- Diving star Quan Hongchan ‘incredible’ on snow and ‘a big talent’, Su Yiming says
+- Already a triple Olympic champion in the pool, the Chinese diver’s skills have caught the attention of snowboard gold medallist Su Yiming.
+- Hong Kong
+- Female leaders’ shared vision for more inclusive future champions opportunity and competitiveness
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -187,31 +187,35 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 英偉達擬在週三截止日提交10-Q，同日撞上聯儲局議息，市場將迎多重衝擊！
-- 標普CTA買盤只剩12億美元！高盛交易台：「聖誕反彈」或推遲至明年
-- 存儲芯片行業拐點漸近，伯恩斯坦下調美光目標價逾四成
-- 伯恩斯坦解讀AI時代的比特幣：破解一把私鑰，可能要花數十億美元
-- 阿里HappyWan對決字節Seedance，首輪PK結果出爐！
+- 富途早報 | 市場料12月加息25個點子，明年預測與聲明措辭成焦點；英偉達逼近10Q提交最後期限，普華永道被爆考慮辭任核數師；「大空頭」伯裏披露做空網安股龍頭
+- Anthropic收緊Claude使用規則：禁止所有用戶利用AI開發密碼破解方法
+- 中金2027年度展望 | 匯率：強美元或逐步退坡
+- 聯儲局決議公佈前，特朗普髮長文呼籲減息
+- 新CEO首份業績即下調全年預期，Lululemon三季度可比銷售降13%
 - 一圖前瞻 | 博通第四財季AI晶片收入料按年猛增236%！華爾街預期打滿，緊盯谷歌訂單與利潤率
-- 摩通-政治局會議觀察：科技仍是核心主線，消費位次前移，2027年配置維持"啞鈴型"
-- 中國黃金儲備躍居全球第三，僅次於美國和德國
+- Anthropic本月入指遭美國五州發難：快速納入規則再掀爭議，官員呼籲重設「上市觀察期」
+- 標普CTA買盤只剩12億美元！高盛交易台：「聖誕反彈」或推遲至明年
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 中金：收益率曲線倒掛之後
-- 北水掃貨港股超98億港元，淨買入MINIMAX超4億港元，淨賣出智譜近10億港元
-- 期權收租｜比特幣風暴引發Strategy期權異動放量，如何博弈高波動？
-- 同一場量子恐慌：比特幣按最壞定價，網安股按最好定價
-- 美股「全天候交易」首秀：亞洲資金搶灘，華爾街的定價權要變天了？
-- 期权收租｜存储周期見頂論發酵，美光單日重挫6.7%跌破20日均線
-- 「搶不過」AI數據中心！車企「缺芯危機」再度浮現？
-- 低AI敞口及低估值成最強「助攻」！小盤股沉寂五年後迎來翻身良機
-- AI交易情緒降溫，摩根大通將韓國Kospi指數目標價砍掉42%
-- 微軟AI CEO：我們是故意落後OpenAI和Anthropic的
+- 美股收盤 | 聯儲局決策前夕，三大指數V型收漲；網安股再度走強，飛塔信息漲10%，CrowdStrike漲近5%；英偉達五連跌；美債匯與金屬市場集體觀望
+- 白宮超級智能工作組召集企業CEO舉行網絡安全圓桌會議
+- 美股抄底資金退潮：高盛稱標普期貨融資成本降至七個月低點，野村稱市場「買家罷工」
+- 蘋果據悉力爭2027年底前推出桌面機器人 機械臂托起9英寸屏幕
+- 見過宏觀圖這樣走、最後還能沒事嗎？美科技業資本開支佔比已超互聯網泡沫峰值
+- 成交額 TOP20｜無懼做空威脅，Applovin大漲11%；SpaceX漲超5%，馬斯克稱其有望在2028年載人登月；蘋果力爭在2027年推出桌面AI機器人
+- 政府與AI企業競逐資本，全球債務總存量攀升至372萬億美元歷史新高
+- 谷歌改寫AI成圖創作邏輯：發佈第三代圖像模型Nano Banana 3，實現精準編輯與多輪一致性
+- 美股三大指數集體收漲，納指漲0.84%，道指漲0.63%，標普500指數漲0.48%。SpaceX漲超5%，微軟漲約4%。
+- 網絡攻擊驚魂！摩根大通被曝數據泄露，三大美股指「閃跌」
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 加密货币: Yahoo Finance (EN)
+- 加密货币: Yahoo Finance (EN), SCMP (EN/中)
+- 伊朗/中东: SCMP (EN/中)
+- 美国关税: SCMP (EN/中)
+- 油价/霍尔木兹: SCMP (EN/中)
+- 黄金/大宗: SCMP (EN/中)
 - 美联储: Yahoo Finance (EN)
+- 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
