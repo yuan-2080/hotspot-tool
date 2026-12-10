@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：晚间**
-**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
+**当前模式：早间**
+**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`晚间热点线索 · 2026年12月9日`
+`早间热点线索 · 2026年12月10日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 晚间模式操作指令
+## 早间模式操作指令
 
-聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
+聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
 
 重点关注（按重要性排序写入）：
-1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
-2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
-3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
-4. 其他值得今晚关注的美股消息
+1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
+2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
+3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
+4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
 
 ---
 
@@ -104,10 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026120920
+抓取时间: 2026121009
 
 ## Yahoo Finance (EN)
-（抓取失败: HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out. (read timeout=30)）
+头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
+- U.S. markets closed
+- Nvidia files delayed 10-Q revealing 'multiple securities lawsuits'
+- House passes limits on Washington officials' stock trading
+- House passes ban on Chinese cars in bipartisan deal
+- House passes limits on Washington officials' stock trading
+- House passes ban on Chinese cars in bipartisan deal
+- November CPI is expected to show 'problematic' inflation picture
+- Mamdani rallies to tax rich, raises specter of Musk, Bezos
+- Fed raises interest rates for second time this year
+- Oil steadies as robust supply outlook outweighs tanker attacks
+- Adobe beats on Q4 earnings, but 2027 forecast disappoints
+- Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- Top Stories
+- Markets & Economy
+- Tech & AI
+- Broadcom beats earnings expectationa, gives upbeat outlook
+- How Nvidia's chips move across the world
+- Google says quantum could break bitcoin sooner than hardware suggests
+- Microsoft's new workplace reality: Give 1,000% or take a buyout
+- Popular
+- What the Fed rate call means for your savings and loan
+- Musk says the US is on a path to collapse unless something changes
 
 ## Benzinga (EN)
 
@@ -117,24 +140,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- China will take until 2028 to scale up AI memory chip volume: analysts
+- China unveils 0.1nm X-ray for advanced chip production, reverse engineering
 - Diplomacy
-- Asian-American stars face pressure to speak out over killing of Jacky Liang
-- Hong Kong Economy
-- Experienced fintech talent approvals in Hong Kong more than triple
-- China ‘seriously concerned’ by reports CIA is sharing intelligence with AI firms
-- China
+- Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years
+- Health & Environment
+- In Focus | What goes on inside Hong Kong’s illicit business of beauty injections
+- US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race
+- US House passes Chinese car ban after lengthy negotiations
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Ambition to take on global leaders in HBM chips will be hampered by technical and geopolitical factors, TrendForce says.
-- US intelligence agency is reported to be helping leading tech companies by giving them secret information about their Chinese rivals.
-- Death of chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora
-- Residents in Liang’s hometown mourn his fatal attack and call for overseas Chinese to speak up for safety and justice.
-- China Business
-- Chinese EVs lose global market share despite export surge as domestic sales fall
-- Even as shipments jump 140 per cent, China’s global share in electric vehicle market has dipped as it sees falling demand at home.
+- Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them.
+- Experts say America is in front in AI software, but Beijing well ahead in bringing tech into physical world thanks to factories and military.
+- Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz.
+- ‘Not passing the buck’: Rubio distances from Nvidia, defends Xi-Trump diplomacy
+- US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference.
 - Politics
-- Symbolic support or real shift? Decoding new Philippine-Vietnam military pact
-- Manila’s first such deal with another Asean member enables joint exercises and emergency support but is not a defence alliance, analysts say.
+- No bases, no pacts? Japan’s quiet Pacific defence bid
+- Analysts say Tokyo’s trusted record gives it an edge amid China’s military push and US uncertainty, though partner coordination is key.
+- Business
+- How Chinese tech firms can leverage Qianhai and Hong Kong’s advantages to achieve growth
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -164,31 +187,32 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 今夜聯儲局加息已無懸念，1月加息「五五開」：週四的CPI將無比關鍵！
-- SemiAnalysis大幅下調2028年AI算力需求預測：OpenAI獨佔近半降幅，Meta資本開支或削減四成
-- 亞馬遜Trainium3是英偉達GB300「平替」？
-- 博通業績期權指南：期權隱含業績日波動±10.15%，AI營收有望同比大增236%，高預期下增長能否延續？
-- 高盛研判黃金走勢：聯儲局今晚成關鍵變量，三大結構性力量長期託底
-- 聯儲局2026「最後一舞」：今晚這幾大看點比加息更重要
-- 期權收租｜英偉達內控危機與10-Q截止日夾擊，五連跌後如何博弈高波動？
-- Anthropic收緊Claude使用規則：禁止所有用戶利用AI開發密碼破解方法
+- 富途早報 | 聯儲局如期加息25點子，點陣圖料明年至少再加息兩次；英偉達提交10Q報告，披露潛在重大罰款；博通指引超預期並新增200億美元回購
+- 英偉達：10-Q報告中的關鍵會計估計不存在重大變動，黃仁勳的薪資砍至1美元
+- 聯儲局鷹派加息，美債全線走高但曲線趨平，有交易員稱「這是歷史性政策錯誤」
+- 沃什：通脹過高但並未惡化，聯儲局未落後於曲線，金融條件難言緊縮（附全文）
+- 聯儲局一邊謀劃縮表，一邊準備重啓購債！報稅季前或注入2000億美元流動性
+- 特朗普炮轟聯儲局加息：正竭盡所能扼殺美國經濟！
+- Adobe大跌！Q4營收增超預期，全年AI收入翻逾三倍，但2027年指引遜於預期
+- 美股收盤 | 聯儲局如期加息25個點子，標普、納指尾盤轉漲，費城半導體漲超3%；比特幣上破5萬美元，幣股Strategy大漲9%，黃金走強
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 北水加倉港股近37億港元，淨買入智譜超4億港元，淨賣出百濟神州逾5億港元
-- 中國信通院模型測試結果：MiniMax M4躋身全球前十 位列國產模型第一
-- AI交易退潮之際甲骨文業績大考將至，花旗下調目標價但看好Q2業績表現穩定
-- 大摩展望2027年美股IT硬件股：AI資本開支與企業IT需求成關鍵，TD SYNNEX獲評首選股
-- 機會速遞 | 特許通訊單日暴漲11%！美國寬頻競爭迎轉機，千億債務能否扭轉估值？
-- 機會速遞 | 納斯達克股價創歷史新高！美股正式進入23小時交易時代，能否打開新的增長空間？
-- 聯儲局利率路徑前景未明！市場押注鷹派立場或已見頂 2027年美股有望迎來反彈窗口
-- 收市速睇 | 三大指數齊跌，科指跌0.73%，快手、小米跌超1%；汽車、內房股走低，理想汽車跌近4%，華潤置地跌近9%；MINIMAX逆市漲超4%
-- OpenRouter年度報告：Agent消耗近八成Token，中國大模型拿下流量，閉源巨頭賺走75%收入
-- 微軟於200日均線展開反彈，能否延續反彈趨勢？
+- 強勁AI需求持續！博通上季營收接近翻倍再創新高、AI芯片收入增超兩倍，本季指引又超預期
+- 美國衆議院通過擬禁止總統和國會議員進行股票交易的法案
+- 美國衆議院通過臨時撥款方案以避免停擺，與參議院「巨無霸」方案現分歧
+- 成交額 TOP20｜存儲鏈全線走強，美光大漲11%；摩丁製造再度爆拉23%，三星斥資145億美元收購；英偉達盤後提交10-Q季度報告
+- 聯儲局如期年內第二次加息25點子，暗示明年再加兩三次，點陣圖急劇轉鷹
+- 特朗普抨擊聯儲局政策，呼籲減息
+- 博通2026財年Q4營收354億美元，同比增長97%；調整後EPS3.91美元，同比增長101%
+- Adobe2026財年Q4營收68.7億美元，同比增長11%；調整後EPS6.38美元
+- 美股三大指數收盤漲跌不一，美光科技漲超11%
+- 聯儲局如期加息，美債收益率與美股雙雙下跌，美元指數走弱，黃金走強
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: SCMP (EN/中), 富途资讯 (繁中)
+- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
+- 美联储: Yahoo Finance (EN), SCMP (EN/中)
 - 美国关税: 富途资讯 (繁中)
-- 油价/霍尔木兹: SCMP (EN/中)
-- 就业数据: SCMP (EN/中)
+- 油价/霍尔木兹: Yahoo Finance (EN)
+- 加密货币: Yahoo Finance (EN)
 - 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---

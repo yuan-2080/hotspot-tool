@@ -2,15 +2,17 @@
 
 ## 一、各站抓取情况
 
-- **Yahoo Finance (EN)** ✗ (HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out. (read timeout=30))
+- **Yahoo Finance (EN)** ✓
+  - 头版/首屏: U.S. markets closed | Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' | House passes limits on Washington officials' stock trading | House passes ban on Chinese cars in bipartisan deal | House passes limits on Washington officials' stock trading | House passes ban on Chinese cars in bipartisan deal | November CPI is expected to show 'problematic' inflation picture | Mamdani rallies to tax rich, raises specter of Musk, Bezos
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Broadcom beats earnings expectationa, gives upbeat outlook | How Nvidia's chips move across the world
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | China will take until 2028 to scale up AI memory chip volume: analysts | Diplomacy | Asian-American stars face pressure to speak out over killing of Jacky Liang | Hong Kong Economy | Experienced fintech talent approvals in Hong Kong more than triple | China ‘seriously concerned’ by reports CIA is sharing intelligence with AI firms | China
-  - 其他: Ambition to take on global leaders in HBM chips will be hampered by technical and geopolitical factors, TrendForce says. | US intelligence agency is reported to be helping leading tech companies by giving them secret information about their Chinese rivals. | Death of chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora | Residents in Liang’s hometown mourn his fatal attack and call for overseas Chinese to speak up for safety and justice. | China Business
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | China unveils 0.1nm X-ray for advanced chip production, reverse engineering | Diplomacy | Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years | Health & Environment | In Focus | What goes on inside Hong Kong’s illicit business of beauty injections | US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race | US House passes Chinese car ban after lengthy negotiations
+  - 其他: Scientists develop an atomic-scale inspection system capable of probing hidden nanoscale structures without damaging them. | Experts say America is in front in AI software, but Beijing well ahead in bringing tech into physical world thanks to factories and military. | Bipartisan bill would restrict connected vehicles from 2027, with exemptions that could shield foreign carmakers such as Mercedes-Benz. | ‘Not passing the buck’: Rubio distances from Nvidia, defends Xi-Trump diplomacy | US Secretary of State claims any future tech probe must deliver ‘a full and fulsome investigation’ during end-of-year press conference.
 
 - **经济通 (繁中)** ✓
   - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 政治局要求努力稳楼市，内房股再落镬可以点部署？ | 首11月贸易顺差1.16万亿美元 全年望新高 | 特：华府倘停摆 削援乌撤驻外美军 | 英伟达10-Q大限近，完美风暴酝二次出局？ | 指数环球商品外汇 | 国金观点 | 港股大市分析
@@ -21,26 +23,27 @@
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 今夜聯儲局加息已無懸念，1月加息「五五開」：週四的CPI將無比關鍵！ | SemiAnalysis大幅下調2028年AI算力需求預測：OpenAI獨佔近半降幅，Meta資本開支或削減四成 | 亞馬遜Trainium3是英偉達GB300「平替」？ | 博通業績期權指南：期權隱含業績日波動±10.15%，AI營收有望同比大增236%，高預期下增長能否延續？ | 高盛研判黃金走勢：聯儲局今晚成關鍵變量，三大結構性力量長期託底 | 聯儲局2026「最後一舞」：今晚這幾大看點比加息更重要 | 期權收租｜英偉達內控危機與10-Q截止日夾擊，五連跌後如何博弈高波動？ | Anthropic收緊Claude使用規則：禁止所有用戶利用AI開發密碼破解方法
-  - 其他: 北水加倉港股近37億港元，淨買入智譜超4億港元，淨賣出百濟神州逾5億港元 | 中國信通院模型測試結果：MiniMax M4躋身全球前十 位列國產模型第一 | AI交易退潮之際甲骨文業績大考將至，花旗下調目標價但看好Q2業績表現穩定 | 大摩展望2027年美股IT硬件股：AI資本開支與企業IT需求成關鍵，TD SYNNEX獲評首選股 | 機會速遞 | 特許通訊單日暴漲11%！美國寬頻競爭迎轉機，千億債務能否扭轉估值？
+  - 头版/首屏: 富途早報 | 聯儲局如期加息25點子，點陣圖料明年至少再加息兩次；英偉達提交10Q報告，披露潛在重大罰款；博通指引超預期並新增200億美元回購 | 英偉達：10-Q報告中的關鍵會計估計不存在重大變動，黃仁勳的薪資砍至1美元 | 聯儲局鷹派加息，美債全線走高但曲線趨平，有交易員稱「這是歷史性政策錯誤」 | 沃什：通脹過高但並未惡化，聯儲局未落後於曲線，金融條件難言緊縮（附全文） | 聯儲局一邊謀劃縮表，一邊準備重啓購債！報稅季前或注入2000億美元流動性 | 特朗普炮轟聯儲局加息：正竭盡所能扼殺美國經濟！ | Adobe大跌！Q4營收增超預期，全年AI收入翻逾三倍，但2027年指引遜於預期 | 美股收盤 | 聯儲局如期加息25個點子，標普、納指尾盤轉漲，費城半導體漲超3%；比特幣上破5萬美元，幣股Strategy大漲9%，黃金走強
+  - 其他: 強勁AI需求持續！博通上季營收接近翻倍再創新高、AI芯片收入增超兩倍，本季指引又超預期 | 美國衆議院通過擬禁止總統和國會議員進行股票交易的法案 | 美國衆議院通過臨時撥款方案以避免停擺，與參議院「巨無霸」方案現分歧 | 成交額 TOP20｜存儲鏈全線走強，美光大漲11%；摩丁製造再度爆拉23%，三星斥資145億美元收購；英偉達盤後提交10-Q季度報告 | 聯儲局如期年內第二次加息25點子，暗示明年再加兩三次，點陣圖急劇轉鷹
 
 ## 二、跨站主题（多站出现 = 更重要）
 
-- **科技股/个股** — 出现于: SCMP (EN/中), 富途资讯 (繁中) (2 站)
+- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
+- **美联储/利率** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
 - **美国关税（15%等）** — 出现于: 富途资讯 (繁中) (1 站)
-- **油价/能源/霍尔木兹** — 出现于: SCMP (EN/中) (1 站)
-- **就业/经济数据** — 出现于: SCMP (EN/中) (1 站)
+- **油价/能源/霍尔木兹** — 出现于: Yahoo Finance (EN) (1 站)
+- **加密货币** — 出现于: Yahoo Finance (EN) (1 站)
 - **中国/欧盟** — 出现于: SCMP (EN/中) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
-- 科技股/个股（2 站）
+- 科技股/个股（3 站）
+- 美联储/利率（2 站）
 - 关税/贸易政策（1 站）
 - 油价/能源（1 站）
-- 就业/经济数据（1 站）
+- 加密货币（1 站）
 - 中国/欧盟（1 站）
 - 伊朗/中东局势（0 站）
-- 加密货币（0 站）
+- 就业/经济数据（0 站）
 - 黄金/大宗商品（0 站）
-- 美联储/利率（0 站）
 - 中国政策（0 站）
