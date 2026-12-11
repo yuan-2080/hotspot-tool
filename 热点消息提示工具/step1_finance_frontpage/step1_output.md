@@ -3,47 +3,47 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets closed | Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns | Lawmakers move to limit Trump's government equity stakes in annual defense funding bill | Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off | Lawmakers move to limit Trump's government equity stakes in annual defense funding bill | Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off | Nvidia CEO Huang announces new export controls to prevent smuggling | Amazon is losing the battle against Mamdani in delivery worker battle
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Alex Karp: One AI winner would be 'disastrous' for the US | AI bust would hit dollar harder than dot-com, Deutsche Bank says
+  - 头版/首屏: U.S. markets open in 2h 30m | Fed hike collides with stocks' worst December start since 1980: Chart of the Day | Stocks fall as investors go risk-off amid AI, Fed worries | The Fed could nuke stocks in 2027 | Stocks fall as investors go risk-off amid AI, Fed worries | The Fed could nuke stocks in 2027 | Arc'teryx is eating Lululemon's lunch. Its CEO just explained why. | Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee | AI stocks are getting hammered. Data center delays and power grid fears are why
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | ‘Our journey’: Jacky Liang’s death ripples through shared Asian identities | Economy, Trade & Business | Trump says US will extend China trade truce ahead of G20 meeting with Xi | Society | In Focus | How are mainland Chinese clients helping remake Hong Kong’s beauty scene? | Diplomacy | Jacky Liang’s murder case has global resonance as Asian-American anger grows
-  - 其他: Asians living in the US are reflecting on their migrant experience amid rising fears of discrimination and attacks against the community. | The nature of the crime, Liang’s backstory and disturbing social implications stir up emotions in communities across New York. | Military | China prioritised: US Army reassigns Typhon missile battalion to Pacific command | Given Tomahawk’s range, systems could complicate Beijing’s military operations around Taiwan and across the western Pacific.
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Zhuhai air show: CASIC offers full coastal defence package – from space to missiles | Science | Top materials chemist Dai Liming joins elite university in China from Australia | Law and Crime | Police arrest man over unauthorised UK ATM withdrawals from Hong Kong accounts | Global Economy | Chinese firms in EU turn cautious as rules add to business costs: report
+  - 其他: Integrated approach is part of a bigger shift away from selling separate weapons systems and brings in uncrewed vehicles. | Only 15 per cent of firms plan to increase EU investment by more than 20 per cent in 2026, though nearly half still expect to raise overall levels. | Tech Trends | China’s use of RISC-V chips to triple as edge AI applications grow | Growth will come as computing demand shifts from data centres to user devices including robots, expert says.
 
 - **经济通 (繁中)** ✓
-  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 憧憬政策加力内需股受捧，边类股份最值博？ | 内地11月CPI按年升0.6% 创4个月低 | 日逾50机场系统故障 港同受影响 | 加息未止VS减息将近，看穿沃什“既要且要” | 指数环球商品外汇 | 国金观点 | 港股大市分析
-  - 其他: 恒生指数22424.43-18.86(-0.08%)
-                    etnet.com.hk@copyright | 国企指数7541.41+22.46(+0.30%)
+  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 美加息四分一厘港银跟加，地产股股价仍向好更值博？ | 崇太长江隧道贯通 高铁2分钟穿越长江 | AI攻美失业救济系统 17州暂停 | Anthropic解禁海啸倒数，“危险人物”登《时代》封面 | 指数环球商品外汇 | 国金观点 | 港股大市分析
+  - 其他: 恒生指数22227.41-197.02(-0.88%)
+                    etnet.com.hk@copyright | 国企指数7533.42-7.99(-0.11%)
                     etnet.com.hk@copyright | 理财/管理 | 时尚艺术 | 健康人生
 
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 富途早報 | 融資錢慌引發算力鏈拋售，AI又迎鬼故事；華爾街擔憂聯儲局收緊過度，特朗普對加息表達失望；韓國總統李在明稱股市仍被低估 | 黃仁勳迎10天內第三場國會「拷問」，英偉達擬收緊海外AI算力管控 | Anthropic將AI自動化研發風險評級從「低」上調至「不確定」，將AI「目標偏離風險」評級上調至「低」 | 特朗普對沃什不滿升級！批評其不願與理事會交鋒以降低利率，將美股下跌歸咎於聯儲局 | 中金：聯合解讀中央經濟工作會議 | 中信建投五問港股：何時走出低谷窗口？ | 美國大型銀行股跌入熊市：聯儲局加息預期升溫，金融板塊全線承壓 | Meta展示「大腦感知解碼器」：憑腦部掃描重建視頻、聲音和語言，AI距離讀心還有多遠？
-  - 其他: 美股收盤 | AI融資恐慌疊加通脹升溫，三大指數重挫3%，英偉達跌超5%；部分中概股逆勢走強，蔚來、小鵬漲超7%；美元創21個月新高，黃金大跌 | Nscale董事會考慮出售西弗吉尼亞旗艦數據中心，知情人士稱出售是最後手段 | Anthropic CEO點名黃仁勳、扎克伯格「不懂AI」：AI安全不是修Bug那麼簡單，網友質疑：自我高估？ | 聯儲局敲定巴塞爾協議最終規則，華爾街大行獲600億美元鬆綁，分紅與放貸空間擴大 | 全球多行業網絡安全警報頻傳，一文梳理本季度重大故障與數據泄露事件
+  - 头版/首屏: 油價重挫！內塔尼亞胡下臺、美國會施壓，伊朗戰事降級預期重燃 | 週五盤後調整！納指100年末重組：誰將入局，誰將出局？ | 央行：堅定維護貨幣、債券、股票、外匯等金融市場穩定運行 | 特朗普對沃什不滿升級！批評其不願與理事會交鋒以降低利率，將美股下跌歸咎於聯儲局 | 港交所就將GEM併入主板及新設有限度交易機制刊發諮詢文件 | 一圖前瞻 | 甲骨文業績12月14日盤後放榜：雲業務有望保持高增長，聚焦訂單交付與現金回報節奏 | 存儲行情面臨重定價？馬斯克與SemiAnalysis齊聲看空：90%毛利率「不可持續」，客戶已在削減配置 | 黃仁勳迎10天內第三場國會「拷問」，英偉達擬收緊海外AI算力管控
+  - 其他: 美股大跌卻沒人買債，美銀：硬着陸風險仍被低估，抱團防禦股或補跌 | 本週美股牛股 | Roblox本週累計漲超17%，用戶活躍度回暖疊加AI賦能遊戲創作；Applovin漲超13%，大行密集唱好；科帕特漲近13%，現金流充沛疊加大規模回購 | 大摩相信AI的「最差情景」已不會發生！但「抄底時間尚早」 | 北水掃貨港股超88億港元，淨買入騰訊控股超13億港元，淨賣出百濟神州逾13億港元 | 期權收租｜AI融資擔憂引爆拋售，英偉達單日重挫5%逼近前低
 
 ## 二、跨站主题（多站出现 = 更重要）
 
-- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
-- **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
-- **伊朗/中东局势** — 出现于: Yahoo Finance (EN) (1 站)
+- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中) (4 站)
+- **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
+- **伊朗/中东局势** — 出现于: Yahoo Finance (EN), 富途资讯 (繁中) (2 站)
 - **油价/能源/霍尔木兹** — 出现于: Yahoo Finance (EN) (1 站)
-- **加密货币** — 出现于: SCMP (EN/中) (1 站)
 - **美联储/利率** — 出现于: Yahoo Finance (EN) (1 站)
+- **中国重大政策/两会** — 出现于: 富途资讯 (繁中) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
-- 科技股/个股（3 站）
-- 中国/欧盟（2 站）
-- 伊朗/中东局势（1 站）
+- 科技股/个股（4 站）
+- 中国/欧盟（3 站）
+- 伊朗/中东局势（2 站）
 - 油价/能源（1 站）
-- 加密货币（1 站）
 - 美联储/利率（1 站）
+- 中国政策（1 站）
 - 关税/贸易政策（0 站）
+- 加密货币（0 站）
 - 就业/经济数据（0 站）
 - 黄金/大宗商品（0 站）
-- 中国政策（0 站）

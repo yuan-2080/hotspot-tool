@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：早间**
-**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
+**当前模式：晚间**
+**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`早间热点线索 · 2026年12月11日`
+`晚间热点线索 · 2026年12月11日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 早间模式操作指令
+## 晚间模式操作指令
 
-聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
+聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
 
 重点关注（按重要性排序写入）：
-1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
-2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
-3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
-4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
+1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
+2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
+3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
+4. 其他值得今晚关注的美股消息
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121109
+抓取时间: 2026121120
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
-- Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns
-- Lawmakers move to limit Trump's government equity stakes in annual defense funding bill
+- U.S. markets open in 2h 30m
+- Fed hike collides with stocks' worst December start since 1980: Chart of the Day
+- Stocks fall as investors go risk-off amid AI, Fed worries
+- The Fed could nuke stocks in 2027
+- Stocks fall as investors go risk-off amid AI, Fed worries
+- The Fed could nuke stocks in 2027
+- Arc'teryx is eating Lululemon's lunch. Its CEO just explained why.
 - Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off
-- Lawmakers move to limit Trump's government equity stakes in annual defense funding bill
-- Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off
-- Nvidia CEO Huang announces new export controls to prevent smuggling
-- Amazon is losing the battle against Mamdani in delivery worker battle
-- Big Oil made $1 trillion off the Iran war in 2026
-- Costco attracts shoppers looking for cheap gas, emergency supplies
+- Here's why mortgage rates may stay stuck above 7% next year
+- Government data just showed how much the Iran war has driven inflation
 - Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street
-- Grocery prices climb at fastest pace since 2023, and produce is the problem
+- Big Oil made $1 trillion off the Iran war in 2026
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
+- Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee
+- AI stocks are getting hammered. Data center delays and power grid fears are why
+- Nscale begins 'managed ramp-down' at Anthropic-backed data center
 - Alex Karp: One AI winner would be 'disastrous' for the US
-- AI bust would hit dollar harder than dot-com, Deutsche Bank says
-- Wall Street WhatsApp retention rules to get SEC overhaul
-- Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard
 - Popular
-- Bill Gates is shorting Tesla to the tune of $500M, Musk confirms
 - Airfares surge 30% as fuel costs drive ticket prices higher
+- Paying off your mortgage doesn't mean your house is paid for
 
 ## Benzinga (EN)
 
@@ -140,32 +140,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- ‘Our journey’: Jacky Liang’s death ripples through shared Asian identities
-- Economy, Trade & Business
-- Trump says US will extend China trade truce ahead of G20 meeting with Xi
-- Society
-- In Focus | How are mainland Chinese clients helping remake Hong Kong’s beauty scene?
-- Diplomacy
-- Jacky Liang’s murder case has global resonance as Asian-American anger grows
+- Zhuhai air show: CASIC offers full coastal defence package – from space to missiles
+- Science
+- Top materials chemist Dai Liming joins elite university in China from Australia
+- Law and Crime
+- Police arrest man over unauthorised UK ATM withdrawals from Hong Kong accounts
+- Global Economy
+- Chinese firms in EU turn cautious as rules add to business costs: report
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Asians living in the US are reflecting on their migrant experience amid rising fears of discrimination and attacks against the community.
-- The nature of the crime, Liang’s backstory and disturbing social implications stir up emotions in communities across New York.
-- Military
-- China prioritised: US Army reassigns Typhon missile battalion to Pacific command
-- Given Tomahawk’s range, systems could complicate Beijing’s military operations around Taiwan and across the western Pacific.
-- China Business
-- China property developers face prolonged funding strain despite Beijing’s pledge
-- State-backed firms turn to equity financing while weaker developers face creditor action, highlighting the uneven recovery across the sector.
-- United States & Canada
-- Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance
+- Integrated approach is part of a bigger shift away from selling separate weapons systems and brings in uncrewed vehicles.
+- Only 15 per cent of firms plan to increase EU investment by more than 20 per cent in 2026, though nearly half still expect to raise overall levels.
+- Tech Trends
+- China’s use of RISC-V chips to triple as edge AI applications grow
+- Growth will come as computing demand shifts from data centres to user devices including robots, expert says.
+- OpenAI opens first China subsidiary as it builds out hardware ambitions
+- The Shanghai-based entity, Aolian, was set up in October with registered capital of 500,000 yuan as the AI giant expands into consumer electronics.
+- Economics
+- Why more Chinese firms are trimming Singapore plans – but staying put
+- Facing higher costs and US chip curbs, more Chinese firms are keeping headquarters in Singapore while shifting factories next door.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 憧憬政策加力内需股受捧，边类股份最值博？
-- 内地11月CPI按年升0.6% 创4个月低
-- 日逾50机场系统故障 港同受影响
-- 加息未止VS减息将近，看穿沃什“既要且要”
+- 美加息四分一厘港银跟加，地产股股价仍向好更值博？
+- 崇太长江隧道贯通 高铁2分钟穿越长江
+- AI攻美失业救济系统 17州暂停
+- Anthropic解禁海啸倒数，“危险人物”登《时代》封面
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22424.43-18.86(-0.08%)
+- 恒生指数22227.41-197.02(-0.88%)
                     etnet.com.hk@copyright
-- 国企指数7541.41+22.46(+0.30%)
+- 国企指数7533.42-7.99(-0.11%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,33 +187,33 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 融資錢慌引發算力鏈拋售，AI又迎鬼故事；華爾街擔憂聯儲局收緊過度，特朗普對加息表達失望；韓國總統李在明稱股市仍被低估
-- 黃仁勳迎10天內第三場國會「拷問」，英偉達擬收緊海外AI算力管控
-- Anthropic將AI自動化研發風險評級從「低」上調至「不確定」，將AI「目標偏離風險」評級上調至「低」
+- 油價重挫！內塔尼亞胡下臺、美國會施壓，伊朗戰事降級預期重燃
+- 週五盤後調整！納指100年末重組：誰將入局，誰將出局？
+- 央行：堅定維護貨幣、債券、股票、外匯等金融市場穩定運行
 - 特朗普對沃什不滿升級！批評其不願與理事會交鋒以降低利率，將美股下跌歸咎於聯儲局
-- 中金：聯合解讀中央經濟工作會議
-- 中信建投五問港股：何時走出低谷窗口？
-- 美國大型銀行股跌入熊市：聯儲局加息預期升溫，金融板塊全線承壓
-- Meta展示「大腦感知解碼器」：憑腦部掃描重建視頻、聲音和語言，AI距離讀心還有多遠？
+- 港交所就將GEM併入主板及新設有限度交易機制刊發諮詢文件
+- 一圖前瞻 | 甲骨文業績12月14日盤後放榜：雲業務有望保持高增長，聚焦訂單交付與現金回報節奏
+- 存儲行情面臨重定價？馬斯克與SemiAnalysis齊聲看空：90%毛利率「不可持續」，客戶已在削減配置
+- 黃仁勳迎10天內第三場國會「拷問」，英偉達擬收緊海外AI算力管控
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美股收盤 | AI融資恐慌疊加通脹升溫，三大指數重挫3%，英偉達跌超5%；部分中概股逆勢走強，蔚來、小鵬漲超7%；美元創21個月新高，黃金大跌
-- Nscale董事會考慮出售西弗吉尼亞旗艦數據中心，知情人士稱出售是最後手段
-- Anthropic CEO點名黃仁勳、扎克伯格「不懂AI」：AI安全不是修Bug那麼簡單，網友質疑：自我高估？
-- 聯儲局敲定巴塞爾協議最終規則，華爾街大行獲600億美元鬆綁，分紅與放貸空間擴大
-- 全球多行業網絡安全警報頻傳，一文梳理本季度重大故障與數據泄露事件
-- 成交額 TOP20｜博通績後逆勢漲2%，成芯片股中的「避險孤島」；黃仁勳迎第三場國會「拷問」，英偉達逼近年內低點；亞馬遜再籤火箭大單，劍指馬斯克「星鏈」
-- 黃仁勳國會作證前特朗普發聲：仍盼其儘快重返英偉達，但支持「總有底線」
-- 聯儲局敲定銀行資本新規，資本要求「溫和下降」，華爾街迎來重大勝利
-- 1月加息預期無礙！「新聯儲局通訊社」：11月CPI不會改變聯儲局轉鷹共識
-- 谷歌推出兩款AI語音轉錄模型，針對實時語音識別和長音頻批轉錄，轉錄準確率明顯提升
+- 美股大跌卻沒人買債，美銀：硬着陸風險仍被低估，抱團防禦股或補跌
+- 本週美股牛股 | Roblox本週累計漲超17%，用戶活躍度回暖疊加AI賦能遊戲創作；Applovin漲超13%，大行密集唱好；科帕特漲近13%，現金流充沛疊加大規模回購
+- 大摩相信AI的「最差情景」已不會發生！但「抄底時間尚早」
+- 北水掃貨港股超88億港元，淨買入騰訊控股超13億港元，淨賣出百濟神州逾13億港元
+- 期權收租｜AI融資擔憂引爆拋售，英偉達單日重挫5%逼近前低
+- 港交所發諮詢文件建議GEM併入主板 合規成本不變、不設過渡期
+- CoreWeave、NEBIUS、IREN雪上加霜：博通明確新雲合作條件，訂單須有五大核心客戶背書
+- 發達經濟體債務危機逼近！美日法英都難獨善其身，2027年或成全球債市大考
+- 收市速睇 | 三大指數漲跌不一，恒指跌0.88%，科指漲0.31%；科網、汽車股多數上揚，蔚來漲近8%，美團漲超6%；MINIMAX大漲超22%
+- MiniMax宣佈分級開放大模型，M4內部版已攻破多項密碼學難題！
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 伊朗/中东: Yahoo Finance (EN)
+- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
+- 伊朗/中东: Yahoo Finance (EN), 富途资讯 (繁中)
 - 油价/霍尔木兹: Yahoo Finance (EN)
-- 加密货币: SCMP (EN/中)
 - 美联储: Yahoo Finance (EN)
+- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
