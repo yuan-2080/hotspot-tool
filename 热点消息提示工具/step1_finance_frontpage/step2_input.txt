@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121020
+抓取时间: 2026121109
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Huang faces Congress on China spying risks
-- Nasdaq 100 futures fall as Nscale's cash crunch hits sentiment
-- November CPI is expected to show 'problematic' inflation picture
-- Nasdaq 100 futures fall as Nscale's cash crunch hits sentiment
-- November CPI is expected to show 'problematic' inflation picture
-- House passes limits on Washington officials' stock trading
-- House passes ban on Chinese cars in bipartisan deal
-- Goldman warns the next Fed hike could come sooner
-- 'The Fed is fighting the wrong battle,' Apollo's Sløk says
-- Oracle's AI spree has its debt priced like junk: Chart of the Day
-- Nvidia-backed CoreWeave prepares for an AI winter
+- U.S. markets closed
+- Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns
+- Lawmakers move to limit Trump's government equity stakes in annual defense funding bill
+- Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off
+- Lawmakers move to limit Trump's government equity stakes in annual defense funding bill
+- Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off
+- Nvidia CEO Huang announces new export controls to prevent smuggling
+- Amazon is losing the battle against Mamdani in delivery worker battle
+- Big Oil made $1 trillion off the Iran war in 2026
+- Costco attracts shoppers looking for cheap gas, emergency supplies
+- Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street
+- Grocery prices climb at fastest pace since 2023, and produce is the problem
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- China's illicit Nvidia chip trade sees prices jump 30%
-- Constant cyberattack news may lull the public: BofA
-- Nvidia just put a giant warning label on its own stock
-- SpaceX clears key hurdle toward $50B Arizona data center
+- Alex Karp: One AI winner would be 'disastrous' for the US
+- AI bust would hit dollar harder than dot-com, Deutsche Bank says
+- Wall Street WhatsApp retention rules to get SEC overhaul
+- Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard
 - Popular
-- What the Fed rate call means for your savings and loan
 - Bill Gates is shorting Tesla to the tune of $500M, Musk confirms
+- Airfares surge 30% as fuel costs drive ticket prices higher
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Developing | China focuses on security, domestic demand amid ‘global shifts’ at key meeting
+- ‘Our journey’: Jacky Liang’s death ripples through shared Asian identities
+- Economy, Trade & Business
+- Trump says US will extend China trade truce ahead of G20 meeting with Xi
+- Society
+- In Focus | How are mainland Chinese clients helping remake Hong Kong’s beauty scene?
 - Diplomacy
-- 3 European officials in 4 days rush to Beijing ahead of G20
-- Military
-- How do you stop a drone swarm? Arms makers in Zhuhai offer some answers
-- Education
-- Hong Kong to lift university research budget by 12% to over HK$2.8 billion
+- Jacky Liang’s murder case has global resonance as Asian-American anger grows
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Beijing says country must adapt to ‘accelerating’ changes in the global order at central economic work conference, which sets agenda for 2027.
-- Christine Choi details talent, knowledge transfer and funding as RGC backs over 2,100 projects and three HKUST researchers win awards.
-- Tech
-- Chinese AI champion DeepSeek said to target US$250b valuation in Shanghai IPO
-- Start-up said to be seeking nearly threefold jump from October valuation and aiming to file by early February for mid-2027 Star Market debut.
-- Policy
-- US AI chip curbs on China freeze Southeast Asia data centre projects: sources
-- Owners said to be delaying projects in Malaysia and Thailand, hoping expected US-China trade negotiations next month bring a thaw.
-- Politics
-- A rare sight: China’s Peng Liyuan makes public appearance in military uniform
+- Asians living in the US are reflecting on their migrant experience amid rising fears of discrimination and attacks against the community.
+- The nature of the crime, Liang’s backstory and disturbing social implications stir up emotions in communities across New York.
+- Military
+- China prioritised: US Army reassigns Typhon missile battalion to Pacific command
+- Given Tomahawk’s range, systems could complicate Beijing’s military operations around Taiwan and across the western Pacific.
+- China Business
+- China property developers face prolonged funding strain despite Beijing’s pledge
+- State-backed firms turn to equity financing while weaker developers face creditor action, highlighting the uneven recovery across the sector.
+- United States & Canada
+- Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -62,7 +62,7 @@
 - 憧憬政策加力内需股受捧，边类股份最值博？
 - 内地11月CPI按年升0.6% 创4个月低
 - 日逾50机场系统故障 港同受影响
-- 英伟达10-Q大限近，完美风暴酝二次出局？
+- 加息未止VS减息将近，看穿沃什“既要且要”
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -84,31 +84,32 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 比聯儲局決議還重要！美國11月CPI今晚來襲，加息劇本會否改寫？
-- 亞馬遜加碼AI硬件！計劃2027年起推出一系列移動設備，將Alexa帶出家庭
-- 中金：聯儲局加息還能走多遠？美股、美債、黃金定價了幾次加息，後續如何演繹？
-- 加息預期與CPI博弈，美債市場陷入觀望
-- 中信建投：港股五問
-- 美國衆議院通過法案：禁止總統、國會議員炒股
-- 「新聯儲局通訊社」：沃什明年將面臨艱難抉擇，繼續加息可能引爆股市與信貸風險
-- 中央經濟工作會議在北京舉行 習近平發表重要講話
+- 富途早報 | 融資錢慌引發算力鏈拋售，AI又迎鬼故事；華爾街擔憂聯儲局收緊過度，特朗普對加息表達失望；韓國總統李在明稱股市仍被低估
+- 黃仁勳迎10天內第三場國會「拷問」，英偉達擬收緊海外AI算力管控
+- Anthropic將AI自動化研發風險評級從「低」上調至「不確定」，將AI「目標偏離風險」評級上調至「低」
+- 特朗普對沃什不滿升級！批評其不願與理事會交鋒以降低利率，將美股下跌歸咎於聯儲局
+- 中金：聯合解讀中央經濟工作會議
+- 中信建投五問港股：何時走出低谷窗口？
+- 美國大型銀行股跌入熊市：聯儲局加息預期升溫，金融板塊全線承壓
+- Meta展示「大腦感知解碼器」：憑腦部掃描重建視頻、聲音和語言，AI距離讀心還有多遠？
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 北水拋售港股超76億港元，淨買入騰訊控股超5億港元，淨賣出南方恒生科技超9億港元
-- 營收指引疲弱拖累Adobe績後下跌！「大空頭」稱看到抄底機會：複雜業務模式提供競爭優勢
-- 機會速遞 | Unity股價創年内新高！AI廣告收入翻倍，遊戲引擎迎來盈利拐點？
-- 據路透：DeepSeek目標IPO估值約2500億美元，計劃在2月初前提交上海IPO文件
-- SpaceX回擊AT&T「借道囤積頻譜」指控：斥爲「荒謬陰謀論」，敦促FCC放行80億美元交易
-- 期权收租｜芯片法案回購禁令到期點燃買盤！美光單日飆漲11%挑戰20日均線
-- 世界黃金協會展望2027年黃金市場：貨幣政策走向成關鍵變量 金價仍具上行空間
-- 收市速睇 | 三大指數漲跌不一，科指漲0.74%；科網、汽車股多數上行，快手、京東漲近2%，小鵬漲近7%；MINIMAX漲超5%，智譜漲近4%
-- 英偉達警告新雲夥伴面臨融資風險 CoreWeave、NEBIUS和Iren股價承壓
-- 聯儲局加息的最後「一公里」?
+- 美股收盤 | AI融資恐慌疊加通脹升溫，三大指數重挫3%，英偉達跌超5%；部分中概股逆勢走強，蔚來、小鵬漲超7%；美元創21個月新高，黃金大跌
+- Nscale董事會考慮出售西弗吉尼亞旗艦數據中心，知情人士稱出售是最後手段
+- Anthropic CEO點名黃仁勳、扎克伯格「不懂AI」：AI安全不是修Bug那麼簡單，網友質疑：自我高估？
+- 聯儲局敲定巴塞爾協議最終規則，華爾街大行獲600億美元鬆綁，分紅與放貸空間擴大
+- 全球多行業網絡安全警報頻傳，一文梳理本季度重大故障與數據泄露事件
+- 成交額 TOP20｜博通績後逆勢漲2%，成芯片股中的「避險孤島」；黃仁勳迎第三場國會「拷問」，英偉達逼近年內低點；亞馬遜再籤火箭大單，劍指馬斯克「星鏈」
+- 黃仁勳國會作證前特朗普發聲：仍盼其儘快重返英偉達，但支持「總有底線」
+- 聯儲局敲定銀行資本新規，資本要求「溫和下降」，華爾街迎來重大勝利
+- 1月加息預期無礙！「新聯儲局通訊社」：11月CPI不會改變聯儲局轉鷹共識
+- 谷歌推出兩款AI語音轉錄模型，針對實時語音識別和長音頻批轉錄，轉錄準確率明顯提升
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 就业数据: SCMP (EN/中)
-- 黄金/大宗: Yahoo Finance (EN)
+- 伊朗/中东: Yahoo Finance (EN)
+- 油价/霍尔木兹: Yahoo Finance (EN)
+- 加密货币: SCMP (EN/中)
 - 美联储: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
