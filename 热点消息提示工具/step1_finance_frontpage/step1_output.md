@@ -3,16 +3,16 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets open in 2h 30m | Fed hike collides with stocks' worst December start since 1980: Chart of the Day | Stocks fall as investors go risk-off amid AI, Fed worries | The Fed could nuke stocks in 2027 | Stocks fall as investors go risk-off amid AI, Fed worries | The Fed could nuke stocks in 2027 | Arc'teryx is eating Lululemon's lunch. Its CEO just explained why. | Trump chastises Fed for rate hike, blames central bank for steep stock market sell-off
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee | AI stocks are getting hammered. Data center delays and power grid fears are why
+  - 头版/首屏: U.S. markets closed | Microsoft's president says Washington is running out of time on AI | Calls to 'Sell America' give way to global rush into dollar | Costco rolls out a big change to the shopping experience | Calls to 'Sell America' give way to global rush into dollar | Costco rolls out a big change to the shopping experience | AI infrastructure stocks face two key tests as Lutnick heads to Congress | Chewy bets on pet health as pet insurance searches climb
+  - 其他: Top Stories | Markets & Economy | Your Money | IRS tax changes: Moves to make before Dec. 31 | What experts say about how much to save in cash
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Zhuhai air show: CASIC offers full coastal defence package – from space to missiles | Science | Top materials chemist Dai Liming joins elite university in China from Australia | Law and Crime | Police arrest man over unauthorised UK ATM withdrawals from Hong Kong accounts | Global Economy | Chinese firms in EU turn cautious as rules add to business costs: report
-  - 其他: Integrated approach is part of a bigger shift away from selling separate weapons systems and brings in uncrewed vehicles. | Only 15 per cent of firms plan to increase EU investment by more than 20 per cent in 2026, though nearly half still expect to raise overall levels. | Tech Trends | China’s use of RISC-V chips to triple as edge AI applications grow | Growth will come as computing demand shifts from data centres to user devices including robots, expert says.
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Why 2.6 million Chinese turn to historian Alan Macfarlane for life and AI advice | Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage | Cathay eyes over 10% returns, to spend well beyond HK$150 billion on expansion | G20 risks first summit with no joint declaration as China, Global South defy US | Military | How will China’s navy balance Sichuan’s role as drone carrier and assault ship? | Formula One (F1)
+  - 其他: Author sees differences between the West’s ‘binary’ philosophies and the Confucian ‘both/and’ view that calls to mind quantum theory. | Brazil, China, Russia, Indonesia and the African Union oppose Washington’s trade language, with Trump left only with a chair’s statement. | The Type 076 warship has a range of advanced features, but its dual roles mean that compromises will have to be made. | ‘Only correct’ Formula 1 opens up to China team, says motorsport boss Ben Sulayem | FIA president Mohammed Ben Sulayem says there has been interest, but motorsport not interested in just any entrant.
 
 - **经济通 (繁中)** ✓
   - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 美加息四分一厘港银跟加，地产股股价仍向好更值博？ | 崇太长江隧道贯通 高铁2分钟穿越长江 | AI攻美失业救济系统 17州暂停 | Anthropic解禁海啸倒数，“危险人物”登《时代》封面 | 指数环球商品外汇 | 国金观点 | 港股大市分析
@@ -23,27 +23,26 @@
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 油價重挫！內塔尼亞胡下臺、美國會施壓，伊朗戰事降級預期重燃 | 週五盤後調整！納指100年末重組：誰將入局，誰將出局？ | 央行：堅定維護貨幣、債券、股票、外匯等金融市場穩定運行 | 特朗普對沃什不滿升級！批評其不願與理事會交鋒以降低利率，將美股下跌歸咎於聯儲局 | 港交所就將GEM併入主板及新設有限度交易機制刊發諮詢文件 | 一圖前瞻 | 甲骨文業績12月14日盤後放榜：雲業務有望保持高增長，聚焦訂單交付與現金回報節奏 | 存儲行情面臨重定價？馬斯克與SemiAnalysis齊聲看空：90%毛利率「不可持續」，客戶已在削減配置 | 黃仁勳迎10天內第三場國會「拷問」，英偉達擬收緊海外AI算力管控
-  - 其他: 美股大跌卻沒人買債，美銀：硬着陸風險仍被低估，抱團防禦股或補跌 | 本週美股牛股 | Roblox本週累計漲超17%，用戶活躍度回暖疊加AI賦能遊戲創作；Applovin漲超13%，大行密集唱好；科帕特漲近13%，現金流充沛疊加大規模回購 | 大摩相信AI的「最差情景」已不會發生！但「抄底時間尚早」 | 北水掃貨港股超88億港元，淨買入騰訊控股超13億港元，淨賣出百濟神州逾13億港元 | 期權收租｜AI融資擔憂引爆拋售，英偉達單日重挫5%逼近前低
+  - 头版/首屏: 富途早報 | G20峰會今日啓幕，特朗普表示望延長現有關稅安排；AI融資需求急劇膨脹，博通已協助籌資980億美元；納斯達克100指數調倉落地，Anthropic入選、CoreWeave出局 | 年度盤點 | 見證歷史！2026十大財經大事回顧：沃什上任聯儲局，AI巨頭Anthropic創最大IPO，巴菲特謝幕 | 美股年底反彈夢碎?華爾街警惕再探底：市場悲觀情緒尚未到位 或需經歷更猛烈「出清」 | 一週前瞻 | 美國PPI、零售銷售來襲！G20峰會在邁阿密舉行；甲骨文、美光業績考驗AI行情，美股迎年內最後一個「四巫日」；美商務部長將就英偉達芯片出口作證 | AI的FOMO與盈利擔憂拉鋸延續至2027：美股「大盤平靜、個股劇震」成新常態 | 「拋售美國」論調退潮！AI繁榮與高利率撐起美元強勢週期 華爾街押注漲勢延續 | 中金2027年度展望 | 中國宏觀：向效率要內需 | 美銀多視角研判美股：熊市預警4項亮起，AI行情或到2028年中才見頂！
+  - 其他: 「零人藥企」要來了？前微軟研究員預言：AI實驗室或成新一代製藥巨頭 | 無懼市場拋售和特朗普壓力？聯儲局多位官員「鷹言鷹語」：通脹陰霾未散！ | 習近平離京赴邁阿密出席二十國集團領導人第二十一次峰會 | 「並不特別關注股市」！華爾街熱議沃什這句話：2018會再現嗎？ | 隱身多年再現減持動向？黃崢關聯主體擬出售約5.6億元拼多多股份
 
 ## 二、跨站主题（多站出现 = 更重要）
 
 - **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中) (4 站)
-- **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
-- **伊朗/中东局势** — 出现于: Yahoo Finance (EN), 富途资讯 (繁中) (2 站)
-- **油价/能源/霍尔木兹** — 出现于: Yahoo Finance (EN) (1 站)
+- **油价/能源/霍尔木兹** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
+- **美国关税（15%等）** — 出现于: Yahoo Finance (EN) (1 站)
 - **美联储/利率** — 出现于: Yahoo Finance (EN) (1 站)
-- **中国重大政策/两会** — 出现于: 富途资讯 (繁中) (1 站)
+- **中国/欧盟** — 出现于: SCMP (EN/中) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
 - 科技股/个股（4 站）
-- 中国/欧盟（3 站）
-- 伊朗/中东局势（2 站）
-- 油价/能源（1 站）
+- 油价/能源（2 站）
+- 关税/贸易政策（1 站）
 - 美联储/利率（1 站）
-- 中国政策（1 站）
-- 关税/贸易政策（0 站）
+- 中国/欧盟（1 站）
+- 伊朗/中东局势（0 站）
 - 加密货币（0 站）
 - 就业/经济数据（0 站）
 - 黄金/大宗商品（0 站）
+- 中国政策（0 站）
