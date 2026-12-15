@@ -1,32 +1,32 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121420
+抓取时间: 2026121509
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- G20 summit kicks off in Miami with Trump playing host
-- Stocks waver with AI trade in focus
-- Anthropic scores fresh wave of buy ratings as research curbs end
-- Stocks waver with AI trade in focus
-- Wall Street sees double-digit stock gains in 2027
-- Anthropic scores fresh wave of buy ratings as research curbs end
-- Trump signals possible veto of key defense bill over Iran limits
+- U.S. markets closed
+- Oracle stock jumps after earnings and revenue top Wall Street's expectations
+- Trump announces new trade agreements with Vietnam, India at G20
+- Chipotle stock drops after removing non-stick grills due to backlash
+- Trump announces new trade agreements with Vietnam, India at G20
+- Chipotle stock drops after removing non-stick grills due to backlash
+- Xi calls for 'unfettered trade' while seated next to Trump at G20
 - Nvidia investors may be walking into a dangerous trap
-- Oil rebounds from 4-month lows on fear of more Houthi attacks
-- The days of BOJ's 'magic' guidance for markets may be numbered
-- Retail traders are choosing cash over stocks as rate fears grow
+- Trump Media shareholders greenlight merger with nuclear fusion firm
+- These are the changes the Nasdaq-100 is making to the index next week
+- Boeing's 777X hits another snag, putting first deliveries at risk
+- Amazon stock forecast 2027: Why one Wall Street bank sees big gains
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Anthropic shares fall in extended trade as big lockup expiry looms
-- OpenAI Astra 6.3 off to strong start after prior model's stumble
-- Anthropic CEO says none of its models too dangerous to release
-- China has spent $5T in global industrial policy 'arms race'
+- Wall Street's cybersecurity worries are spreading to Main Street
+- OpenAI will let users control computers by voice at human speed
+- Apple delays controversial watch AI listening features indefinitely
+- AMD just delivered a massive AI demand signal
 - Popular
-- Anthropic CEO: AI is building its own successors, ready to 'snowball'
+- Warren Buffett leaves longtime employees millions
 - Georgia woman accused of exploiting Walmart checkout glitch
 
 ## Benzinga (EN)
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Xi gets red-carpet welcome in Miami as other G20 leaders make low-key arrivals
+- World leaders begin arriving at Mar-a-Lago for Trump’s G20 dinner
+- China could restrict rare earth exports if US passes new chip controls: analyst
 - Diplomacy
-- Jacky Liang’s son attends New York subway vigil in weekend of global protest
-- Science
-- From defence to civilian research, more names vanish from China’s top academy list
-- Politics
-- Stronger Communist Party key to Hong Kong prosperity, stability: Beijing delegates
+- Tariffs vs open trade: Trump, Xi set out competing hopes before Tuesday meeting
+- Hong Kong
+- Cleaner not solely to blame for toilet death, Hong Kong unionist and lawmaker say
+- At G20, Xi drinks from his own flask again
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Contrast between Chinese leader’s reception and that of traditional US allies India, Japan and Britain suggests where Trump’s focus lies.
-- Representatives stress city must improve governance efficacy and strengthen interdepartmental collaboration to deliver its first five-year blueprint.
-- Inside Xi Jinping’s non-stop Beijing-Miami flight for G20 talks with Trump
-- Direct routing allows Chinese delegation to land in Miami in under 14 hours, shaving seven hours off standard airline schedules.
+- Trump voices confidence in extending US-China trade truce as Xi urges greater economic cooperation ahead of Tuesday’s talks
+- But Beijing could loosen restrictions if Washington removes tough new chip controls from defence bill, analyst says.
+- The Chinese president’s preference reflects a familiar custom back home, while Donald Trump appears to stick to his beloved Diet Coke.
+- Teen pleads not guilty to murder in New York subway of Chinese chef Jacky Liang
+- The fatal New York subway attack has galvanised Asian communities across the US and fuelled demands for juvenile justice reform.
 - China Economy
-- China’s first nuclear project with private capital connects new reactor to grid
-- The Sanao nuclear power plant reactor is to enter a load-testing phase, performance checks before entering commercial operation next year.
-- Policy
-- In Focus | Can China and the US set up AI guard rails at the G20 in Miami?
-- As a major wave of AI-enabled cyberattacks hit governments, infrastructure and businesses, world leaders are calling for tougher regulation.
+- How the Zhuhai air show revealed China’s tech prowess – and economic divides
+- Behind the surface glitz of Zhuhai’s air show, the city’s economic cracks are widening as officials scramble to defuse Huafa’s debt crisis.
+- The US$4,000 dress that opened G20 Miami – and the ones who didn’t bother
+- At the economic gathering, the world’s leaders and officials brought their diplomatic agendas and a surprisingly wide range of dress codes.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -71,9 +71,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22352.77+125.36(+0.56%)
+- 恒生指数22332.37+104.96(+0.47%)
                     etnet.com.hk@copyright
-- 国企指数7595.26+61.84(+0.82%)
+- 国企指数7587.75+54.33(+0.72%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,32 +84,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 年度盤點 | 見證歷史！2026十大財經大事回顧：沃什上任聯儲局，AI巨頭Anthropic創最大IPO，巴菲特謝幕
-- 美銀哈特尼特警告：逃離AI的「Cloud 9」交易已過度擁擠，美股避風港或成最佳做空標的
-- AI全面崩盤、主權債危機、網絡攻擊風暴…一文盤點2027年十大潛在「黑天鵝」
-- 北水加倉港股近51億港元，淨買入MINIMAX-W近7億港元，淨賣出華虹宏力超3億港元
-- 中國證監會：加力發揮「國家隊」穩市作用，支持中央匯金公司發揮類「平準基金」功能
-- 甲骨文業績期權指南：業績盤後來襲，雲業務高增長能否轉化為現金流？
-- 央行：前十一個月社會融資規模增量累計爲30.21萬億元；11月末M2餘額361.04萬億元，同比增長7.1%； 前十一個月人民幣貸款增加11.64萬億元
-- 取代英偉達！美光或成標普500盈利增長頭號推手，業績大考週四來襲
+- 富途早報 | 聯儲局官員稱仍需多次加息，緊縮政策起效；華爾街九大投行看好明年美股，主因盈利增長與加息結束；MiniMax推M4高速版，DeepSeek更新Flash 1214
+- 甲骨文上季雲基建營收增近150%，四年AI投資獲資金保障，但RPO意外縮水、資本開支創紀錄
+- 甲骨文電話會： 提前交付OpenAI超級數據中心，預計2028財年下半年現金流轉正
+- 年度盤點 | 2026資產回顧：地緣衝突推動原油勁升36%奪魁，加密腰斬白銀重挫，2027能否迎來拐點？
+- OpenAI推出Skydive語音控制電腦，Altman：交互變革堪比蘋果多點觸控屏幕
+- 中金：融資新政有望改善房企投資、籌資活動
+- Apple智能正式在中國上線，iPhone、iPad和Mac均可調用千問
+- MiniMax推出M4高速版：智能水平不變，輸出速度達原版2至3倍，API價格翻倍
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 期權收租｜納指100剔除CoreWeave納入Anthropic，CoreWeave單日重挫7.2%
-- 收市速睇 | 三大指數齊漲，科指漲2.04%；科網、新消費概念、汽車股走高，小米漲超4%，蜜雪集團漲近10%，長城汽車漲超14%；心動公司大漲超17%
-- Meta服務全球大規模宕機！Instagram逾3.4萬條報錯，Muse等AI應用同時受擾
-- 存儲超級週期走向劇烈分化? 摩通大砍三大存儲巨頭目標價，預判NAND於2027年率先見頂、HBM漲價潮延續至2028
-- GPT-6.3 Astra提振市場信心！OpenAI隱含估值反彈至1.4萬億美元，劍指2027年IPO
-- 一文讀懂：美股「通宵」交易首周 投資者都在買賣哪些票？
-- 英偉達受制20日均線，再試11月底支撐位，能否守住？
-- 三星電子、SK海力士合計市值佔KOSPI比重跌至44.59%，較6月高點57.10%大幅回落，外資持續拋售
-- 微軟故障接二連三：Azure雲服務全球大面積宕機，暫排除網絡攻擊
-- 特斯拉FSD訂閱地區名單新增「中國」，特斯拉中國客服人員：暫未收到相關通知
+- 美股收盤 | 三大指數跌超1%，標普、道指跌入調整區間；費半指數跌超3%，英偉達創年內新低；中概股蔚小理逆勢走強；黃金失守3700美元，比特幣跌破4.6萬美元
+- 黃仁勳G20晚宴行程一波三折：從未列入賓客名單、據悉受邀但不出席，到最新消息稱將赴宴
+- 成交額 TOP20｜Anthropic盤中再創新高，華爾街投行集體唱好；特斯拉逆勢漲近4%；英偉達跌超3%，完全回吐黃仁勳復出以來的的全部漲幅
+- AI黑客攻擊席捲美國政府機構！微軟漏洞遭利用，NASA、能源部等約80家機構受波及
+- 99%股東贊成合併，幣圈折戟後的特朗普傳媒正式牽手核聚變公司
+- 印度擬五年內向美採購5000億美元產品，包含GPU及其他數據中心相關產品
+- Cloudflare簽下86億美元七年AI大單，併發布"Cloudflare Everywhere"
+- 甲骨文2027財年Q2營收221億美元，同比增長38%；調整後EPS2.04美元，雲業務大漲80%
+- 美股三大指數均收跌超1%，Anthropic盤中再創新高
+- 谷歌推出Gemini AI智能體，正面迎戰Meta與OpenAI
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 伊朗/中东: Yahoo Finance (EN)
-- 油价/霍尔木兹: Yahoo Finance (EN)
-- 就业数据: Yahoo Finance (EN)
-- 中国政策/两会: 富途资讯 (繁中)
+- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
+- 美国关税: SCMP (EN/中)
+- 油价/霍尔木兹: SCMP (EN/中)
+- 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---
