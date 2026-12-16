@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：早间**
-**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
+**当前模式：晚间**
+**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`早间热点线索 · 2026年12月16日`
+`晚间热点线索 · 2026年12月16日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 早间模式操作指令
+## 晚间模式操作指令
 
-聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
+聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
 
 重点关注（按重要性排序写入）：
-1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
-2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
-3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
-4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
+1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
+2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
+3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
+4. 其他值得今晚关注的美股消息
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121609
+抓取时间: 2026121620
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
-- Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls
-- Amazon escalates threat to move delivery from NYC if Mamdani-backed bill passes
-- Brazil, Canada, Mexico to form group to counter Trump influence
-- Amazon escalates threat to move delivery from NYC if Mamdani-backed bill passes
-- Brazil, Canada, Mexico to form group to counter Trump influence
-- Trump, Xi dine tonight — trade, rare earths, chips may not be on the menu
-- Trump denies conflict in Vietnam trade deal as Hanoi Trump Tower swiftly greenlit
-- Oil holds near four-month low as Hormuz flows remain resilient
+- U.S. markets open in 2h 30m
+- Stocks drift higher, Nvidia rises
+- Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'
+- Anthropic's $125 billion cash burn problem is getting lost in the AI hype
+- Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'
+- Anthropic's $125 billion cash burn problem is getting lost in the AI hype
+- Amazon threatens to move NYC delivery over Mamdani bill
+- Bitcoin's 50% rout in 2026 deals blow to its hedging credentials
+- Palmer Luckey's startup wants to become a trillion-dollar bank
+- Gen Z counts on 401(k)s for retirement, but a third dipped in last year
+- Trump warns against pushing Jensen Huang's chip genius to China
 - Fed's Williams sees further rate hikes in 2027 as inflation fails to cool
-- UnitedHealth's 2027 profit view barely tops estimates as revenue outlook lags
-- Pfizer stock drops 5% on 2027 warning, dragging down health sector
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Tesla gets green light to sell its assisted-driving software across the EU
+- Why OpenAI's Skydive launch is drawing iPhone-level hype
+- Nvidia's $3T wipeout in just 49 sessions is one for the history books
+- Congress unlikely to pass defense bill, leaving chip curbs in limbo
 - Democrats propose AI data center tax that could raise $440B over 10 years
-- Nvidia stock hits new 2026 low with $2.8T in market cap wiped out since October
-- Our tech columnist tried OpenAI's Skydive app. Here's what happened.
 - Popular
+- Our tech columnist tried OpenAI's Skydive app. Here's what happened.
 - Retirees don't have enough saved: What blindsided them after they stopped working
-- Retirees: There's still time to take your 2026 RMD and avoid a tax hit
 
 ## Benzinga (EN)
 
@@ -140,32 +140,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Xi and Trump begin fourth meeting this year with AI guard rails in focus
-- In Focus | As the US-China AI race heats up, is Beijing happy playing second fiddle?
+- US ‘willing’ to export more chips to China, Trump tells Xi – as it happened
+- Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways
+- China’s AI investment surges 333%, overtaking finance as top capital magnet
 - Diplomacy
-- Xi offers to work with other G20 countries to improve global AI safeguards
-- Health & Environment
-- Is it time for Hong Kong to set legal social media age limits after health report?
-- G20 adopts ‘Doral Declaration’ without Brazil as China backs text after US spat
+- Beijing says Trump offers Xi more chips, affirms Taiwan stance at private dinner
+- Law and Crime
+- Hong Kong, mainland China and Australia seize 100m illicit cigarettes in huge bust
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- US president says safeguards on artificial intelligence could be the ‘most important’ topic of their talks
-- The country is betting that widespread adoption can deliver economic gains without matching US spending, but analysts warn of risks.
-- Washington issues a document endorsed by 17 guest nations and every member except Brasilia and the excluded South Africa.
-- Xi Jinping and Japan’s Takaichi speak for 90 seconds in rare encounter at G20
-- Exchange in Miami appeared to be longest between the two leaders since relations soured over the Japanese prime minister’s remarks on Taiwan.
-- Science
-- Why an ex-Microsoft AI materials scientist joined the brain drain from US to China
-- Business opportunities and everyday convenience draw young Chinese scientists and entrepreneurs home, says Deep Principle co-founder.
-- US lawmakers question TikTok’s independence from China’s ByteDance
-- Bipartisan scrutiny of the video-sharing platform focuses on its algorithm, data safeguards and continued reliance on its Chinese parent.
+- The two leaders discussed Taiwan, chips and stable ties over a 2½-hour dinner in Miami, marking their fourth meeting this year
+- The two leaders dined privately after the conclusion of the summit, which passed a declaration without Brazil’s signature
+- China is ahead of the EU in tech investment, according to a new index using data from S&P Global.
+- Policy
+- Xi Jinping warns of ‘pitfalls’ as China builds modern industrial system
+- In top Communist Party journal, president calls for strong progress in building a system underpinned by the real economy rather than new trends.
+- Big Tech
+- ‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi
+- The US president contrasted his real estate career with the rapid ascent of AI industry titans such as Anthropic CEO Dario Amodei.
+- China Economy
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 中国铜冶炼企业倡议减产，铜矿股弱势持续未宜沾手？
-- 中财办：今年中国GDP 预计增4.6%左右
-- 美越料签贸协 享近零关税待遇
-- 税源跟着消费走，股价抢跑数据前
+- 传英伟达暂停对华交付合规AI芯片,科技股受压可否低捞?
+- DeepSeek网页故障14分钟 本月第5次中断
+- 美印贸协3.9万亿 越南免35%关税
+- 小米、达子高位腰斩，估值修复各凭本事
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22126.36-206.01(-0.92%)
+- 恒生指数21956.81-169.55(-0.77%)
                     etnet.com.hk@copyright
-- 国企指数7535.62-52.13(-0.69%)
+- 国企指数7487.92-47.70(-0.63%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,31 +187,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 摩通料明年標普目標至7700點，關注融資收緊與AI投資風險；英偉達市值高位蒸發近3萬億美元，特朗普稱將看事態如何發展；「大空頭」伯裏看好港股，京東爲最大港股持倉
-- 聯儲局「三把手」威廉姆斯：需要繼續加息來遏制通脹
-- 華爾街齊聲造勢之下，解禁首日，Anthropic強勢創出新高
-- 年度盤點 | 2026年美股最勁板塊出爐！能源股逆襲，馬拉松原油年內漲114.7%領跑；AI硬件上演「過山車」行情，費城半導體漲幅收窄至25%，美光科技漲近160%
-- 不到50天，英偉達腰斬！華爾街：只能耐心，「捏着鼻子持有」
-- 英特爾被曝聯手東麗破解封裝瓶頸，這一設備市場有望三年增逾250%
+- 「Fable Next」點燃市場做多情緒！Anthropic盤前升近4%，英偉達攜手芯片股全線反攻
+- 習近平出席美國總統特朗普舉行的晚宴，特朗普表示美國願向中國出口更多芯片
+- 特斯拉FSD進歐盟只是開胃菜？高盛：真正的大餐在Robotaxi
 - 英偉達被曝向甲骨文提供157億美元融資，AI產業循環融資擔憂再起
-- 民主黨加碼AI監管「再添一計」！擬對數據中心用電徵稅，運營商及雲巨頭恐買單
+- 北水加倉港股超65億港元，北水買入建設銀行近7億港元，賣出阿里超2億港元
+- 意法半導體與亞馬遜再籤數十億美元協議 爲AI數據中心供應激光器
+- 富途期貨日報｜美股期貨低開高走，納指期貨漲逾1%；聯儲局鷹派預期壓制金銀；API原油庫存大降，油價走高
+- 聯儲局三把手「鴿轉鷹」：AI推動通脹持續上行，明年仍需進一步加息
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 谷歌發佈新一代AI決策模型Gemini Decision 2：性能躍升，速度更快，價格不變
-- 習近平將同美國總統特朗普舉行會晤
-- 美股收盤 | 通脹與信貸壓力夾擊，道指納指年內轉跌！英偉達較歷史高點跌逾五成；網安股逆勢走強，Cloudflare漲超10%，Okta漲超5%；黃金美債齊漲，原油下挫
-- 直呼「AI泡沫」已在一定程度上破滅！瑞士Terra Quantum將35億美元IPO計劃推遲至2027年
-- 成交額 TOP20｜英偉達續跌3%，市值較高點蒸發2.9萬億美元；甲骨文大漲10%，公司上季雲基建營收飆升近150%；Anthropic漲近5%再破頂
-- 「黃仁勳溢價」悉數蒸發！英偉達股價較歷史高點腰斬，市場押注進一步下跌
-- 蘋果首次在美國組裝Mac mini，休斯敦工廠正式投產
-- 美股罕見分化：高低風險股票Beta差距創數十年之最，上一次還是互聯網泡沫時期
-- 谷歌發佈新一代音樂生成模型Lyria 4，打造音樂界的「Nano Banana」
-- 美股收盤：納指、道指年內轉跌 英偉達較10月高點回落超50%
+- 「趁聖誕多睡覺！」Anthropic聯創：明年AI節奏是今年十倍，調百名工程師轉做安全
+- 期權收租｜英特爾被曝攜手東麗破解封裝瓶頸，回調中的收租窗口如何把握？
+- 紐約州加入調查英偉達！黃仁勳面臨新一輪審視，盧特尼克爲芯片出口管制辯護
+- 收市速睇 | 三大指數集體收跌，科指跌1.10%；科網、汽車股多數下跌，美團跌超2%，比亞迪股份跌超4%；煤炭股、部分機器人概念股、光通信股逆市上漲，中國神華漲超2%，三花智控漲近7%，劍橋科技漲超7%
+- 中金2027年度展望：資產如何配置？風險如何對沖？轉機何時出現？
+- 美股重演2018年聖誕暴跌？摩根大通警告：聯儲局「救市底線」抬高 ，堅定做多美元
+- 美光科技築底挑戰50天線，能否成功？
+- 馬斯克回應！Optimus被曝明年上崗清潔Cybercab 人形機器人應用場景再拓展
+- 全球利率明年將大轉向？市場身處「加息月」，心繫「減息年」！
+- 火箭助推器不再一次性丟棄！SpaceX本週末「雙回收」可能成爲新里程碑
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
+- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
 - 美国关税: SCMP (EN/中), 经济通 (繁中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 油价/霍尔木兹: Yahoo Finance (EN)
+- 加密货币: Yahoo Finance (EN)
 - 美联储: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
