@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121520
+抓取时间: 2026121609
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Stocks gain as Oracle rises, bitcoin drops
-- Nvidia's valuation has slumped. This chart shows how far
-- Tankers head back to oil-transfer hubs near Hormuz despite risks
-- Nvidia's valuation has slumped. This chart shows how far
-- Tankers head back to oil-transfer hubs near Hormuz despite risks
-- 'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light
-- Xi's corruption clampdown makes officials too scared to invest
-- JPMorgan: Fed is biggest risk as US stocks face 20% drawdown
-- The stock market is pricing an earnings collapse that may never come
-- Trump Media shareholders greenlight merger with nuclear fusion firm
-- Iraq's deep oil discounts create once-in-a-generation trade
+- U.S. markets closed
+- Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls
+- Amazon escalates threat to move delivery from NYC if Mamdani-backed bill passes
+- Brazil, Canada, Mexico to form group to counter Trump influence
+- Amazon escalates threat to move delivery from NYC if Mamdani-backed bill passes
+- Brazil, Canada, Mexico to form group to counter Trump influence
+- Trump, Xi dine tonight — trade, rare earths, chips may not be on the menu
+- Trump denies conflict in Vietnam trade deal as Hanoi Trump Tower swiftly greenlit
+- Oil holds near four-month low as Hormuz flows remain resilient
+- Fed's Williams sees further rate hikes in 2027 as inflation fails to cool
+- UnitedHealth's 2027 profit view barely tops estimates as revenue outlook lags
+- Pfizer stock drops 5% on 2027 warning, dragging down health sector
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Amazon, Google unlikely to dump Anthropic stock
-- Nvidia gives Amazon up to a year to pay for AI chips: Report
-- Oracle beats on earnings and revenue
-- Alibaba executive's firm was a client of alleged Nvidia smuggler
+- Tesla gets green light to sell its assisted-driving software across the EU
+- Democrats propose AI data center tax that could raise $440B over 10 years
+- Nvidia stock hits new 2026 low with $2.8T in market cap wiped out since October
+- Our tech columnist tried OpenAI's Skydive app. Here's what happened.
 - Popular
-- Wealthy Americans quietly leave stocks for other assets
-- Oracle says it immediately sold Microsoft's abandoned GPUs
+- Retirees don't have enough saved: What blindsided them after they stopped working
+- Retirees: There's still time to take your 2026 RMD and avoid a tax hit
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- From Doral to Mar-a-Lago, Trump’s resorts are now a hub for global diplomacy
-- Tech War
-- With new GPU, Hygon takes on Nvidia in China’s bid to overcome US curbs
-- Society
-- Repair notice looms for Fairview Park manager over leaks as smart meters roll out
-- Global Economy
-- Could Trump’s India, Vietnam trade deals put pressure on China?
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Palm-lined fairways are providing the backdrop for the G20 summit in Miami, while leaders attended dinner at the US president’s private club.
-- Beijing and Washington more likely to extend trade truce than reach wider deal while proposed tech curbs will complicate talks, analysts say.
+- Xi and Trump begin fourth meeting this year with AI guard rails in focus
+- In Focus | As the US-China AI race heats up, is Beijing happy playing second fiddle?
 - Diplomacy
-- Xi mingles with Google, Palantir and OpenAI chiefs at Trump’s G20 banquet
-- Italian tenor Andrea Bocelli draws a standing ovation from presidents before guests dine on crab, beef, sea bass and apple mousse.
-- Amid China-Japan tensions, Xi and Takaichi shake hands at G20 summit
-- The moment was captured as world leaders settled around a curved table and echoed their previous exchange at Apec in Shenzhen.
-- Politics
-- Dual citizenship push in Indonesia stirs hope and mixed signals
-- Contradictory comments by Indonesian ministers over dual citizenship have confused members of the diaspora amid the race for global talent.
+- Xi offers to work with other G20 countries to improve global AI safeguards
+- Health & Environment
+- Is it time for Hong Kong to set legal social media age limits after health report?
+- G20 adopts ‘Doral Declaration’ without Brazil as China backs text after US spat
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- US president says safeguards on artificial intelligence could be the ‘most important’ topic of their talks
+- The country is betting that widespread adoption can deliver economic gains without matching US spending, but analysts warn of risks.
+- Washington issues a document endorsed by 17 guest nations and every member except Brasilia and the excluded South Africa.
+- Xi Jinping and Japan’s Takaichi speak for 90 seconds in rare encounter at G20
+- Exchange in Miami appeared to be longest between the two leaders since relations soured over the Japanese prime minister’s remarks on Taiwan.
+- Science
+- Why an ex-Microsoft AI materials scientist joined the brain drain from US to China
+- Business opportunities and everyday convenience draw young Chinese scientists and entrepreneurs home, says Deep Principle co-founder.
+- US lawmakers question TikTok’s independence from China’s ByteDance
+- Bipartisan scrutiny of the video-sharing platform focuses on its algorithm, data safeguards and continued reliance on its Chinese parent.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -84,34 +84,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 美國11月PPI今晚21:30揭曉：油價下跌或推動PPI回落，核心通脹仍然高企
-- 「大空頭」Michael Burry高調唱好港股：估值跌至歷史低位，京東爲最大持倉，美團股價仍是理想買入價
-- 特斯拉獲歐盟關鍵放行！輔助駕駛將推廣至27個成員國
-- 年度盤點 | 2026資產回顧：地緣衝突推動原油勁升36%奪魁，加密腰斬白銀重挫，2027能否迎來拐點？
-- 英偉達大幅延長賬期：亞馬遜獲364天AI芯片付款期限，Meta獲90天
-- 甲骨文上季雲基建營收增近150%，四年AI投資獲資金保障，但RPO意外縮水、資本開支創紀錄
-- 期權收租｜Anthropic入納指100消息驅動股價創新高，如何用期權應對解禁壓力？
+- 富途早報 | 摩通料明年標普目標至7700點，關注融資收緊與AI投資風險；英偉達市值高位蒸發近3萬億美元，特朗普稱將看事態如何發展；「大空頭」伯裏看好港股，京東爲最大港股持倉
+- 聯儲局「三把手」威廉姆斯：需要繼續加息來遏制通脹
+- 華爾街齊聲造勢之下，解禁首日，Anthropic強勢創出新高
 - 年度盤點 | 2026年美股最勁板塊出爐！能源股逆襲，馬拉松原油年內漲114.7%領跑；AI硬件上演「過山車」行情，費城半導體漲幅收窄至25%，美光科技漲近160%
+- 不到50天，英偉達腰斬！華爾街：只能耐心，「捏着鼻子持有」
+- 英特爾被曝聯手東麗破解封裝瓶頸，這一設備市場有望三年增逾250%
+- 英偉達被曝向甲骨文提供157億美元融資，AI產業循環融資擔憂再起
+- 民主黨加碼AI監管「再添一計」！擬對數據中心用電徵稅，運營商及雲巨頭恐買單
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 北水掃貨港股近103億港元，買入南方恒生科技超11億港元，賣出優必選超1億港元
-- 英偉達多重利空壓頂！「木頭姐」拋不停，「華爾街之狼」直言不符選股標準
-- 收市速睇 | 三大指數下跌，科指跌1.00%；科網、藥品股走低，美團跌近2%，信達生物跌超6%；部分機器人概念股逆市上漲，兆威機電漲近17%，賽力斯漲近9%
-- QQQ回測年初高位，能否企穩反彈？
-- 大摩Wilson：聯儲局鷹派立場見頂，美股第二次抄底機會來了
-- 過去一年股價經歷慘烈下跌！「大空頭」直言看不懂甲骨文：夾在巨頭與新雲之間，身陷「殘酷角鬥場」
-- 美元站上106關口創21個月新高！市場觀望歐日英央行決議
-- 時隔13年！韓國央行重啓實物黃金採購，買入350公斤國產黃金
-- 英偉達據悉允許亞馬遜將AI芯片付款期限延長至最高一年，允許Meta90天內支付
-- 供電快慢決定盈利多少！投行：SpaceX明年將擁有除中國外全球AIDC兩成份額
+- 谷歌發佈新一代AI決策模型Gemini Decision 2：性能躍升，速度更快，價格不變
+- 習近平將同美國總統特朗普舉行會晤
+- 美股收盤 | 通脹與信貸壓力夾擊，道指納指年內轉跌！英偉達較歷史高點跌逾五成；網安股逆勢走強，Cloudflare漲超10%，Okta漲超5%；黃金美債齊漲，原油下挫
+- 直呼「AI泡沫」已在一定程度上破滅！瑞士Terra Quantum將35億美元IPO計劃推遲至2027年
+- 成交額 TOP20｜英偉達續跌3%，市值較高點蒸發2.9萬億美元；甲骨文大漲10%，公司上季雲基建營收飆升近150%；Anthropic漲近5%再破頂
+- 「黃仁勳溢價」悉數蒸發！英偉達股價較歷史高點腰斬，市場押注進一步下跌
+- 蘋果首次在美國組裝Mac mini，休斯敦工廠正式投產
+- 美股罕見分化：高低風險股票Beta差距創數十年之最，上一次還是互聯網泡沫時期
+- 谷歌發佈新一代音樂生成模型Lyria 4，打造音樂界的「Nano Banana」
+- 美股收盤：納指、道指年內轉跌 英偉達較10月高點回落超50%
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
 - 美国关税: SCMP (EN/中), 经济通 (繁中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
 - 油价/霍尔木兹: Yahoo Finance (EN)
-- 加密货币: Yahoo Finance (EN)
-- 就业数据: Yahoo Finance (EN)
 - 美联储: Yahoo Finance (EN)
-- 中国/欧盟: SCMP (EN/中)
-- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
