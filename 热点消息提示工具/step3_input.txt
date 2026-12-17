@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：早间**
-**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
+**当前模式：晚间**
+**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`早间热点线索 · 2026年12月17日`
+`晚间热点线索 · 2026年12月17日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 早间模式操作指令
+## 晚间模式操作指令
 
-聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
+聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
 
 重点关注（按重要性排序写入）：
-1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
-2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
-3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
-4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
+1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
+2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
+3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
+4. 其他值得今晚关注的美股消息
 
 ---
 
@@ -104,30 +104,30 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121709
+抓取时间: 2026121720
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
-- Lutnick calls out Bessent, Amodei ahead of Senate hearing
-- Stocks rebound as Nvidia, Micron lead chip sector higher
-- Carney expects trade talks with the US in the coming days
-- Stocks rebound as Nvidia, Micron lead chip sector higher
-- Carney expects trade talks with the US in the coming days
-- Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'
+- U.S. markets open in 2h 30m
+- Stocks, Nvidia rise as Lutnick hearing, Micron earnings loom
+- Apple stock could be in serious trouble in 2027 as these risks loom
 - Amazon threatens to move NYC delivery over Mamdani bill
-- Broadcom gets half its revenue from just 5 customers
-- History favors Nvidia bulls: The stock's past 50% drops all ended in recovery
-- Robinhood confirms national trust bank charter application
-- Bitcoin price falls to above $42K as rate hikes, AI jitters hit crypto
+- Apple stock could be in serious trouble in 2027 as these risks loom
+- Amazon threatens to move NYC delivery over Mamdani bill
+- New York attorney general investigating Nvidia over affairs, Megaspeed relationship
+- Micron's stock is caught between hot growth and AI 'tug-of-war'
+- Bill Ackman says stocks are 'stupid cheap' as he looks to call a market bottom
+- Nvidia fallout prompts probe of FBI, DOJ by key House Democrat
+- Nvidia rebounds, and history says its crashes all recovered
+- Broadcom teams up with SpaceX, discloses reliance on five customers
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Fed's bank regulator says preventing AI cyberattacks is 'top of our focus'
+- The AI risk Wall Street may be missing: Goldman
+- Nvidia stock got cut in half — and the bond market saw it coming
+- Google's new agent may cannibalize search. Here's why it doesn't care
 - Anthropic in talks to buy $17 billion in Nvidia chips
-- Apple Vision Pro nearly vanishes from US store pickup as inventory dries up
-- Google to pay $1B fine, let schools turn off AI mode for students
 - Popular
 - Coke pays Berkshire $212M a week after adding Howard Buffett to board
 - Check your bread: 8 brands recalled in 12 states over metal pieces
@@ -140,31 +140,31 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- A reunified Taiwan could keep its electoral practices, mainland academics suggest
-- Diplomacy
-- Beijing ‘not ready’ for AI guard rails talks: analysts
-- Hong Kong Economy
-- Can Hong Kong firms flag data breaches within 48 hours and avoid HK$8m penalties?
-- Economy, Trade & Business
-- US Senate passes Chinese car ban through at least 2042
+- Chinese diaspora scientists may be behind over half of top-tier US research: study
+- Flying curbs spread beyond capital under PLA theatre command
+- Military
+- US bid to deny Beijing element of surprise in Taiwan conflict stalls in Congress
+- Money
+- Hong Kong pension regulator plans MPF fee cuts after US$13b loss
+- China Economy
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- In a rare move, proposal explores what governance could look like for Taiwan after reunification and how to get there.
-- The House could vote as soon as later on Wednesday on the bill, the most significant US vehicle legislation in decades.
-- Will Trump’s olive branches on chips and Taiwan survive the new Congress?
-- Beijing says US leader sent conciliatory signals in his G20 meeting with Xi Jinping, but analysts warn they may soon be put to the test.
-- China committee in US Congress seeks to cement its role amid uncertain future
-- Former House speaker McCarthy and ex-national security adviser Sullivan stress the need for sustained bipartisan competition with Beijing.
-- Giorgia Meloni’s young daughter writes notes to leaders of South Korea, Japan
-- South Korean President Lee Jae Myung shares touching letter he received from the daughter of Italian prime minister, who is a big K-pop fan.
-- Business
-- How Chinese tech firms can leverage Qianhai and Hong Kong’s advantages to achieve growth
+- Study says the country’s contribution to cutting-edge global science may have been underestimated.
+- Authority seeks new caps and other reductions to increase members’ nest eggs by up to 20 per cent over the long term, chairwoman says.
+- China-Japan flights, hit by political spat, see mildest decline in a year
+- Analysts say Chinese carriers are keen to earn money on routes, with weak yen making tourists more eager to visit.
+- Politics
+- Philippine Senate ousts VP Sara Duterte as impeachment trial ends
+- Duterte, who was accused of accumulating unexplained wealth as vice-president, will be barred from running for future public office.
+- Law and Crime
+- Third Kwong appeals Abby Choi murder conviction after father and brother
+- Anthony Kwong’s filing means all three men convicted over the Hong Kong socialite’s killing seek to overturn life sentences, with no hearing date set.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
 - 传英伟达暂停对华交付合规AI芯片,科技股受压可否低捞?
-- DeepSeek网页故障14分钟 本月第5次中断
-- 美印贸协3.9万亿 越南免35%关税
+- 发改委：加强关键核心技术攻关
+- 新西兰吁储粮食现金 应对网攻断线
 - 小米、达子高位腰斩，估值修复各凭本事
 - 指数环球商品外汇
 - 国金观点
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数21956.81-169.55(-0.77%)
+- 恒生指数21912.48-44.33(-0.20%)
                     etnet.com.hk@copyright
-- 国企指数7487.92-47.70(-0.63%)
+- 国企指数7487.52-0.40(-0.01%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,34 +187,33 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 華爾街設計創新融資結構，以支持英偉達5000億美元芯片項目；德銀調查：數字安全成爲明年首要市場風險；OpenAI高管據悉討論明春IPO
-- 貝森特批評聯儲局缺乏前瞻性，暗示過度加息拖累美股
-- Anthropic攜手Arm推進物理AI標準，AWS、甲骨文等參與
-- AI風向明年大變？民主黨發佈「監管藍圖」，安全、數據中心、稅改多管齊下！
-- 美財長貝森特警告過度加息風險，看好美元長期前景
-- 年度盤點 | 美股2026年十大爆升股出爐！AI抗癌疫苗打響名堂，Moderna年內飆升逾6倍稱王；存儲、網安股齊齊造好，美光、Palo Alto Networks升逾1倍
-- 日本央行本週或再加息25個點子，年內加息次數將創37年來新高
-- 美股收盤 | AI交易強勁反彈點燃美股，納指漲近1.5%，費半指數大漲6%；存儲股領漲，閃迪、西部數據雙雙勁升11%；美元大漲，黃金比特幣雙挫
+- 美光業績明日凌晨揭曉：利潤預計增長逾700%，350億美元回購授權受關注
+- 盧特尼克今日出席參議院聽證會，英偉達芯片出口風波還在升級
+- 默克與Moderna癌症疫苗的早期試驗結果顯示出積極前景
+- 美光科技業績期權指南：財報今晚揭曉！記憶體需求能否撐住毛利率預期？
+- 北水加倉港股超22億港元，北水買入建設銀行近12億港元，賣出智譜超5億港元
+- 大空頭Burry轉向？清倉英偉達看跌期權，買入長期看漲期權
+- 富途期貨日報｜納指期貨夜盤漲超1%，AI半導體交易回暖；霍爾木茲油輪遇襲與庫存下降推漲原油；貴金屬夜盤反彈，黃金逼近3700美元；比特幣空頭回補
+- 收市速睇 | 三大指數齊跌，恒指跌0.38%，科指微跌0.08%；科網股走弱，網易跌超2%，小米跌近2%；AI硬件、物理AI、半導體股多數逆市上揚，廣合科技、優必選漲近7%，兆易創新漲超3%
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 谷歌AI擴張遭遇監管挫折：同意支付10億美元創紀錄罰款，允許學校關閉搜索AI功能
-- 成交額 TOP20｜美光大漲近8%，籤蘋果85億美元內存大單，將於週四盤後放榜；SpaceX聯手博通自研AI芯片、台積電代工；谷歌發佈最強網絡安全AI模型
-- Meta發佈新一代圖像和視頻生成模型，支持生成最長30秒有聲視頻
-- 報道：SpaceX聯手博通研發AI芯片，目標2028年完成設計，台積電或負責代工
-- 美股散戶仍未「逢低買入」：美銀客戶單週拋售96億美元，散戶連續九周領銜賣出
-- 最早2月下旬公開申報文件，OpenAI部分高管討論春季IPO，計劃仍未敲定
-- 美股三大指數集體收漲，費城半導體指數大漲6%
-- 誓言「根除特朗普政府腐敗」！舒默敲定參院核心班底，禾倫執掌銀行委員會
-- SpaceX據悉正與博通合作開發自研AI芯片最早於2028年生產，計劃使用台積電製造
-- 報道：美國司法部遭AI網絡攻擊，微軟IIS漏洞波及全球56國
+- 美方曾索要三星電子15%股權？美韓雙雙否認並要求《金融時報》撤稿
+- 存儲三強12月有望轉漲！摩通預測HBM價格明年漲96%，板塊維持「增持」
+- 英偉達還能當多久的「AI央行」？
+- 暗盤情報 | 「嵌入式存儲器廠商」晶存科技暗盤現漲超26%，一手賺2860港元
+- 亞馬遜給AWS畫下最激進十年圖景：零售之外，再造一個「萬億業務」
+- 期權收租｜晶片股反攻帶動閃迪單日漲近12%，高波動打開收租窗口
+- 數字測算AI交易的「三種未來」：基準、下行和崩盤
+- 大摩拆解2027年美股26大分歧：AI越用越多，利潤流向誰？
+- 商務部：中美將落實吉隆坡經貿磋商聯合安排進一步延期
+- 存儲盛宴行至半途還是已近尾聲？美光明晨業績給出信號
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 美国关税: Yahoo Finance (EN), 经济通 (繁中)
-- 伊朗/中东: SCMP (EN/中)
-- 加密货币: Yahoo Finance (EN)
-- 美联储: Yahoo Finance (EN)
+- 中国政策/两会: 经济通 (繁中), 富途资讯 (繁中)
+- 美国关税: 富途资讯 (繁中)
+- 就业数据: SCMP (EN/中)
+- 黄金/大宗: Yahoo Finance (EN)
 - 中国/欧盟: SCMP (EN/中)
-- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
