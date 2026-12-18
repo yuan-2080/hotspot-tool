@@ -3,48 +3,49 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets closed | Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally | NYC approves Mamdani-backed bill over Amazon's objection | Cash App's operator is fined nearly $1B over money laundering | NYC approves Mamdani-backed bill over Amazon's objection | Cash App's operator is fined nearly $1B over money laundering | Lutnick-Bessent rift bursts into public view over chip exports | Senators open probe into SpaceX's role in broadband program
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Micron stock falls after topping estimates by a wide margin | Nvidia stock and other chipmakers gain as investors eye Micron earnings
+  - 头版/首屏: U.S. markets open in 2h 30m | Stocks mixed as Micron dampens AI optimism | NYC approves Mamdani-backed bill over Amazon's objection | Commerce chief denies being 'soft' on Nvidia chips | NYC approves Mamdani-backed bill over Amazon's objection | Commerce chief denies being 'soft' on Nvidia chips | Nike's earnings disaster shows its turnaround is going nowhere | Bitcoin heads for weekly loss as crypto appetite stays weak
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Chip stocks are having their wildest year since the dot-com bust | The Fed's warnings about AI inflation are getting louder
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | In Focus | Will safety concerns and subsidy cutbacks clip Chinese drone makers’ wings? | The tussle over a text: behind the China-US-Russia peace declaration | Law and Crime | Keep calm and verify: how to guard against scammers after wave of data leaks | United States & Canada | US Congress overrides Trump’s Epstein veto in show of bipartisan defiance | Diplomacy
-  - 其他: The ‘low-altitude economy’ has been named an emerging pillar industry, with more than 200 cities jumping on the bandwagon. | Rare legislative defeat for the president raises questions about his ability to rein in China hawks and preserve trade truce with Beijing. | Lutnick expects Alice Huang indictment, defends chip controls in US Senate | US commerce chief dismisses Nvidia chip diversion reports as ‘fake news’ as lawmakers from both parties question his department’s oversight. | Global Economy
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Beijing seeking exclusions from EU rules targeting foreign subsidies: source | China Economy | China issues guidelines on nuclear technology breakthroughs through 2035 | Society | Hong Kong to launch screening drive for up to 120,000 elderly residents a year | Banking & Finance | Hong Kong banking websites briefly shut down amid cyber concerns
+  - 其他: But analysts say European Union unlikely to budge in face of Chinese opposition to its Foreign Subsidies Regulation probes. | Hong Kong Interbank Clearing Limited, which runs the Faster Payment System, suspended its website but it resumed normal operations at noon. | Diplomacy | G20 puts spotlight on Sun Ning, the long-serving interpreter behind Xi Jinping | The veteran translator attracted attention during several of the Chinese leader’s exchanges, including with Donald Trump and Sanae Takaichi.
 
 - **经济通 (繁中)** ✓
-  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 美光苹果扩大合作，AI大模型及硬件股反弹可再吼？ | 发改委：加强关键核心技术攻关 | 新西兰吁储粮食现金 应对网攻断线 | 澳洲沦美元紧缩“祭品”，“苦情戏”警示港楼 | 指数环球商品外汇 | 国金观点 | 港股大市分析
-  - 其他: 恒生指数21872.67-84.14(-0.38%)
-                    etnet.com.hk@copyright | 国企指数7472.74-15.18(-0.20%)
+  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 泡泡玛特旗下“星星人”IP首成春晚官方吉祥物,可再吼? | 中美贸易休战协议 京：将进一步延期 | 联国仍无共识 势首委任临时看守秘书长 | 澳洲沦美元紧缩“祭品”，“苦情戏”警示港楼 | 指数环球商品外汇 | 国金观点 | 港股大市分析
+  - 其他: 恒生指数22006.64+133.97(+0.61%)
+                    etnet.com.hk@copyright | 国企指数7514.94+42.20(+0.56%)
                     etnet.com.hk@copyright | 理财/管理 | 时尚艺术 | 健康人生
 
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 富途早報 | 特朗普炮轟聯儲局，對沃什表現感到失望；英偉達新商業模式曝光，美光追加360億美元回購；晶存科技今日在港上市 | 美光Q1財季營收飆升366%超預期，新增360億美元股票回購授權，CEO警告未來兩年存儲芯片需求面臨壓力 | 耐克重申2027財年業績展望，Q2財季毛利率同比改善，管理層坦言復甦仍需時日 | 盧特尼克國會聽證爲英偉達風波辯護，稱黃仁勳不應被起訴，預告AI芯片「自毀」規則 | 美股收盤 | 空頭回補引爆美股反彈，納指大漲4%；AI交易全線回溫，費半指數升逾8%，英偉達暴拉12%；滯脹陰雲下美債遭拋售，金屬普漲 | 成交額 TOP20｜英偉達爆拉12%，單日市值增加逾3500億美元；Moderna膀胱癌疫苗利好提振，盤中一度飆升27%；Anthropic5連升，股價再創新高 | 馬斯克旗下Grok被訴：涉嫌誘導用戶賭博成癮並自殺，AI安全風險再受審視 | 耐克2027財年Q2營收110億美元，同比下降11%；稀釋後EPS0.37美元，上一財年同期爲0.53%
-  - 其他: 美光2027財年Q1營收636億美元，調整後EPS39.93美元；公司將回購計劃擴大360億美元 | 微軟Copilot商業周活突破8000萬，但付費席位增速顯著放緩 | Anthropic推出跨應用語音輸入工具，Claude語音對話擴至50種語言 | 特朗普：對沃什迄今爲止的表現感到失望 | 報道：英偉達擬與雲服務商分享新芯片收入 保留海外服務器所有權
+  - 头版/首屏: 繫好安全帶，今夜，美股史上最大規模期權到期 | 「新聯儲局通訊社」爆料：聯儲局「三把手」或提前一年退休，沃什改革迎來更大空間？ | 美光Q1財季營收飆升366%超預期，新增360億美元股票回購授權，CEO警告未來兩年存儲芯片需求面臨壓力 | 大摩展望2027年商業航天：SpaceX重塑格局，誰將受益？ | 年度盤點 | 港股十大爆升股出爐！新股霸榜，商米科技勁升近13倍成最強「妖王」；AI業績股獲資金青睞，聯想、金斯瑞年內翻倍 | 今天起，Claude要把電腦上的輸入法送走了！ | 複製抓捕馬杜羅模式？美軍被曝正籌劃對古巴的軍事行動 傾向使用特種作戰部隊 | 北水拋售港股超126億港元，淨買入騰訊控股近2億港元，淨賣出南方恒生科技近25億港元
+  - 其他: 本週美股牛股 | Cerebras Systems周累漲超34%，與英偉達合作，加速人工智能應用；捷普科技漲超32%， Q1業績遠超預期；CoreWeave漲超26%，獲43億美元貸款，爲Meta數據中心購英偉達GPU | 一天之內8艘油輪遇襲，布倫特逼近90美元！高盛警告：油價右尾風險再起 | 富途期貨日報｜美股空頭回補納指單日升4%；中東油輪連遭襲，WTI原油期貨一度升破80美元；日本央行加息25點子至1.5% | 抄底窗口已至？「華爾街之狼」：股票便宜得離譜，看好微軟和奈飛 | 全球存儲芯片市場規模今年料首破萬億美元，三星有望重返DRAM王座
 
 ## 二、跨站主题（多站出现 = 更重要）
 
-- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中) (4 站)
-- **美国关税（15%等）** — 出现于: Yahoo Finance (EN) (1 站)
-- **加密货币** — 出现于: SCMP (EN/中) (1 站)
-- **就业/经济数据** — 出现于: SCMP (EN/中) (1 站)
+- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
+- **加密货币** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
+- **就业/经济数据** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
+- **油价/能源/霍尔木兹** — 出现于: 富途资讯 (繁中) (1 站)
 - **黄金/大宗商品** — 出现于: Yahoo Finance (EN) (1 站)
+- **美联储/利率** — 出现于: Yahoo Finance (EN) (1 站)
 - **中国/欧盟** — 出现于: SCMP (EN/中) (1 站)
-- **中国重大政策/两会** — 出现于: 经济通 (繁中) (1 站)
+- **中国重大政策/两会** — 出现于: 富途资讯 (繁中) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
-- 科技股/个股（4 站）
-- 关税/贸易政策（1 站）
-- 加密货币（1 站）
-- 就业/经济数据（1 站）
+- 科技股/个股（3 站）
+- 加密货币（2 站）
+- 就业/经济数据（2 站）
+- 油价/能源（1 站）
 - 黄金/大宗商品（1 站）
+- 美联储/利率（1 站）
 - 中国/欧盟（1 站）
 - 中国政策（1 站）
 - 伊朗/中东局势（0 站）
-- 油价/能源（0 站）
-- 美联储/利率（0 站）
+- 关税/贸易政策（0 站）

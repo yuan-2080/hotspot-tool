@@ -1,29 +1,29 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121809
+抓取时间: 2026121820
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
-- Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally
+- U.S. markets open in 2h 30m
+- Stocks mixed as Micron dampens AI optimism
 - NYC approves Mamdani-backed bill over Amazon's objection
-- Cash App's operator is fined nearly $1B over money laundering
+- Commerce chief denies being 'soft' on Nvidia chips
 - NYC approves Mamdani-backed bill over Amazon's objection
-- Cash App's operator is fined nearly $1B over money laundering
-- Lutnick-Bessent rift bursts into public view over chip exports
-- Senators open probe into SpaceX's role in broadband program
+- Commerce chief denies being 'soft' on Nvidia chips
+- Nike's earnings disaster shows its turnaround is going nowhere
+- Bitcoin heads for weekly loss as crypto appetite stays weak
+- Trump is 'disappointed' in Fed Chairman Warsh 'so far'
+- 4 ways to avoid Medicare premium surcharges
 - Chipotle's nonstick coating debacle just created a bigger problem
-- Nike's stock sinks again as Q2 earnings come in light
-- How long will the AI bond boom last? Morgan Stanley flags next year
-- FTC and DOJ turn a sharper eye on reverse acquihires
+- Nike's stock falls again as Q2 earnings come in light
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Micron stock falls after topping estimates by a wide margin
-- Nvidia stock and other chipmakers gain as investors eye Micron earnings
-- Nvidia gets backing from Lutnick as AI stocks surge
+- Chip stocks are having their wildest year since the dot-com bust
+- The Fed's warnings about AI inflation are getting louder
+- Neocloud stocks struggle with AI doubts but analysts don't care
 - Senator calls for Justice Department to investigate Nvidia CEO Jensen Huang
 - Popular
 - Becky Quick, named in Buffett's will, says she won't draw on his $20M trust
@@ -37,31 +37,31 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- In Focus | Will safety concerns and subsidy cutbacks clip Chinese drone makers’ wings?
-- The tussle over a text: behind the China-US-Russia peace declaration
-- Law and Crime
-- Keep calm and verify: how to guard against scammers after wave of data leaks
-- United States & Canada
-- US Congress overrides Trump’s Epstein veto in show of bipartisan defiance
-- Diplomacy
+- Beijing seeking exclusions from EU rules targeting foreign subsidies: source
+- China Economy
+- China issues guidelines on nuclear technology breakthroughs through 2035
+- Society
+- Hong Kong to launch screening drive for up to 120,000 elderly residents a year
+- Banking & Finance
+- Hong Kong banking websites briefly shut down amid cyber concerns
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- The ‘low-altitude economy’ has been named an emerging pillar industry, with more than 200 cities jumping on the bandwagon.
-- Rare legislative defeat for the president raises questions about his ability to rein in China hawks and preserve trade truce with Beijing.
-- Lutnick expects Alice Huang indictment, defends chip controls in US Senate
-- US commerce chief dismisses Nvidia chip diversion reports as ‘fake news’ as lawmakers from both parties question his department’s oversight.
-- Global Economy
-- When the Dutch PM asked Trump to shelve the Match Act, where was the EU?
-- Rob Jetten asked US president to ditch legislation this week, but analysts say he received no public backup at G20 summit.
-- Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
-- From a shocking death to a ban on Chinese cars, here are highlights from the SCMP’s overseas correspondents in early December 2026.
-- Business
+- But analysts say European Union unlikely to budge in face of Chinese opposition to its Foreign Subsidies Regulation probes.
+- Hong Kong Interbank Clearing Limited, which runs the Faster Payment System, suspended its website but it resumed normal operations at noon.
+- Diplomacy
+- G20 puts spotlight on Sun Ning, the long-serving interpreter behind Xi Jinping
+- The veteran translator attracted attention during several of the Chinese leader’s exchanges, including with Donald Trump and Sanae Takaichi.
+- Economic Indicators
+- China’s youth unemployment rate falls again as Beijing steps up jobs push
+- With slowing economic growth already weighing on labour market, country is bracing for record influx of university graduates next year.
+- Politics
+- Who tried to oust Malaysia’s Anwar? Umno denies a plot and demands names
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 美光苹果扩大合作，AI大模型及硬件股反弹可再吼？
-- 发改委：加强关键核心技术攻关
-- 新西兰吁储粮食现金 应对网攻断线
+- 泡泡玛特旗下“星星人”IP首成春晚官方吉祥物,可再吼?
+- 中美贸易休战协议 京：将进一步延期
+- 联国仍无共识 势首委任临时看守秘书长
 - 澳洲沦美元紧缩“祭品”，“苦情戏”警示港楼
 - 指数环球商品外汇
 - 国金观点
@@ -71,9 +71,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数21872.67-84.14(-0.38%)
+- 恒生指数22006.64+133.97(+0.61%)
                     etnet.com.hk@copyright
-- 国企指数7472.74-15.18(-0.20%)
+- 国企指数7514.94+42.20(+0.56%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,33 +84,34 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 特朗普炮轟聯儲局，對沃什表現感到失望；英偉達新商業模式曝光，美光追加360億美元回購；晶存科技今日在港上市
+- 繫好安全帶，今夜，美股史上最大規模期權到期
+- 「新聯儲局通訊社」爆料：聯儲局「三把手」或提前一年退休，沃什改革迎來更大空間？
 - 美光Q1財季營收飆升366%超預期，新增360億美元股票回購授權，CEO警告未來兩年存儲芯片需求面臨壓力
-- 耐克重申2027財年業績展望，Q2財季毛利率同比改善，管理層坦言復甦仍需時日
-- 盧特尼克國會聽證爲英偉達風波辯護，稱黃仁勳不應被起訴，預告AI芯片「自毀」規則
-- 美股收盤 | 空頭回補引爆美股反彈，納指大漲4%；AI交易全線回溫，費半指數升逾8%，英偉達暴拉12%；滯脹陰雲下美債遭拋售，金屬普漲
-- 成交額 TOP20｜英偉達爆拉12%，單日市值增加逾3500億美元；Moderna膀胱癌疫苗利好提振，盤中一度飆升27%；Anthropic5連升，股價再創新高
-- 馬斯克旗下Grok被訴：涉嫌誘導用戶賭博成癮並自殺，AI安全風險再受審視
-- 耐克2027財年Q2營收110億美元，同比下降11%；稀釋後EPS0.37美元，上一財年同期爲0.53%
+- 大摩展望2027年商業航天：SpaceX重塑格局，誰將受益？
+- 年度盤點 | 港股十大爆升股出爐！新股霸榜，商米科技勁升近13倍成最強「妖王」；AI業績股獲資金青睞，聯想、金斯瑞年內翻倍
+- 今天起，Claude要把電腦上的輸入法送走了！
+- 複製抓捕馬杜羅模式？美軍被曝正籌劃對古巴的軍事行動 傾向使用特種作戰部隊
+- 北水拋售港股超126億港元，淨買入騰訊控股近2億港元，淨賣出南方恒生科技近25億港元
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美光2027財年Q1營收636億美元，調整後EPS39.93美元；公司將回購計劃擴大360億美元
-- 微軟Copilot商業周活突破8000萬，但付費席位增速顯著放緩
-- Anthropic推出跨應用語音輸入工具，Claude語音對話擴至50種語言
-- 特朗普：對沃什迄今爲止的表現感到失望
-- 報道：英偉達擬與雲服務商分享新芯片收入 保留海外服務器所有權
-- 盧特尼克國會「拷問」無礙英偉達大漲！盤中漲超10%，創黃仁勳復職以來最大股價漲幅
-- 共和黨罕見倒戈！美衆院壓倒性投票推翻特朗普愛潑斯坦文件公開法案否決
-- 72年來首次！美國淨國際移民人數轉負，人口增速創歷史新低
-- 美國11月成屋簽約銷售再創歷史新低，高利率持續壓制購房需求
-- 阿里、騰訊、字節尋求縮減韓國存儲芯片訂單，AI算力需求變化衝擊長期採購計劃
+- 本週美股牛股 | Cerebras Systems周累漲超34%，與英偉達合作，加速人工智能應用；捷普科技漲超32%， Q1業績遠超預期；CoreWeave漲超26%，獲43億美元貸款，爲Meta數據中心購英偉達GPU
+- 一天之內8艘油輪遇襲，布倫特逼近90美元！高盛警告：油價右尾風險再起
+- 富途期貨日報｜美股空頭回補納指單日升4%；中東油輪連遭襲，WTI原油期貨一度升破80美元；日本央行加息25點子至1.5%
+- 抄底窗口已至？「華爾街之狼」：股票便宜得離譜，看好微軟和奈飛
+- 全球存儲芯片市場規模今年料首破萬億美元，三星有望重返DRAM王座
+- 期權收租｜癌症疫苗膀胱癌中期數據報喜，Moderna大漲後迎高波動收租窗口
+- 期權收租｜股價創歷史新高，Anthropic突破後如何兼顧接貨與止盈？
+- 收市速睇 | 三大指數漲跌不一，恒指漲0.61%，科指微跌0.03%；生物技術、石油股多數上行，康方生物漲超4%，中海油田服務漲超3%；智譜漲超7%，MINIMAX漲近2%
+- Palantir迎來「逢低買入」時刻? 智能體引爆AI商業化浪潮，華爾街繼續押注「AI應用神話」
+- 油價破80、美債利率全線上行，昨晚美股爲啥大漲？
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 美国关税: Yahoo Finance (EN)
-- 加密货币: SCMP (EN/中)
-- 就业数据: SCMP (EN/中)
+- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
+- 加密货币: Yahoo Finance (EN), SCMP (EN/中)
+- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
+- 油价/霍尔木兹: 富途资讯 (繁中)
 - 黄金/大宗: Yahoo Finance (EN)
+- 美联储: Yahoo Finance (EN)
 - 中国/欧盟: SCMP (EN/中)
-- 中国政策/两会: 经济通 (繁中)
+- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
