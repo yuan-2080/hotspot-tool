@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121720
+抓取时间: 2026121809
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Stocks, Nvidia rise as Lutnick hearing, Micron earnings loom
-- Apple stock could be in serious trouble in 2027 as these risks loom
-- Amazon threatens to move NYC delivery over Mamdani bill
-- Apple stock could be in serious trouble in 2027 as these risks loom
-- Amazon threatens to move NYC delivery over Mamdani bill
-- New York attorney general investigating Nvidia over affairs, Megaspeed relationship
-- Micron's stock is caught between hot growth and AI 'tug-of-war'
-- Bill Ackman says stocks are 'stupid cheap' as he looks to call a market bottom
-- Nvidia fallout prompts probe of FBI, DOJ by key House Democrat
-- Nvidia rebounds, and history says its crashes all recovered
-- Broadcom teams up with SpaceX, discloses reliance on five customers
+- U.S. markets closed
+- Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally
+- NYC approves Mamdani-backed bill over Amazon's objection
+- Cash App's operator is fined nearly $1B over money laundering
+- NYC approves Mamdani-backed bill over Amazon's objection
+- Cash App's operator is fined nearly $1B over money laundering
+- Lutnick-Bessent rift bursts into public view over chip exports
+- Senators open probe into SpaceX's role in broadband program
+- Chipotle's nonstick coating debacle just created a bigger problem
+- Nike's stock sinks again as Q2 earnings come in light
+- How long will the AI bond boom last? Morgan Stanley flags next year
+- FTC and DOJ turn a sharper eye on reverse acquihires
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- The AI risk Wall Street may be missing: Goldman
-- Nvidia stock got cut in half — and the bond market saw it coming
-- Google's new agent may cannibalize search. Here's why it doesn't care
-- Anthropic in talks to buy $17 billion in Nvidia chips
+- Micron stock falls after topping estimates by a wide margin
+- Nvidia stock and other chipmakers gain as investors eye Micron earnings
+- Nvidia gets backing from Lutnick as AI stocks surge
+- Senator calls for Justice Department to investigate Nvidia CEO Jensen Huang
 - Popular
-- Coke pays Berkshire $212M a week after adding Howard Buffett to board
-- Check your bread: 8 brands recalled in 12 states over metal pieces
+- Becky Quick, named in Buffett's will, says she won't draw on his $20M trust
+- 47 Trump gold coins just sold at auction. Here's where the cash goes
 
 ## Benzinga (EN)
 
@@ -37,32 +37,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Chinese diaspora scientists may be behind over half of top-tier US research: study
-- Flying curbs spread beyond capital under PLA theatre command
-- Military
-- US bid to deny Beijing element of surprise in Taiwan conflict stalls in Congress
-- Money
-- Hong Kong pension regulator plans MPF fee cuts after US$13b loss
-- China Economy
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Study says the country’s contribution to cutting-edge global science may have been underestimated.
-- Authority seeks new caps and other reductions to increase members’ nest eggs by up to 20 per cent over the long term, chairwoman says.
-- China-Japan flights, hit by political spat, see mildest decline in a year
-- Analysts say Chinese carriers are keen to earn money on routes, with weak yen making tourists more eager to visit.
-- Politics
-- Philippine Senate ousts VP Sara Duterte as impeachment trial ends
-- Duterte, who was accused of accumulating unexplained wealth as vice-president, will be barred from running for future public office.
+- In Focus | Will safety concerns and subsidy cutbacks clip Chinese drone makers’ wings?
+- The tussle over a text: behind the China-US-Russia peace declaration
 - Law and Crime
-- Third Kwong appeals Abby Choi murder conviction after father and brother
-- Anthony Kwong’s filing means all three men convicted over the Hong Kong socialite’s killing seek to overturn life sentences, with no hearing date set.
+- Keep calm and verify: how to guard against scammers after wave of data leaks
+- United States & Canada
+- US Congress overrides Trump’s Epstein veto in show of bipartisan defiance
+- Diplomacy
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- The ‘low-altitude economy’ has been named an emerging pillar industry, with more than 200 cities jumping on the bandwagon.
+- Rare legislative defeat for the president raises questions about his ability to rein in China hawks and preserve trade truce with Beijing.
+- Lutnick expects Alice Huang indictment, defends chip controls in US Senate
+- US commerce chief dismisses Nvidia chip diversion reports as ‘fake news’ as lawmakers from both parties question his department’s oversight.
+- Global Economy
+- When the Dutch PM asked Trump to shelve the Match Act, where was the EU?
+- Rob Jetten asked US president to ditch legislation this week, but analysts say he received no public backup at G20 summit.
+- Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
+- From a shocking death to a ban on Chinese cars, here are highlights from the SCMP’s overseas correspondents in early December 2026.
+- Business
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 传英伟达暂停对华交付合规AI芯片,科技股受压可否低捞?
+- 美光苹果扩大合作，AI大模型及硬件股反弹可再吼？
 - 发改委：加强关键核心技术攻关
 - 新西兰吁储粮食现金 应对网攻断线
-- 小米、达子高位腰斩，估值修复各凭本事
+- 澳洲沦美元紧缩“祭品”，“苦情戏”警示港楼
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -71,9 +71,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数21912.48-44.33(-0.20%)
+- 恒生指数21872.67-84.14(-0.38%)
                     etnet.com.hk@copyright
-- 国企指数7487.52-0.40(-0.01%)
+- 国企指数7472.74-15.18(-0.20%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,32 +84,33 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 美光業績明日凌晨揭曉：利潤預計增長逾700%，350億美元回購授權受關注
-- 盧特尼克今日出席參議院聽證會，英偉達芯片出口風波還在升級
-- 默克與Moderna癌症疫苗的早期試驗結果顯示出積極前景
-- 美光科技業績期權指南：財報今晚揭曉！記憶體需求能否撐住毛利率預期？
-- 北水加倉港股超22億港元，北水買入建設銀行近12億港元，賣出智譜超5億港元
-- 大空頭Burry轉向？清倉英偉達看跌期權，買入長期看漲期權
-- 富途期貨日報｜納指期貨夜盤漲超1%，AI半導體交易回暖；霍爾木茲油輪遇襲與庫存下降推漲原油；貴金屬夜盤反彈，黃金逼近3700美元；比特幣空頭回補
-- 收市速睇 | 三大指數齊跌，恒指跌0.38%，科指微跌0.08%；科網股走弱，網易跌超2%，小米跌近2%；AI硬件、物理AI、半導體股多數逆市上揚，廣合科技、優必選漲近7%，兆易創新漲超3%
+- 富途早報 | 特朗普炮轟聯儲局，對沃什表現感到失望；英偉達新商業模式曝光，美光追加360億美元回購；晶存科技今日在港上市
+- 美光Q1財季營收飆升366%超預期，新增360億美元股票回購授權，CEO警告未來兩年存儲芯片需求面臨壓力
+- 耐克重申2027財年業績展望，Q2財季毛利率同比改善，管理層坦言復甦仍需時日
+- 盧特尼克國會聽證爲英偉達風波辯護，稱黃仁勳不應被起訴，預告AI芯片「自毀」規則
+- 美股收盤 | 空頭回補引爆美股反彈，納指大漲4%；AI交易全線回溫，費半指數升逾8%，英偉達暴拉12%；滯脹陰雲下美債遭拋售，金屬普漲
+- 成交額 TOP20｜英偉達爆拉12%，單日市值增加逾3500億美元；Moderna膀胱癌疫苗利好提振，盤中一度飆升27%；Anthropic5連升，股價再創新高
+- 馬斯克旗下Grok被訴：涉嫌誘導用戶賭博成癮並自殺，AI安全風險再受審視
+- 耐克2027財年Q2營收110億美元，同比下降11%；稀釋後EPS0.37美元，上一財年同期爲0.53%
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美方曾索要三星電子15%股權？美韓雙雙否認並要求《金融時報》撤稿
-- 存儲三強12月有望轉漲！摩通預測HBM價格明年漲96%，板塊維持「增持」
-- 英偉達還能當多久的「AI央行」？
-- 暗盤情報 | 「嵌入式存儲器廠商」晶存科技暗盤現漲超26%，一手賺2860港元
-- 亞馬遜給AWS畫下最激進十年圖景：零售之外，再造一個「萬億業務」
-- 期權收租｜晶片股反攻帶動閃迪單日漲近12%，高波動打開收租窗口
-- 數字測算AI交易的「三種未來」：基準、下行和崩盤
-- 大摩拆解2027年美股26大分歧：AI越用越多，利潤流向誰？
-- 商務部：中美將落實吉隆坡經貿磋商聯合安排進一步延期
-- 存儲盛宴行至半途還是已近尾聲？美光明晨業績給出信號
+- 美光2027財年Q1營收636億美元，調整後EPS39.93美元；公司將回購計劃擴大360億美元
+- 微軟Copilot商業周活突破8000萬，但付費席位增速顯著放緩
+- Anthropic推出跨應用語音輸入工具，Claude語音對話擴至50種語言
+- 特朗普：對沃什迄今爲止的表現感到失望
+- 報道：英偉達擬與雲服務商分享新芯片收入 保留海外服務器所有權
+- 盧特尼克國會「拷問」無礙英偉達大漲！盤中漲超10%，創黃仁勳復職以來最大股價漲幅
+- 共和黨罕見倒戈！美衆院壓倒性投票推翻特朗普愛潑斯坦文件公開法案否決
+- 72年來首次！美國淨國際移民人數轉負，人口增速創歷史新低
+- 美國11月成屋簽約銷售再創歷史新低，高利率持續壓制購房需求
+- 阿里、騰訊、字節尋求縮減韓國存儲芯片訂單，AI算力需求變化衝擊長期採購計劃
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 中国政策/两会: 经济通 (繁中), 富途资讯 (繁中)
-- 美国关税: 富途资讯 (繁中)
+- 美国关税: Yahoo Finance (EN)
+- 加密货币: SCMP (EN/中)
 - 就业数据: SCMP (EN/中)
 - 黄金/大宗: Yahoo Finance (EN)
 - 中国/欧盟: SCMP (EN/中)
+- 中国政策/两会: 经济通 (繁中)
 
 --- 粘贴结束 ---
