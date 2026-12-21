@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026121820
+抓取时间: 2026122109
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Stocks mixed as Micron dampens AI optimism
-- NYC approves Mamdani-backed bill over Amazon's objection
-- Commerce chief denies being 'soft' on Nvidia chips
-- NYC approves Mamdani-backed bill over Amazon's objection
-- Commerce chief denies being 'soft' on Nvidia chips
-- Nike's earnings disaster shows its turnaround is going nowhere
-- Bitcoin heads for weekly loss as crypto appetite stays weak
-- Trump is 'disappointed' in Fed Chairman Warsh 'so far'
-- 4 ways to avoid Medicare premium surcharges
-- Chipotle's nonstick coating debacle just created a bigger problem
-- Nike's stock falls again as Q2 earnings come in light
+- U.S. markets closed
+- Over 10K tons of Chinese gear arrive at Ohio data center site
+- Musk says SpaceX's Starship launch push is 'prudent,' eyes Monday attempt
+- A 160-year-old paradox behind the AI boom may be breaking
+- Musk says SpaceX's Starship launch push is 'prudent,' eyes Monday attempt
+- A 160-year-old paradox behind the AI boom may be breaking
+- Senate blocks Trump's pick for the FTC in push for a bipartisan agency
+- Hackers turn Chinese AI tool Artex against banks, insurers
+- Two tankers hit off Iraq as attacks on Mideast ships intensify
+- Wall Street strategist predicts a new housing cycle
+- US retirement savings are in danger of over-concentration, economist says
+- JPMorgan makes the case for back-to-basics investing in 2027
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
-- Tech & AI
-- Chip stocks are having their wildest year since the dot-com bust
-- The Fed's warnings about AI inflation are getting louder
-- Neocloud stocks struggle with AI doubts but analysts don't care
-- Senator calls for Justice Department to investigate Nvidia CEO Jensen Huang
+- Your Money
+- SpaceX stock price in 2030: What a $1,000 investment could be worth
+- How to avoid interest for up to 21 months with a 0% APR card
+- Seven ways to protect your cash and help it grow
+- How much you can earn in 2027 before Social Security reduces checks
 - Popular
-- Becky Quick, named in Buffett's will, says she won't draw on his $20M trust
-- 47 Trump gold coins just sold at auction. Here's where the cash goes
+- What Waymo's NYC robotaxi push means for Uber stock
+- Costco, Sam's Club finally agree on key store policy
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Beijing seeking exclusions from EU rules targeting foreign subsidies: source
-- China Economy
-- China issues guidelines on nuclear technology breakthroughs through 2035
-- Society
-- Hong Kong to launch screening drive for up to 120,000 elderly residents a year
-- Banking & Finance
-- Hong Kong banking websites briefly shut down amid cyber concerns
+- Artur Ekert on AI, encryption and why quantum computers are so hard to build
+- US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China
+- Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head
+- Science
+- Suspected Chinese spy satellite survived collision with space rock, study says
+- Chinese Zodiac
+- Why the Year of the Fire Goat 2027 could be one of crisis or prosperity
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- But analysts say European Union unlikely to budge in face of Chinese opposition to its Foreign Subsidies Regulation probes.
-- Hong Kong Interbank Clearing Limited, which runs the Faster Payment System, suspended its website but it resumed normal operations at noon.
-- Diplomacy
-- G20 puts spotlight on Sun Ning, the long-serving interpreter behind Xi Jinping
-- The veteran translator attracted attention during several of the Chinese leader’s exchanges, including with Donald Trump and Sanae Takaichi.
-- Economic Indicators
-- China’s youth unemployment rate falls again as Beijing steps up jobs push
-- With slowing economic growth already weighing on labour market, country is bracing for record influx of university graduates next year.
-- Politics
-- Who tried to oust Malaysia’s Anwar? Umno denies a plot and demands names
+- The Oxford University professor says encrypting messages using the laws of physics is the only way to prevent cyberattacks and protect data.
+- Researchers say the Yaogan-50 02 probe shed dozens of pieces of debris after the accident but is still largely intact.
+- The Year of the Fire Goat occurs every 60 years and has historically coincided with upheaval, but it is also linked to prosperity and peace.
+- Banking & Finance
+- As financial sector maps out 2027 risks, AI hacking dominates concerns
+- Hong Kong’s institutions are boosting digital defence budgets as data breaches surge.
+- Europe
+- UK PM Burnham says briefings against King Charles over Lords abolition must stop
+- Government sources reportedly criticised the king’s intervention after Burnham proposed replacing parliament’s upper chamber with a senate.
+- Business
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -84,34 +84,30 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 繫好安全帶，今夜，美股史上最大規模期權到期
-- 「新聯儲局通訊社」爆料：聯儲局「三把手」或提前一年退休，沃什改革迎來更大空間？
-- 美光Q1財季營收飆升366%超預期，新增360億美元股票回購授權，CEO警告未來兩年存儲芯片需求面臨壓力
-- 大摩展望2027年商業航天：SpaceX重塑格局，誰將受益？
-- 年度盤點 | 港股十大爆升股出爐！新股霸榜，商米科技勁升近13倍成最強「妖王」；AI業績股獲資金青睞，聯想、金斯瑞年內翻倍
-- 今天起，Claude要把電腦上的輸入法送走了！
-- 複製抓捕馬杜羅模式？美軍被曝正籌劃對古巴的軍事行動 傾向使用特種作戰部隊
-- 北水拋售港股超126億港元，淨買入騰訊控股近2億港元，淨賣出南方恒生科技近25億港元
+- 富途早報 | 美參議院未通過國防授權法投票；納斯達克100年度重組、標普500再平衡今日生效；Anthropic遭遇抵制浪潮，SpaceX推遲星艦試飛
+- 解讀：中美當前計入了多少AI增長預期，當前估值又是否已經調整到位？
+- 「煞費苦心」！拆分法案、凌晨開會，美國參議院週日通過芯片出口法案，等待衆議院審議
+- 一週前瞻 | PCE攜GDP考驗聯儲局加息預期，Anthropic將納入納指100；港美股迎聖誕短周，芯片出口管制表決受關注
+- 誰能決定美國AI基建的成敗？高盛點名數據中心建設關鍵州
+- 馬斯克點贊！硅谷投資人EladGil最新預測：2027年AI或迎來10倍加速，99%的人活在兩年前，1%活在今天，0.0001%活在未來
+- 報道：OpenAI遭貸款方收緊融資條件，芯片抵押貸期限最短縮至三年
+- 全網痛斥！Anthropic徹底禁止Claude用於AI開發，試圖壟斷前沿智能
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 本週美股牛股 | Cerebras Systems周累漲超34%，與英偉達合作，加速人工智能應用；捷普科技漲超32%， Q1業績遠超預期；CoreWeave漲超26%，獲43億美元貸款，爲Meta數據中心購英偉達GPU
-- 一天之內8艘油輪遇襲，布倫特逼近90美元！高盛警告：油價右尾風險再起
-- 富途期貨日報｜美股空頭回補納指單日升4%；中東油輪連遭襲，WTI原油期貨一度升破80美元；日本央行加息25點子至1.5%
-- 抄底窗口已至？「華爾街之狼」：股票便宜得離譜，看好微軟和奈飛
-- 全球存儲芯片市場規模今年料首破萬億美元，三星有望重返DRAM王座
-- 期權收租｜癌症疫苗膀胱癌中期數據報喜，Moderna大漲後迎高波動收租窗口
-- 期權收租｜股價創歷史新高，Anthropic突破後如何兼顧接貨與止盈？
-- 收市速睇 | 三大指數漲跌不一，恒指漲0.61%，科指微跌0.03%；生物技術、石油股多數上行，康方生物漲超4%，中海油田服務漲超3%；智譜漲超7%，MINIMAX漲近2%
-- Palantir迎來「逢低買入」時刻? 智能體引爆AI商業化浪潮，華爾街繼續押注「AI應用神話」
-- 油價破80、美債利率全線上行，昨晚美股爲啥大漲？
+- 沙特能源設施再遭襲，胡塞武裝揚言打擊沙特所有紅海港口
+- 微軟CEO納德拉警告AI暴露漏洞快過企業修復，呼籲讓網絡防禦方以成本價用上頂級模型
+- 付鵬：明年年中將是AI盈利生死線，一旦三季度美國經濟放緩，全球將進入「比爛」遊戲
+- 聯儲局暫停加息暫緩危機？野村：2027是「風暴前的平靜」，2028是「科技、貨幣和政治三重週期夾擊的完美風暴」
+- 以色列新總理艾森科特即將赴美會見特朗普、重點討論伊朗，內塔尼亞胡繼續號召「推翻新政府」！
+- 99%的人還活在過去！硅谷大佬長文刷屏「2027 AI10倍加速！」馬斯克贊同
+- 週末讀物 | Anthropic CEO阿莫迪：本可血洗AI圈但我忍住了，少賺數十億美元
+- 2027年兩黨將聯手收緊AI監管
+- AWS再籤數十億美元長單，認股權爲何與採購掛鉤？
+- AI投資進入下半場，2027半導體產業何去何從？
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 加密货币: Yahoo Finance (EN), SCMP (EN/中)
-- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
-- 油价/霍尔木兹: 富途资讯 (繁中)
+- 伊朗/中东: 富途资讯 (繁中)
 - 黄金/大宗: Yahoo Finance (EN)
-- 美联储: Yahoo Finance (EN)
 - 中国/欧盟: SCMP (EN/中)
-- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
