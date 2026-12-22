@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：晚间**
-**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
+**当前模式：早间**
+**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`晚间热点线索 · 2026年12月21日`
+`早间热点线索 · 2026年12月22日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 晚间模式操作指令
+## 早间模式操作指令
 
-聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
+聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
 
 重点关注（按重要性排序写入）：
-1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
-2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
-3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
-4. 其他值得今晚关注的美股消息
+1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
+2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
+3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
+4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122120
+抓取时间: 2026122209
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Nvidia stock's $700B rebound
-- Stocks edge higher to kick off shortened Christmas trading week
-- Senate works overnight to pass chip export control legislation
-- Stocks edge higher to kick off shortened Christmas trading week
-- Senate works overnight to pass chip export control legislation
-- China's winning from a Green trade boom that Trump rejected
-- SpaceX eyes Starship launch today after delay
-- Santa Claus rally? Strategists see 'light at the end of the tunnel'
-- Oil stable as caution remains over Middle East backdrop
-- Wall Street strategist predicts a new housing cycle
-- Another record wave of borrowing could shake global markets in 2027
+- U.S. markets closed
+- House unanimously passes export control bill, sends it to Trump
+- China calls the new US chip limits 'abusing export controls.'
+- Nvidia CEO Jensen Huang admits mistakes, says he’s ‘all in’ with year-end message to employees
+- China calls the new US chip limits 'abusing export controls.'
+- Nvidia CEO Jensen Huang admits mistakes, says he’s ‘all in’ with year-end message to employees
+- Stocks rise as tech stocks rally to kick off shortened Christmas week
+- Amazon's nuclear deal lights up Vistra and X-Energy stocks
+- Big Tech could add additional $1T in AI debt in 2027: Report
+- Costco gets $489M in tariff refunds. Here's what's cheaper
+- Capital One makes a $993M bet it can change how Americans buy cars
+- Viking Therapeutics stock tanks as AbbVie picks obesity bet from China
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Woods and McIlroy's TMRW is a $1.2B anti-AI bet
-- Interested in investing in AI? You probably already are.
-- Anthropic's $45B site hit by collapse: FT
-- Bill Gates warns AI can end jobs. What's the point of reskilling?
+- Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse
+- Microsoft CEO derides AI labs for cashing in on crisis they caused
+- SpaceX shares hit Trump Accounts today
+- SpaceX catches Super Heavy booster for first time
 - Popular
-- Apple iPhone settlement deadline is Monday: How to claim $95
-- New $2,000 charitable tax deduction: who can claim it
+- Musk spent an entire lunch telling Munger why BYD would fail
+- Is the stock market open on Christmas Eve, Christmas, and New Year's?
 
 ## Benzinga (EN)
 
@@ -140,24 +140,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Is China testing a new vertical-landing stealth jet?
-- Policy
-- Beijing reaffirms pledge to defuse local debt risks despite challenges
-- Banking & Finance
-- HKMA launches push to bolster banks’ AI defences against cyberattacks
-- Economy
-- China GDP set to grow 4.5 to 4.6% in 2027, top state think tank says
+- In Focus | After G20, a rail link backing gives US boost in region of interest to China
+- Diplomacy
+- US Congress sends Trump sweeping chip export control bill targeting China
+- Hong Kong Economy
+- Hong Kong eyes Christmas tourism boom, but will more arrivals lift spending?
+- Why no US readout of the Trump-Xi Miami meeting even after 6 days?
+- Arts
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Analysts weigh whether unverified footage reportedly from Guizhou shows a Chinese equivalent of the US F-35B or an LDMF-linked export fighter.
-- Thanks to a stronger yuan, 2026 GDP in US dollar terms surges 12 per cent, equal to world’s 12th largest economy, Macquarie says.
-- Global Economy
-- Shipments of Chinese hybrid vehicles to EU surge ahead of new import quotas
-- Plug-in hybrid exports jumped 486 per cent in November as the bloc took more than a third of China’s total volume, data shows.
-- Politics
-- Slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei
-- For Taiwan, concerns intensify that the self-ruled island could become a bargaining chip as Washington seeks better ties with Beijing.
-- Science
-- Chinese mountain resort lures the world’s top scientists with free holidays
+- The 42km link will plug into a bigger rail network in a region where Beijing and Washington have expanding interests.
+- Former US officials and analysts say Washington’s continuing failure to issue an official statement amounts to diplomatic negligence.
+- Photos of a changing China: Hong Kong photographer on his 40-year journey
+- In a solo exhibition in Hong Kong and new book, Alfred Ko portrays China’s rapid urban transformation since the late 1970s.
+- Markets
+- Hong Kong luxury home prices set to rise 8% next year amid AI talent influx
+- Prices for small flats are also expected to climb 5 per cent, though the market may experience periods of consolidation, property agency says.
+- Europe
+- EU hits China with WTO challenge over ‘retaliatory’ dairy duties
+- The European Commission said Beijing’s ‘unfounded’ tariffs of up to 11.7 per cent on EU dairy products were inconsistent with trade rules.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -187,31 +187,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- Anthropic研究封鎖引發科技界集體反對！英偉達、馬斯克與Sacks加入聲討
-- Anthropic加入納指，或觸發近190億美元ETF被動買盤，但解禁洪峰正在路上
-- 北水淨買入MINIMAX超4億港元，淨賣出騰訊近14億港元，拋售智譜逾5億港元
-- 富途期貨日報｜美元指數八週連漲，黃金繼續承壓；中東油輪遇襲發酵，布倫特原油上週累漲超6%；AI芯片走強，科指期貨主連漲超2%
+- 富途早報 | 美衆議院通過芯片出口管制法案；英偉達承諾加強監管並保持AI領先；Anthropic發佈Claude 5.6系列模型，OpenAI推出Voyager計劃
+- Anthropic發佈Claude 5.6系列模型：多項測試超越GPT-6.3，定價不變，進軍3D設計與製造
+- 聯儲局爲華爾街送上聖誕大禮! 摩根大通與美銀免增近200億美元資本緩衝，回購與分紅空間擴大
+- AI融資狂潮引爆百年私募債市! 發行額三年翻倍，科技股牛市命運已然懸於信用市場?
+- 剛剛由空轉多，五天後又清倉！「大空頭」Burry賣出英偉達看漲期權，稱正越來越接近做空Anthropic
 - 年度盤點 | 2026美股十大回購王出爐！蘋果、英偉達領跑，銀行與能源巨頭加碼，AI資本開支重塑格局
-- 期權收租｜半導體期權異動逾1200萬美元，三倍做多半導體ETF重回45美元
-- 港交所：完成有關香港現貨市場過渡至T+1交收的諮詢 正與市場共同推進在2028年下半年實施
-- 收市速睇 | 三大指數齊漲，科指漲2.53%；科網股上揚，快手漲超12%，阿里漲近4%；AI應用、汽車股走強，MINIMAX、小鵬集團漲超13%，深演智能飆漲超100%
+- 美股收盤 | 聖誕周迎來開門紅，標普四連漲收復12月失地；核電概念走強，X-Energy漲超9%；Anthropic入納指100指數首日收跌4%；中概股表現活躍，小鵬集團漲8%；10年期美債重返5%上方
+- 黃仁勳發表年終信：爲個人失誤痛悔致歉，自己將「全力以赴」（附全文）
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 網絡安全引爆擔憂！微軟CEO解析：AI進步怎麼成了「永久稅單」？
-- Anthropic 異動期權指南：今日納入納指100，開發者生態爭議牽動情緒
-- 「後霍爾木茲時代」加速到來？海灣產油國掀起管道建設潮
-- OpenAI緊急叫停實驗！讓AI優化芯片，結果它們竟然開始寫詩、辦集體婚禮，還訓練出個「女兒」
-- Anthropic市值破2萬億，全球AI板塊映射共振，深演智能領跑AI應用股
-- 明年一月，黃金將迎來38億美元「被動買盤」
-- SpaceX向上突破收斂三角形態，能否延續動能並確立上升趨勢？
-- 港股午評 | 三大指數齊漲，科指漲2.86%，迅策大漲超28%，MINIMAX漲近13%，智譜漲超9%；汽車、生物醫藥、科網股普漲，小鵬漲13%，金斯瑞生物科技、快手漲超11%
-- QQQ重返EMA60上方，能否企穩？短線可關注以下重要點位
-- 通脹太黏、消費火熱，巴克萊：不要指望聯儲局「聖誕救市」了
+- 公開發布踩剎車，私下天價賣「特權」？OpenAI推Voyager計劃開放GPT-Ada，AI進入「守門人」時代
+- 衆議院331票全票通過芯片出口管制法案，現待特朗普簽署
+- 成交額 TOP20｜黃仁勳發表年終信，英偉達百億收購遭參議員嚴審；Anthropic發佈Claude 5.6系列模型，股價跌幅收窄至4%；網絡安全ETF再創歷史新高
+- 美國人跳槽平均薪資門檻突破9萬美元，創歷史新高！預期僱主開出的薪資卻下降
+- SpaceX星艦超重型助推器返回發射塔機械臂，實現回收整枚火箭目標的前半程
+- 民主黨未掌權先發力！舒默、禾倫聯名致信司法部：嚴審英偉達收購Hugging Face
+- 歐洲市場先嗨，特斯拉四季度交付要超預期?
+- 美股三大指數集體收漲，道指漲0.45%，納指漲0.52%，標普500指數漲0.66%。熱門科技股多數上漲，谷歌、博通漲超2%，亞馬遜、蘋果、Meta、微軟漲超1%。Anthropic收跌4.2%，創12月7日以來最大單日跌幅。
+- Anthropic發佈Claude Opus 5.6和Sonnet 5.6，編程與視覺能力升級
+- AI越強，網絡安全股越漲？美股網絡安全ETF創歷史新高
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 油价/霍尔木兹: Yahoo Finance (EN), SCMP (EN/中)
+- 美国关税: Yahoo Finance (EN), SCMP (EN/中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 就业数据: Yahoo Finance (EN)
+- 就业数据: SCMP (EN/中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
