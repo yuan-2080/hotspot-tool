@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122220
+抓取时间: 2026122309
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 31m
-- Chip export bill clears House, Nvidia stock falls
-- Stocks mixed as chip stock rally pauses
-- China slams US chip curbs 'frenzy,' vows to hit back
-- Stocks mixed as chip stock rally pauses
-- China slams US chip curbs 'frenzy,' vows to hit back
-- Nvidia stock falls as Huang admits mistakes in staff memo
-- Amazon bets on nuclear with Vistra, X-Energy deal
-- Nike dumps Kevin Durant in stunning split that raises bigger questions for investors
-- AI stocks are running out of excuses as investors demand profits and cash flow
-- Oil steadies with vessel attacks and Trump meeting in focus
-- Bitcoin heads for worst quarter since the 2022 crypto winter
+- U.S. markets closed
+- Trump signals hesitation over signing chip export control bill
+- Gold hit a wall in 2026 — here's where strategists think it's headed next year.
+- Making money in the stock market will be tougher in 2027
+- Gold hit a wall in 2026 — here's where strategists think it's headed next year.
+- Making money in the stock market will be tougher in 2027
+- Trump eyes Medicare Advantage as default
+- 2026 laid bare the race between the US and China for AI dominance
+- Costco's $489 million tariff refund is a win for shoppers
+- Oil keeps its surge as Iran expands attacks on shipping in Strait of Hormuz
+- Trump held millions in Nvidia stock just before company faced scandal and scrutiny
+- PJM falls short in power auction for third time, raising reliability concerns
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Tesla: 3 wild events that defined an eventful 2026
-- AI backlash is going mainstream — and things are actually getting done
-- Anthropic, OpenAI release new AI models on same day
-- Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse
+- SpaceX pulls off first double catch of Starship and its Super Heavy booster
+- Anthropic’s internal controls weren't enough to catch rogue AI: Report
+- Quantum computers could break today's encryption in 5 to 7 years: D-Wave CEO
+- Brookfield sells most of its Google-tied hydropower stake for $3B
 - Popular
-- Is the stock market open on Christmas Eve, Christmas, and New Year's?
-- Angry homeowners now sue their HOAs more than HOAs sue them
+- NBA OKs Las Vegas expansion team, with the Lauries expected to pay $13B
+- When will your Social Security check reflect the 2027 COLA?
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Taiwan overhauls coastal defence to counter PLA grey-zone strategy
-- China Economy
-- From Pinglu Canal to world’s No 1 bridge: China’s megaprojects shine in report
-- Society
-- Hong Kong braces for cyberattack surge over holidays as IT experts go offline
+- Treasure hunters flock to Chinese river after discovery of historic coins
 - Diplomacy
-- Could better US-China ties also bring stability for Beijing and Tokyo?
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Amid a shortfall of more than 1,300 personnel, island shifts 52 high-speed patrol boats to regional command for faster response.
-- Chinese academic says balanced economic engagement and more exchanges are also needed to thaw relations between the Asian giants.
-- Tech Trends
-- JD.com invests in struggling Dreame, betting on its tech and global footprint
-- JD.com’s investment pledge comes days after Dreame’s last-minute withdrawal from CES, which increased scrutiny of its financial strain.
-- Shanghai cracks down on unlicensed rideshares despite role as jobs buffer
-- Commuters face long waits, more expensive fares while displaced workers may lose income as rules come into effect.
+- China’s top diplomat encourages EU to treat Beijing as partner, not rival
+- Hong Kong Economy
+- Selfies and festive tours top mainland visitors’ Hong Kong Christmas wish lists
 - Politics
-- Has Malaysia’s Zahid overplayed his hand in pushing Anwar for snap polls?
-- Umno’s electoral resurgence has emboldened its leader, but a prolonged spell outside government could weaken his grip on the party.
+- US Congress passes bill to ban prediction market bets on war and death
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- The discovery of rare Tang dynasty money prompted the authorities to shut down the search and urge residents to hand in their discoveries.
+- Bets tied to war and death described as immoral, as they open the door to insider trading and put US national security at risk.
+- Business
+- How will ban extension, higher rates affect Chinese demand for Australian homes?
+- Mainlanders remained top foreign buyers of Australian residential property last financial year but value of deals down more than a third.
+- What North Korea’s nuclear pledge means for a 2027 Trump summit
+- With material for 10 to 20 new warheads a year, an analyst says North Korea would enter fresh talks ‘only as a victor’.
+- United States & Canada
+- SpaceX scores historic Starship double catch in drive for rocket reusability
+- This marks the first time that every major part of an orbital launch system has been recovered.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -84,32 +84,32 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- AI越強，網安越受益？美股網絡安全ETF創歷史新高，美銀：無論AI熱潮能否撐住，網絡安全都是贏家
-- 美國會通過芯片管制法案後，阿斯麥：暫不影響公司運營，恐加劇全球芯片短缺
-- 谷歌DeepMind年終總結：2026年是科學加速元年，AI將從預測生命走向設計生命
-- Anthropic「暫停」實爲空談？報道：內部人士稱研發照常進行
-- 「大空頭雙雄」2026復盤：同看空AI熱潮，卻對英偉達、美光與蘋果進行「同股不同押」
-- 北水減倉港股超14億港元，淨買入MINIMAX-W近3億港元，淨賣出中芯國際超12億港元
-- 年度盤點 | 「多點開花」！2026港股十大回購王出爐：騰訊蟬聯榜首，友邦、小米緊隨其後，結構性變化釋放積極信號
-- 京東正式出手救援追覓：注資之外，還折價接手庫存！
+- 富途早報 | 特朗普對芯片出口限制法案存疑，未明確是否簽署；英偉達制定CEO應急繼任計劃；Anthropic研究加密貨幣抵禦量子攻擊，比特幣應聲反彈；美國11月PCE將於今日21:30公佈
+- 租芯片更賺？黃仁勳回歸後首次受訪：將打造全球最大經常性收入業務之一
+- 特朗普對芯片管制法案態度轉謹慎，擔心美國芯片股遭衝擊
+- 美股收盤 | 芯片法案引發科技股拋售，納指跌逾1%，費半指數跌超4%，英偉達跌近5%； 稀土概念逆勢走強，MP大漲近14%
+- 人類航天史首次！SpaceX星艦實現「雙回收」，馬斯克距離「火箭技術的聖盃」又近一步
+- 華爾街嚴陣以待！近13萬億美元融資市場迎年末流動性考驗，三大指標值得關注
+- Anthropic研究加密貨幣抵禦量子攻擊，比特幣短線拉升
+- 成交額 TOP20｜英偉達遭標普下調評級，股價跌近5%；人類航天史首次！SpaceX星艦實現「雙回收」；Anthropic失守2萬億美元關口
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 富途期貨日報｜納指期貨跌近1%，英偉達跌超4%；現貨黃金失守3600美元，白銀跌超2%；中東船舶遇襲，原油期貨走高
-- 期權收租｜手機直連衛星合作催化，ASTS單日暴漲17%，如何捕捉高波動？
-- 收市速睇 | 三大指數漲跌不一，恒指微漲，科指跌2.66%；科網股下行，快手跌超5%；AI硬件股走弱，長飛光纖光纜、中際旭創跌近13%，兆易創新跌超10%
-- Google重返底部區間上方，有望補回下跌裂口？
-- Anthropic挑戰新高未果，能否企穩5天線？
-- 出口管制與融資壓力夾擊，機構下調英偉達2027年高端GPU出貨預測50萬顆
-- 美股年末面臨方向抉擇！「聖誕行情」與「死亡交叉」正面交鋒
-- 2027年全球央行迎來五重考驗！通脹、債務、AI與網絡安全齊施壓
-- 洪灝：流動性決定一切、2027年二季度後半段或迎轉機，看好AI不代表看漲半導體
-- 頂尖模型開啓「邀請制」！OpenAI、Anthropic希望「壟斷收高價」，客戶感覺被「勒索」
+- 比特幣升破4.8萬美元，24小時內漲超7%；加密貨幣概念股盤後走強，Strategy漲超4%，Circle、BMNR漲超3%，Robinhood漲超2%。
+- 標普下調英偉達長期發行人信用評級至AA-，展望負面，稱缺乏高管層監督
+- OpenAI金融版ChatGPT全新升級：成本驟降70%！能扒業績腳註、還能電話會音文同步
+- 比特幣短線走強，Anthropic在GitHub發佈量子報告
+- 美股三大指數集體收跌，道指跌0.04%，納指跌1.08%，標普500指數跌0.42%。Anthropic跌超7%，英偉達跌超4%。
+- Anthropic的AI比想象中更會撒謊作弊！獨立評估發現，監督AI的智能體能「打掩護」
+- 美「星艦」首次在同一次任務中實現兩級完整回收
+- 黃仁勳風波後首次公開訪談：自稱「100%回歸」，英偉達啓動緊急接班機制但暗示離任尚早
+- 標普：將英偉達信用評級下調至AA-
+- ChatGPT新功能Skydive有多燒錢？月費500美元，每週卻只能用25小時！
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 伊朗/中东: Yahoo Finance (EN)
+- 美国关税: Yahoo Finance (EN)
 - 油价/霍尔木兹: Yahoo Finance (EN)
-- 加密货币: Yahoo Finance (EN)
-- 就业数据: SCMP (EN/中)
-- 中国政策/两会: 富途资讯 (繁中)
+- 黄金/大宗: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
