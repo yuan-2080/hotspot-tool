@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122320
+抓取时间: 2026122409
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Trump: Chip bill could drive stocks down 'very substantially'
-- Bitcoin jumps after Anthropic research on quantum threat
-- Nvidia's Credit Rating Cut by S&P on Senior Management 'Failure'
-- Bitcoin jumps after Anthropic research on quantum threat
-- Nvidia's Credit Rating Cut by S&P on Senior Management 'Failure'
-- Gold hit a wall in 2026 — here's where strategists think it's headed next year.
-- Making money in the stock market will be tougher in 2027
-- 6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more
-- Strategy buys more bitcoin as Saylor downplays quantum threat
-- Costco's $489 million tariff refund is a win for shoppers
-- Oil keeps its surge as Iran expands attacks on shipping in Strait of Hormuz
+- U.S. markets closed
+- US-China trade truce extended 6 months as Trump weighs China chip export bill
+- Robinhood hands CEO Vlad Tenev an improbable  Musk-style pay package
+- Mamdani’s Amazon win is just the beginning for Big Tech, Tusk warns
+- Robinhood hands CEO Vlad Tenev an improbable  Musk-style pay package
+- Mamdani’s Amazon win is just the beginning for Big Tech, Tusk warns
+- Mohamed El-Erian sees a dangerous risk in markets for 2027
+- Rare earth stocks jump on prospects of US-China trade tension flare-up
+- Trump signals hesitation over signing chip export control bill
+- Nissan resumes talks to combine with Honda two years after failed deal
+- Seven months in, economists grade Kevin Warsh's start as Fed chairman
+- These 100-year-old companies are finishing the year on a hot streak, thanks to AI fears
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Google, Amazon, Nvidia — the companies other companies talked about the most this year
-- Google, Meta, and Tesla are on a run that investors are chasing
-- D-Wave CEO's quantum warning lands as Anthropic research lifts bitcoin
-- SpaceX pulls off first double catch of Starship and its Super Heavy booster
+- Tesla delivers first Cybercab to private individual
+- SpaceX says it slowed Ukraine Starlink over drone strikes, then restored it
+- Anthropic stock: How the AI giant moved markets before and after its record IPO
+- Two Congress members disclose Anthropic stock purchases
 - Popular
-- When will your Social Security check reflect the 2027 COLA?
-- Musk, SpaceX begin donating $20B to Trump Accounts for kids
+- Record 2.3M Trump Accounts were claimed in 48 hours after SpaceX giveaway
+- How 4 first-time buyers defied a brutal housing market
 
 ## Benzinga (EN)
 
@@ -37,24 +37,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- China imposes hefty fines on Japanese firms for illegal critical mineral exports
-- Policy
-- Beijing puts tycoon Pan Shiyi’s wife on public notice over offshore trust taxes
-- Health & Environment
-- Workplace deaths fall by fifth but families struggle to get compensation: group
-- Tech Trends
-- Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Penalties totalling over US$77 million imposed amid a prolonged diplomatic row with Japan and trade tensions increasing the minerals’ strategic value.
-- While a growing number of drugs developed with AI have entered US clinical trials, FDA clearance for AI therapies originating in China is rare.
-- Business
-- Citadel Securities CEO leads US$25 million fund after Jacky Liang’s killing
-- Peng Zhao joins other prominent Chinese-American donors supporting the Asian-American safety fund following the killing of Jacky Liang in New York.
+- US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting
 - Science
-- China rolls out photon-counting CT scanner that cuts radiation by up to 90%
-- Developed over a decade by Neusoft Medical, the NeuViz P10 delivers sharper images and safer scans for vulnerable patients.
+- Chinese ultra-thin heat shield becomes new hot property in aerogel technology
+- Hong Kong Economy
+- In Focus | Savings are safe from AI for now, but Hong Kong banks race to stay ahead
+- Pakistani astronaut reveals how much Chinese he needed to go into space
+- Companies
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- ‘Both sides will avoid further escalation,’ US President Donald Trump said, while Treasury Secretary Scott Bessent touted the two sides’ relationship as ‘the strongest it has ever been’.
+- Muhammad Zeeshan Ali had to master an array of technical terms before he became the first foreigner to board the Tiangong space station.
+- Why China’s fading luxury appetite troubles Prada, Zegna and Brunello Cucinelli
+- Jefferies cuts 2027 earnings forecasts for three European luxury houses as Chinese consumers rein in spending and overseas travel.
+- Business
+- How higher interest rates are hitting Hong Kong’s residential property market
+- One-month Hong Kong interbank offered rate, which averaged 2.74 per cent last month, has surged past the 4.2 per cent threshold this week.
 - Politics
-- Why India’s balancing act on Iran just got easier with Netanyahu out
+- Can Prabowo curb Indonesia’s subsidy bill without risking pre-Ramadan backlash?
+- A steep drop in approval, rising rates and a 3 per cent deficit cap leave Jakarta little room to shield a shrinking middle class.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -84,34 +84,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 11月PCE今晚21:30登場：2%通脹目標越來越難實現，沃什卻不敢退讓！華爾街擔憂放棄代價更大
-- 安聯首席經濟顧問警告：2027年「逢低買入」策略或失靈 投資者不應再指望特朗普或聯儲局
-- 人類航天史首次！SpaceX星艦實現「雙回收」，馬斯克距離「火箭技術的聖盃」又近一步
-- OpenAI 暫停萬級 Agent：3 月 41 次熔斷與安全前置
+- 富途早報 | 貝森特與格里爾宣佈釜山貿易協議再延長6個月；SK海力士將投資100億美元，用於AI和半導體；特斯拉首次向個人客戶交付Cybercab；港股今日下午休市、美股提前3h休市
+- 美國財政部長貝森特與美國貿易代表格里爾聯合宣佈：中美雙方已同意將釜山貿易協議再延長6個月。
+- 大摩年度對沖基金報告：平均盈利2.2%，存儲「極致抱團後又瘋狂撤離」，當下極度超配醫藥
+- 年度盤點 | 港股2026年IPO榜單出爐！近七成新股首日報捷，曦智科技首掛升近384%，思格新能一手賺超3.3萬港元
+- PIMCO：美國通脹已接近峰值，回落速度或超預期
+- OpenAI展現新模型GPT-Ada動畫製作能力：水珠滑落的模擬細緻到0.14毫米，創作者還能逐項精修細節
+- SpaceX首次承認限制烏克蘭無人機通信速度，馬斯克曾下令收緊星鏈服務
 - 年度盤點 | 2026年美股IPO上市至今升幅榜出爐！生物製藥公司Veradermics暴漲近767%，航空航天零部件製造商Arxis漲超105%，SpaceX、Anthropic上市引關注
-- 港交所：香港期交所計劃最快於2027年3月15日延長衍生產品市場收市後交易時段
-- 據紐約時報：英偉達已向SpaceX提供芯片及其他產品的折扣，SpaceX預計明年計劃採購約2500億美元英偉達芯片
-- 北水減倉港股超19億港元，淨買入MINIMAX近4億港元，淨賣出中芯國際近10億港元
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 三星內部定下激進目標：明年營業利潤衝刺580萬億韓元，較今年預期高出逾五成
-- 富途期货日报｜特朗普质疑芯片法案，美股指数期货情绪回暖；原油冲高回落，布油失守90美元；关注美国PCE今晚21:30公布
-- Anthropic能否降下算力成本，關鍵看何時能換掉SpaceX的高價算力
-- 日本債務償還成本恐創新高！利率上升加重財政負擔 日本央行加息路徑面臨考驗
-- 期權收租｜比特幣反彈一度升破4.9萬美元，Strategy單日漲6%放大波動
-- 收市速睇 | 三大指數齊漲超1%，恒指漲1.63%；科網股上行，網易漲超5%，騰訊漲近5%，美團漲近4%；AI大模型股走勢分化，MINIMAX漲超6%，智譜跌近7%
-- PLTR在歷史高位附近，能否再創新高？留意這幾個關鍵位
-- 聯儲局鷹派立場及美國經濟韌性成關鍵支撐！美元2027年或續寫強勢行情
-- QQQ突破50天線失敗，是次反彈是否結束？短線可關注以下關鍵位
-- 港股便宜歸便宜，反轉還要等什麼？
+- 美股收盤 | 三大指數重拾升勢，納指漲超1%，道指重回50000點上方；芯片股反彈，英偉達漲超4%；博通漲近3%；稀土概念尾盤跳水，MP跌近2%；原油下挫
+- 全球網絡攻擊潮引爆新一輪「AI交易」! 養老金巨頭警告安全支出將侵蝕企業利潤，網絡安全牛市才剛開始?
+- 奧特曼再次呼籲設立AI監管機構：AI在一些重要方面已經超越人類，必須給AI智能設上限
+- 特朗普：最先進的芯片留給美國 其他好的芯片出口世界
+- 成交額 TOP20｜Anthropic大漲11%，股價強勢回補；SpaceX明年擬狂買2500億美元英偉達芯片；特斯拉首次向私人客戶交付Cybercab
+- 美通脹壓力擴大、通脹保值資產搶手：五年期TIPS標售需求強勁
+- 美股三大指數集體收漲，道指漲0.65%，納指漲1.14%，標普500指數漲0.82%，Anthropic漲超10%，英偉達漲超4%。稀土概念股尾盤大幅跳水，MP收跌近2%，盤中一度漲超11%。
+- 特朗普暗示傾向否決芯片管制法案：擔心引發「嚴重貿易戰」，「芯片市場在崩盤！」
+- 特斯拉首次向私人客戶交付Cybercab！售價不到3萬美元，但每月不交訂閱費開不了
+- 美國高按揭利率打壓樓市：11月新屋銷售環比大跌11.1%創四年新低，降價也賣不動了？
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 伊朗/中东: Yahoo Finance (EN), SCMP (EN/中)
-- 油价/霍尔木兹: Yahoo Finance (EN), 富途资讯 (繁中)
-- 美国关税: Yahoo Finance (EN)
-- 加密货币: Yahoo Finance (EN)
-- 黄金/大宗: Yahoo Finance (EN)
-- 中国/欧盟: SCMP (EN/中)
-- 中国政策/两会: 富途资讯 (繁中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 美国关税: SCMP (EN/中)
+- 油价/霍尔木兹: SCMP (EN/中)
+- 美联储: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
