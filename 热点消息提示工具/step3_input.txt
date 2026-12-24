@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：早间**
-**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
+**当前模式：晚间**
+**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`早间热点线索 · 2026年12月24日`
+`晚间热点线索 · 2026年12月24日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 早间模式操作指令
+## 晚间模式操作指令
 
-聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
+聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
 
 重点关注（按重要性排序写入）：
-1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
-2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
-3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
-4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
+1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
+2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
+3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
+4. 其他值得今晚关注的美股消息
 
 ---
 
@@ -104,28 +104,28 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122409
+抓取时间: 2026122420
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
+- U.S. markets open in 2h 29m
 - US-China trade truce extended 6 months as Trump weighs China chip export bill
 - Robinhood hands CEO Vlad Tenev an improbable  Musk-style pay package
 - Mamdani’s Amazon win is just the beginning for Big Tech, Tusk warns
 - Robinhood hands CEO Vlad Tenev an improbable  Musk-style pay package
 - Mamdani’s Amazon win is just the beginning for Big Tech, Tusk warns
 - Mohamed El-Erian sees a dangerous risk in markets for 2027
-- Rare earth stocks jump on prospects of US-China trade tension flare-up
+- MP Materials, USA Rare Earth jump on potential US-China trade flare-up
 - Trump signals hesitation over signing chip export control bill
 - Nissan resumes talks to combine with Honda two years after failed deal
-- Seven months in, economists grade Kevin Warsh's start as Fed chairman
+- Economists grade Kevin Warsh's first 7 months as Fed chairman
 - These 100-year-old companies are finishing the year on a hot streak, thanks to AI fears
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
 - Tesla delivers first Cybercab to private individual
-- SpaceX says it slowed Ukraine Starlink over drone strikes, then restored it
+- SpaceX defends Starlink slowdown in Ukraine, citing its US government contract
 - Anthropic stock: How the AI giant moved markets before and after its record IPO
 - Two Congress members disclose Anthropic stock purchases
 - Popular
@@ -140,32 +140,32 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting
-- Science
-- Chinese ultra-thin heat shield becomes new hot property in aerogel technology
+- China to ease cross-border rules, reducing hurdles for firms expanding abroad
+- Diplomacy
+- China protests to Japan after embassy break-in knifeman gets suspended jail term
+- China patrols near Sabina Shoal in push for routine presence in contested waters
 - Hong Kong Economy
-- In Focus | Savings are safe from AI for now, but Hong Kong banks race to stay ahead
-- Pakistani astronaut reveals how much Chinese he needed to go into space
-- Companies
+- Are Hong Kong’s restaurants cooking up their best Christmas since Covid?
+- China Economy
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- ‘Both sides will avoid further escalation,’ US President Donald Trump said, while Treasury Secretary Scott Bessent touted the two sides’ relationship as ‘the strongest it has ever been’.
-- Muhammad Zeeshan Ali had to master an array of technical terms before he became the first foreigner to board the Tiangong space station.
-- Why China’s fading luxury appetite troubles Prada, Zegna and Brunello Cucinelli
-- Jefferies cuts 2027 earnings forecasts for three European luxury houses as Chinese consumers rein in spending and overseas travel.
+- Beijing’s dual-track approach to streamline channels for business payments to overseas partners, while cracking down on illicit outflow.
+- Lan Kwai Fong reports full Western-cuisine tables as WinterFest draws tourists, although chefs warn global jitters may weigh on festive dining.
+- China urges US not to implement chip bill, confirms trade truce extension
+- Separately, China’s commerce ministry accuses US of expanding tech restrictions from ‘small yard, high fence’ to ‘large yard, iron curtain’.
 - Business
-- How higher interest rates are hitting Hong Kong’s residential property market
-- One-month Hong Kong interbank offered rate, which averaged 2.74 per cent last month, has surged past the 4.2 per cent threshold this week.
+- Hong Kong student housing investment boom set to continue in 2027
+- The race to acquire conversion properties for student housing has drawn state-backed enterprises and overseas investors into the sector.
 - Politics
-- Can Prabowo curb Indonesia’s subsidy bill without risking pre-Ramadan backlash?
-- A steep drop in approval, rising rates and a 3 per cent deficit cap leave Jakarta little room to shield a shrinking middle class.
+- Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?
+- Analysts say Israel’s threats against Hamas and suspected return to covert warfare in Iran may reflect a desire to avoid escalation.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
 - 传腾讯承诺采购英特尔AI芯片,博年尾再夹淡仓仍可追入?
-- DeepSeek传弃免费模式 改按量计价
-- 韩政府料2027经济增3.9% AI热带动
-- 京东打救追觅，暗卖地方人情
+- 内地生成式AI用户逾7亿 普及率过半
+- “厄尔尼诺”威力 联合国料1月见顶
+- 老潘“后路”失灵，难逃“虽远必税”？
 - 指数环球商品外汇
 - 国金观点
 - 港股大市分析
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22593.49+362.81(+1.63%)
+- 恒生指数22697.41+103.92(+0.46%)
                     etnet.com.hk@copyright
-- 国企指数7706.27+125.24(+1.65%)
+- 国企指数7748.94+42.67(+0.55%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,30 +187,30 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 貝森特與格里爾宣佈釜山貿易協議再延長6個月；SK海力士將投資100億美元，用於AI和半導體；特斯拉首次向個人客戶交付Cybercab；港股今日下午休市、美股提前3h休市
-- 美國財政部長貝森特與美國貿易代表格里爾聯合宣佈：中美雙方已同意將釜山貿易協議再延長6個月。
-- 大摩年度對沖基金報告：平均盈利2.2%，存儲「極致抱團後又瘋狂撤離」，當下極度超配醫藥
+- 特朗普準備否決MATCH法案？預測市場押注概率升至65%
+- 三星明年有望重奪HBM營收冠軍 SK海力士市場份額或明顯下滑
+- 2027年美股科技股有哪些投資機會?Belpointe策略師點名這三隻標的
+- 北水加倉港股近7億港元，淨買入騰訊控股近4億港元，淨賣出中芯國際近4億港元
 - 年度盤點 | 港股2026年IPO榜單出爐！近七成新股首日報捷，曦智科技首掛升近384%，思格新能一手賺超3.3萬港元
-- PIMCO：美國通脹已接近峰值，回落速度或超預期
-- OpenAI展現新模型GPT-Ada動畫製作能力：水珠滑落的模擬細緻到0.14毫米，創作者還能逐項精修細節
-- SpaceX首次承認限制烏克蘭無人機通信速度，馬斯克曾下令收緊星鏈服務
-- 年度盤點 | 2026年美股IPO上市至今升幅榜出爐！生物製藥公司Veradermics暴漲近767%，航空航天零部件製造商Arxis漲超105%，SpaceX、Anthropic上市引關注
+- 「大空頭」伯裏火速換倉：拋售英偉達，開倉博通
+- 富途期貨日報｜特朗普排除立即對伊動武，布油失守90美元；現貨黃金突破3650美元，白銀漲逾2%；中美經貿安排延期落地，港股半日市收漲
+- 高盛2027年中國股市展望：上調港股至超配，AI以外的機會正在浮現
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美股收盤 | 三大指數重拾升勢，納指漲超1%，道指重回50000點上方；芯片股反彈，英偉達漲超4%；博通漲近3%；稀土概念尾盤跳水，MP跌近2%；原油下挫
-- 全球網絡攻擊潮引爆新一輪「AI交易」! 養老金巨頭警告安全支出將侵蝕企業利潤，網絡安全牛市才剛開始?
-- 奧特曼再次呼籲設立AI監管機構：AI在一些重要方面已經超越人類，必須給AI智能設上限
-- 特朗普：最先進的芯片留給美國 其他好的芯片出口世界
-- 成交額 TOP20｜Anthropic大漲11%，股價強勢回補；SpaceX明年擬狂買2500億美元英偉達芯片；特斯拉首次向私人客戶交付Cybercab
-- 美通脹壓力擴大、通脹保值資產搶手：五年期TIPS標售需求強勁
-- 美股三大指數集體收漲，道指漲0.65%，納指漲1.14%，標普500指數漲0.82%，Anthropic漲超10%，英偉達漲超4%。稀土概念股尾盤大幅跳水，MP收跌近2%，盤中一度漲超11%。
-- 特朗普暗示傾向否決芯片管制法案：擔心引發「嚴重貿易戰」，「芯片市場在崩盤！」
-- 特斯拉首次向私人客戶交付Cybercab！售價不到3萬美元，但每月不交訂閱費開不了
-- 美國高按揭利率打壓樓市：11月新屋銷售環比大跌11.1%創四年新低，降價也賣不動了？
+- 期權收租｜Anthropic單日反彈近11%，Jefferies重申首選、花旗看高至185美元，高波動如何收租？
+- 特朗普驚爆台積電得州投資擴大20倍，從226億美元升至4500億美元！
+- 「存儲週期見頂論」站不住腳？三巨頭長協延長至7年 客戶爭相鎖定供應
+- 「芯片法案」後續會影響中美貿易嗎？外交部：敦促美方不得推動法案落地實施
+- 商務部：明年將會同相關部門優化「以舊換新」實施機制，更好發揮政策效能
+- Anthropic市值重返2萬億美元：新模型引爆股價，分析師看高至200美元
+- Anthropic的222份密碼學筆記
+- 暴漲300%後，存儲芯片將迎大跌？高盛：AI推高的通脹將在2028年轉爲「通縮」
+- 無需超越英偉達! AMD依託AI GPU「第二供應商」戰略衝刺萬億美元市值，劍指700美元新高
+- 中美就吉隆坡經貿磋商聯合安排延期達成共識
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
 - 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 美国关税: SCMP (EN/中)
+- 伊朗/中东: SCMP (EN/中)
 - 油价/霍尔木兹: SCMP (EN/中)
 - 美联储: Yahoo Finance (EN)
 
