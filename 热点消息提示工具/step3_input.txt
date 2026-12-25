@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：早间**
-**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
+**当前模式：晚间**
+**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`早间热点线索 · 2026年12月25日`
+`晚间热点线索 · 2026年12月25日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 早间模式操作指令
+## 晚间模式操作指令
 
-聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
+聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
 
 重点关注（按重要性排序写入）：
-1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
-2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
-3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
-4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
+1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
+2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
+3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
+4. 其他值得今晚关注的美股消息
 
 ---
 
@@ -104,20 +104,20 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122509
+抓取时间: 2026122520
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - U.S. markets closed
 - Trump says he'll sign sweeping AI chips export bill: Report
-- Does the stock market close early today? Is it open tomorrow?
+- Is the stock market open today, tomorrow, and New Year's?
 - A year of market shocks leaves Wall Street split on 2027 trades
-- Does the stock market close early today? Is it open tomorrow?
+- Is the stock market open today, tomorrow, and New Year's?
 - A year of market shocks leaves Wall Street split on 2027 trades
-- OpenAI resumes testing AI model whose agents created ‘daughter,’ held wedding
+- OpenAI resumes testing AI model whose agents created ‘daughter,’ got 'married'
 - Your money is being watched. Former CFTC chair says privacy is dead.
 - Everything that's gone wrong for Netflix in 2026
-- Nvidia's roller coaster of record highs and damaging lows in 2026
+- Nvidia's 2026: A roller coaster of record highs and damaging lows
 - A wave of homeowners are about to see their mortgage payments jump. Here's why
 - Burry buys BYD, the stock that made Berkshire $7B
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
@@ -140,31 +140,31 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- China must build up home-grown AI for ethnic minority languages: expert
-- Diplomacy
-- Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’
-- Science
-- China unveils plans for key 2027 moon missions, including lander’s first flight
+- How China’s military spent the past year gearing up for its key 2027 target
+- China Economy
+- China rebuts ‘economic winter’ narrative, defends full-year growth performance
+- Military
+- Stealth-ready? China’s Shandong appears to have left dry dock after a year
 - Society
-- Hongkongers make 562,800 outbound trips as visitors enjoy city’s Christmas vibe
+- Hongkongers make more than 1.1 million outbound trips as Christmas rush starts
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Border areas are vulnerable to foreign algorithmic bias, says a leading academic at the country’s top military university.
-- Departure hall of West Kowloon station packed with Hongkongers heading to the mainland for the Christmas break.
-- Politics
-- Will Japan’s submarine push trigger a Northeast Asian underwater arms race?
-- Observers say Pyongyang’s nuclear ambitions are reshaping Tokyo and Seoul’s defence strategies, and could deepen the region’s security dilemma.
-- Banking & Finance
-- Evergrande’s downfall to HSBC expansion: our most read business stories in 2026
-- From a Louis Vuitton trademark clash to BYD’s competitor to Porsche, here are pieces from among the year’s standout stories.
-- Russia & Central Asia
-- Ukraine and Russia trade blame over violations as Christmas truce begins
+- The year before the PLA’s 100th anniversary saw a range of new equipment being introduced as well as the downfall of many senior commanders.
+- About 540,000 leave on Friday afternoon alone, with land-border crossings with mainland making up about 90 per cent of outbound trips.
+- Big Tech
+- ByteDance’s former AI chief Wu Yonghui is out at company, now in the US: source
+- Wu Yonghui leaves ByteDance just weeks after CEO Liang Rubo took control of the company’s AI division amid slow progress on its own LLMs.
+- Hong Kong stresses charging piles are safe after EV emits smoke in Fanling
+- Environment and Ecology Bureau says initial findings suggest smoke from vehicle did not involve charging station equipment.
+- Lifestyle & Culture
+- As Singapore’s Orchard Road lights up Christmas, can it remain a shopping haven?
+- Businesses want to reposition the shopping belt as a top cultural and entertainment destination to draw global visitors and Gen Z consumers.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 传腾讯承诺采购英特尔AI芯片,博年尾再夹淡仓仍可追入?
-- 内地生成式AI用户逾7亿 普及率过半
-- “厄尔尼诺”威力 联合国料1月见顶
+- 龙头纸企接连提价 ,叠加人币持续走强,纸业股可再吼?
+- 中美贸易休战再延半年 京冀保持沟通
+- SpaceX首认 10月曾限乌星链网速
 - 老潘“后路”失灵，难逃“虽远必税”？
 - 指数环球商品外汇
 - 国金观点
@@ -188,31 +188,31 @@
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 特朗普稱將簽署芯片管制法案，雖持保留態度但「不會否決」
-- 英偉達、SpaceX加入「前沿模型論壇」，特朗普政府推動AI巨頭建立事故上報機制
-- 華爾街對2027年美股前景嚴重分化！標普500目標位相差2000點，AI成最大變數
-- 台積電得州投資暴增近20倍？特朗普喊出4500億美元，官方數字僅226億
-- 從巴菲特清倉到Michael Burry接棒：比亞迪的估值博弈與出海考驗
-- 美國出口管制「把整張桌子都掀了」！SemiAnalysis警告：東南亞最多近半數GPU或被拋售，全球設備商近400億美元收入面臨風險，美國AI建設也遭反噬......
-- 成交額 TOP20｜Anthropic續漲近3%再創新高，低點以來累計反彈近120%；英偉達、SpaceX加入「前沿模型論壇」；加密貨幣概念股反彈，Strategy漲超7%
-- 年度盤點 | 港股2026年IPO榜單出爐！近七成新股首日報捷，曦智科技首掛升近384%，思格新能一手賺超3.3萬港元
+- 一Click即睇2026大回顧！
+- 商務部新聞發言人就美擬簽署《2026年出口管制現代化法案》答記者問
+- 證監會與央行、國資委、金融監管總局等部門交流：進一步完善資本市場穩市機制，謀劃出臺更多增量政策
+- 明年如何佈局貴金屬？散戶押注黃金，華爾街看好白銀反超
+- 央行：要繼續實施適度寬鬆的貨幣政策，加強宏觀政策統籌協調，提高政策效能
+- Neuralink完成首例漸凍症關鍵性研究手術，腦機接口的「初代iPhone時刻」已至？
+- 英偉達RTX 60系新顯卡爆料密集湧現 兩週後會有驚喜嗎？
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美股收盤 | 無視芯片股承壓，三大指數齊漲迎聖誕；Anthropic一度漲近6%；網安ETF再創新高；比特幣逼近5萬美元；黃金止跌
-- 配合美國封鎖措施，以色列據稱正籌劃對伊軍事行動
-- 美股三大指數集體收漲 熱門科技股多數上漲
-- 帕伯萊的七步投資策略：好企業、好價格與好投資
-- 實測騰訊首個金融Personal Agent
-- 股價創新高，單任務成本暴降88%！Anthropic證明：更強模型也能更省錢？
-- 黑石展望2027年：資本成AI投資最大瓶頸，融資成本或長期高企
-- 美股開市：三大指數齊漲，特斯拉、微軟漲超1%
-- AI交易轉向應用？高盛展望2027年科技股：按盈利看已經便宜，按現金流看卻貴得驚人
-- 大摩2027年機器人產業展望：AI加速邁向物理世界 自動駕駛部署規模或增長近10倍
+- 比特幣回升突破5萬美元，現報價50098美元，24小時升幅4.87%。
+- 外交部：中方已敦促美方不得推動芯片法案落地生效，否則中方必將堅決反制
+- 貴金屬要起飛？資管大佬：這樣的超賣「躺贏點」 本世紀以來僅有過兩次
+- 宋雪濤：過度緊縮，然後糾偏
+- AI芯片格局明年要「變天」，博通何以成爲華爾街「團寵」？一文讀懂
+- 一邊做空AI板塊，一邊買入博通！大空頭伯裏押注英偉達主導地位鬆動
+- 連續三年落空後聖誕行情窗口打開，倉位或逼出一點漲幅，但更像襪子而不是雪橇
+- 以色列爲重啓對伊朗軍事行動做準備！美以劃定三條紅線，海上封鎖選項浮現
+- 聯儲局年終盤點：「沃什時代」大變革將至 2027年利率更難猜了？
+- 財政部：2027年財政政策更加積極有效
 
 --- 跨站重点主题（多站出现=更重要）---
-- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
+- 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
+- 中国/欧盟: SCMP (EN/中), 富途资讯 (繁中)
 - 伊朗/中东: 富途资讯 (繁中)
 - 美国关税: Yahoo Finance (EN)
-- 黄金/大宗: SCMP (EN/中)
-- 中国/欧盟: SCMP (EN/中)
+- 中国政策/两会: 富途资讯 (繁中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
