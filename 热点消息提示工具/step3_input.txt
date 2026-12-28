@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：晚间**
-**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
+**当前模式：早间**
+**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`晚间热点线索 · 2026年12月25日`
+`早间热点线索 · 2026年12月28日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 晚间模式操作指令
+## 早间模式操作指令
 
-聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
+聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
 
 重点关注（按重要性排序写入）：
-1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
-2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
-3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
-4. 其他值得今晚关注的美股消息
+1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
+2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
+3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
+4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122520
+抓取时间: 2026122809
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - U.S. markets closed
-- Trump says he'll sign sweeping AI chips export bill: Report
-- Is the stock market open today, tomorrow, and New Year's?
-- A year of market shocks leaves Wall Street split on 2027 trades
-- Is the stock market open today, tomorrow, and New Year's?
-- A year of market shocks leaves Wall Street split on 2027 trades
-- OpenAI resumes testing AI model whose agents created ‘daughter,’ got 'married'
-- Your money is being watched. Former CFTC chair says privacy is dead.
-- Everything that's gone wrong for Netflix in 2026
-- Nvidia's 2026: A roller coaster of record highs and damaging lows
-- A wave of homeowners are about to see their mortgage payments jump. Here's why
-- Burry buys BYD, the stock that made Berkshire $7B
+- Trump won't sign chip export control bill after all
+- Treasury says 1M Trump Accounts followed a $2.8B gift
+- Palantir CEO Alex Karp sends strong warning to wealthy Americans
+- Treasury says 1M Trump Accounts followed a $2.8B gift
+- Palantir CEO Alex Karp sends strong warning to wealthy Americans
+- Bitcoin was a smoother ride than chip stocks in 2026
+- The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally
+- Rich Americans seek more 'sophisticated' options to stash cash for retirement
+- BofA lists 5 market opportunities as US demographic shifts accelerate
+- Not Apple. Not Nvidia. This could be 2027's biggest stock winner
+- Rubin, rivals and regulators: What's next for Nvidia in 2027
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
-- Tech & AI
-- Anthropic rockets to all-time high amid bullish coverage and claude release
-- Tesla's first Cybercab delivered to private owner
-- Mamdani’s Amazon win is just the beginning for Big Tech, Tusk warns
-- OpenAI job post reveals it's building an AI 'transformation academy'
+- Your Money
+- The companies dropping working spouses from health plans in 2027
+- 9 important money moves to make before the end of the year
+- Social Security COLA for 2027: How to find out how much more you'll get
+- The highest savings account rates you can get today
 - Popular
-- Americans have until Dec. 31 to qualify for new tax deduction of up to $2K
-- 6 ways to save money on taxes before 2026 ends
+- 161-year-old mall retail chain closes nearly 40 more stores
+- Your first Social Security check of 2027: Here's when it arrives
 
 ## Benzinga (EN)
 
@@ -140,24 +140,24 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- How China’s military spent the past year gearing up for its key 2027 target
-- China Economy
-- China rebuts ‘economic winter’ narrative, defends full-year growth performance
+- Trump won’t sign ‘misguided’ China chip bill but will let it become law
+- Anthropologist Xiang Biao on what young Chinese are really trying to escape
+- Education
+- Hong Kong student enrolment at Harvard jumps 23% despite US visa crackdown
+- Markets
+- Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty
 - Military
-- Stealth-ready? China’s Shandong appears to have left dry dock after a year
-- Society
-- Hongkongers make more than 1.1 million outbound trips as Christmas rush starts
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- The year before the PLA’s 100th anniversary saw a range of new equipment being introduced as well as the downfall of many senior commanders.
-- About 540,000 leave on Friday afternoon alone, with land-border crossings with mainland making up about 90 per cent of outbound trips.
-- Big Tech
-- ByteDance’s former AI chief Wu Yonghui is out at company, now in the US: source
-- Wu Yonghui leaves ByteDance just weeks after CEO Liang Rubo took control of the company’s AI division amid slow progress on its own LLMs.
-- Hong Kong stresses charging piles are safe after EV emits smoke in Fanling
-- Environment and Ecology Bureau says initial findings suggest smoke from vehicle did not involve charging station equipment.
-- Lifestyle & Culture
-- As Singapore’s Orchard Road lights up Christmas, can it remain a shopping haven?
-- Businesses want to reposition the shopping belt as a top cultural and entertainment destination to draw global visitors and Gen Z consumers.
+- Trump reverses pledge, warns chip bill will do ‘serious damage’ to China ties, repeats statement that chips are made in ‘China (Taiwan!)’.
+- Stricter Nasdaq rules and greater regulatory scrutiny result in only 3 mainland Chinese IPOs in the US in first nine months of year.
+- How China is boosting combat edge with new PLA joint drill data-sharing system
+- The Information Support Force framework gives troops a single real-time battlefield view to speed up command decisions.
+- China Economy
+- ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip
+- Young Chinese are drawn to the Financial Independence, Retire Early movement, but financial freedom is proving elusive amid stock market turbulence.
+- Middle East
+- Hezbollah warns commander’s killing will have ‘dangerous consequences’
+- The group lifted a Lebanon airport road blockade before Bilal Abu Issa’s funeral, vowing to continue opposing Hezbollah’s disarmament.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
@@ -187,32 +187,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 特朗普稱將簽署芯片管制法案，雖持保留態度但「不會否決」
+- 特朗普突然變卦！芯片出口管制法案不簽也不否決，警告恐引發「第三次世界大戰」
+- 萬斯、貝森特聯名致信伊朗：要求數日內直接對話，避免局勢升級
+- 華爾街迎來全年收官周：聯儲局12月紀要成最大看點？
+- 一週前瞻 | 聯儲局紀要聚焦加息分歧，「聖誕行情」能否再現？特朗普簽署芯片法案最後期限將至
+- 特朗普揚言「解放古巴」，指責其擴充無人機和導彈！美軍艦逼近古巴海岸
+- 富途早報 | 特朗普稱將對芯片出口管制法案「不籤也不否決」；SpaceX大模型訓練按下快進鍵，SK海力士完成「HBM4E」開發並啓動量產；瑤芯微、崑崙新材今日暗盤
+- 商務部：對美兩起貿易壁壘調查結論將適時公佈
 - 一Click即睇2026大回顧！
-- 商務部新聞發言人就美擬簽署《2026年出口管制現代化法案》答記者問
-- 證監會與央行、國資委、金融監管總局等部門交流：進一步完善資本市場穩市機制，謀劃出臺更多增量政策
-- 明年如何佈局貴金屬？散戶押注黃金，華爾街看好白銀反超
-- 央行：要繼續實施適度寬鬆的貨幣政策，加強宏觀政策統籌協調，提高政策效能
-- Neuralink完成首例漸凍症關鍵性研究手術，腦機接口的「初代iPhone時刻」已至？
-- 英偉達RTX 60系新顯卡爆料密集湧現 兩週後會有驚喜嗎？
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 比特幣回升突破5萬美元，現報價50098美元，24小時升幅4.87%。
-- 外交部：中方已敦促美方不得推動芯片法案落地生效，否則中方必將堅決反制
-- 貴金屬要起飛？資管大佬：這樣的超賣「躺贏點」 本世紀以來僅有過兩次
-- 宋雪濤：過度緊縮，然後糾偏
-- AI芯片格局明年要「變天」，博通何以成爲華爾街「團寵」？一文讀懂
-- 一邊做空AI板塊，一邊買入博通！大空頭伯裏押注英偉達主導地位鬆動
-- 連續三年落空後聖誕行情窗口打開，倉位或逼出一點漲幅，但更像襪子而不是雪橇
-- 以色列爲重啓對伊朗軍事行動做準備！美以劃定三條紅線，海上封鎖選項浮現
-- 聯儲局年終盤點：「沃什時代」大變革將至 2027年利率更難猜了？
-- 財政部：2027年財政政策更加積極有效
+- 2027年全球市場最密集的考驗，就在3月中旬至4月底
+- 特斯拉-SpaceX合併談判重啓有望？分析師預期新年前後或有消息
+- 大摩2027年度展望：11大主題與1個交易
+- SK海力士搶跑HBM4E！三星加速追趕，英偉達下一代AI芯片成關鍵變量
+- 週末讀物 | 90歲資產縮水96%，華爾街傳奇伊坎的人生長跑
+- 蘋果攜手伯克希爾，成爲今年AI交易的意外對沖標的
+- Coinbase聖誕日遭攻擊，加密盜竊破百億美元再度推升網絡安全支出
+- AI一旦「熄火」美國經濟會怎樣？德銀推演：GDP驟降，聯儲局或被迫減息100-150點子！
+- 2026全球市場十大驚魂：暴跌、逼空、熔斷、閃崩，反轉比漲跌更刺激！
+- 2027年科技圈的「第一場大戲」
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 中国/欧盟: SCMP (EN/中), 富途资讯 (繁中)
+- 加密货币: Yahoo Finance (EN), 富途资讯 (繁中)
 - 伊朗/中东: 富途资讯 (繁中)
-- 美国关税: Yahoo Finance (EN)
-- 中国政策/两会: 富途资讯 (繁中)
+- 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
