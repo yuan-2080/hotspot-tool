@@ -3,46 +3,46 @@
 ## 一、各站抓取情况
 
 - **Yahoo Finance (EN)** ✓
-  - 头版/首屏: U.S. markets closed | In Cuba, the White House could have a simpler economic picture than in Iran | Disney's healthcare cuts expose a growing nightmare for American workers | US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower | Disney's healthcare cuts expose a growing nightmare for American workers | US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower | Megaspeed now faces criminal charges in Singapore | Musk is getting the Nvidia treatment most companies only dream of
-  - 其他: Top Stories | Markets & Economy | Tech & AI | Semiconductor stocks post wildest year since the dot-com bust | Palantir CEO Alex Karp sends strong warning to wealthy Americans
+  - 头版/首屏: U.S. markets open in 2h 31m | In Cuba, the White House could have a simpler economic picture than in Iran | Disney's healthcare cuts expose a growing nightmare for American workers | US strikes Cuba as Trump cites 'imminent threat', lowering stocks | Disney's healthcare cuts expose a growing nightmare for American workers | US strikes Cuba as Trump cites 'imminent threat', lowering stocks | Megaspeed now faces criminal charges in Singapore | Musk is getting the Nvidia treatment most companies only dream of
+  - 其他: Top Stories | Markets & Economy | Tech & AI | Chinese AI companion app barred by Apple scores $1B value | Korea's world-beating stock rally turns into AI cautionary tale
 
 - **Benzinga (EN)** ✓
 
 - **华尔街见闻 (简中)** ✗ (HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives/pc?limit=100 (Caused by NameResolutionError("HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)")))
 
 - **SCMP (EN/中)** ✓
-  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Trump’s Cuba strikes trigger global backlash | Global Economy | In Focus | How did Germany end up importing more machinery from China than it exports? | Society | ‘Mum needs to heal’: why expats are turning to Hong Kong confinement nannies | US strike on Cuba raises questions over Trump’s ambitions in western hemisphere | China Business
-  - 其他: Allies and rivals alike question the legality of Washington’s military intervention in Havana, while Argentina and Colombia applaud the attack. | US president hails operation as a ‘flawless performance’ but offers few details on Washington’s long-term objectives for Havana. | Market rescue or revival? China stocks face a critical 2027 test | Following unprecedented state intervention, China’s stock market chief must convince investors the rebound can last. | Tech War
+  - 头版/首屏: Breaking China, Asia, HK News, Opinions and Insights | Chinese shipyards capture 94% of global car carrier orders amid EV export boom | Science | China’s Optics Valley star physicist falls under investigation | Tech War | Moore Threads targets US-China computing gap with new 256-chip AI system | Business | Hong Kong home prices fall for second straight month as rents hit record high
+  - 其他: Record orders for specialised vehicle carriers highlight the growing global reach of Chinese carmakers. | Forecasts from major property agencies and financial institutions point to an average increase of about 4.5 per cent in home prices in 2027. | Policy | Air China’s Cuba flight remains on track despite US strikes. Will it take off? | The Chinese flag carrier has yet to alter its Wednesday service to Havana, even as other international airlines suspend flights.
 
 - **经济通 (繁中)** ✓
-  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 美AI芯片管制法案料可通过，避险电讯三宝可以点部署？ | 逾50支付机构账户 传遭黑客AI网攻 | 特威胁将攻古巴 国会拒撑要求授权 | 老潘“后路”失灵，难逃“虽远必税”？ | 指数环球商品外汇 | 国金观点 | 港股大市分析
-  - 其他: 恒生指数22383.55-313.86(-1.38%)
-                    etnet.com.hk@copyright | 国企指数7609.85-139.09(-1.79%)
+  - 头版/首屏: 沪深港通 热点观察国际动态【FOCUS】 | 渣打月内二度故障,网络安全兼加息忧虑银行股点部署? | 京沪高铁首开直达车 全程4小时8分钟 | 马来亚银行遭网攻 未授权转移逾百万 | 老潘“后路”失灵，难逃“虽远必税”？ | 指数环球商品外汇 | 国金观点 | 港股大市分析
+  - 其他: 恒生指数22496.09+112.54(+0.50%)
+                    etnet.com.hk@copyright | 国企指数7646.54+36.69(+0.48%)
                     etnet.com.hk@copyright | 理财/管理 | 时尚艺术 | 健康人生
 
 - **智通财经 (简中)** ✓
 
 - **富途资讯 (繁中)** ✓
-  - 头版/首屏: 富途早報 | 特朗普稱暫不必要對古巴採取更多行動；英偉達重組AI芯片測試團隊，貝森特稱馬斯克兼具技術與慈善天賦；芯天下、曦華科技今日開啓暗盤 | 美古局勢稍緩，特朗普稱美軍已實現此次行動的軍事目標，警告古巴：可能「一路幹到底」 | 馬斯克的「AI捷徑」：英偉達折扣與優先供貨，SpaceX算力競速搶佔先機 | 收入缺口440億美元！OpenAI增長放緩，萬億美元IPO面臨考驗 | 做多美元取代半導體成「最擁擠交易」！當美元綁定AI，這波漲勢究竟能走多遠？ | 避險光環褪色：2026年黃金走勢更像股票 | Anthropic據報繞過算力中間商，直籤52億美元十年租約，Fluidstack轉向自建數據中心 | 美股收盤 | 美襲古巴引發避險情緒，三大指數集體收跌；芯片股逆勢收漲，阿斯麥漲超4%；稀土概念再受關注，USAR升逾13%；美元走強，大宗商品承壓
-  - 其他: Anthropic、OpenAI前研究員證詞曝光：爲搶發新模型降低安全標準，質疑模型安全影響晉升 | 成交額TOP20｜英偉達尾盤轉漲；半導體設備逆勢走強，阿斯麥漲超4%；Anthropic高位回落近2%，Claude桌面應用被指內置設備監測工具 | 比特幣熊市達425天創史上最長紀錄，市場對觸底信號現分歧 | 美股三大指數集體收跌，道指跌0.11%，納指跌0.38%，標普500指數跌0.16%。明星科技股中，英偉達尾盤轉漲，Anthropic跌近2%；稀土公司USAR漲超13%。 | 美國11月商品貿易逆差創歷史新高，AI投資熱潮推高進口，四季度GDP再添壓力
+  - 头版/首屏: 年度盘点｜北水年内净买港股超4500亿港元：腾讯登顶、阿里垫底、AI新秀上位 | 美古局勢稍緩，特朗普稱美軍已實現此次行動的軍事目標，警告古巴：可能「一路幹到底」 | 伯恩斯坦：美軍打擊古巴，美國軍工股未必受益 | NAND價格或已見頂！三星、SK海力士據傳雙雙收緊擴產計劃 | AI基建投資熱潮能持續多久？Evercore聚焦2028年 | 一Click即睇2026大回顧！ | 國務院國資委有關負責同志就健全中央企業常態化穩市機制答記者問：將加大回購增持力度 | 北水減倉港股超24億港元，淨買入農業銀行近7億港元，淨賣出藥明生物近2億港元
+  - 其他: 「大空頭」Burry：AI泡沫已破，但現在還不是做空英偉達的時候 | 富途期貨日報｜美國對古巴動武，美元與美債收益率齊升；美伊談判前景黯淡，WTI原油重返81美元；白銀期貨主連漲超2.5% | 黃金明年還有新低？貴金屬巨頭的答案是：先熬過上半年，再等V形反彈 | 硬剛白宮兩年，聯儲局守住了獨立性，卻消不掉質疑聲 | 期權收租｜期權異動超2100萬美元，英特爾收復20日均線
 
 ## 二、跨站主题（多站出现 = 更重要）
 
-- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中) (4 站)
-- **中国/欧盟** — 出现于: Yahoo Finance (EN), SCMP (EN/中) (2 站)
+- **科技股/个股** — 出现于: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中) (3 站)
 - **伊朗/中东局势** — 出现于: Yahoo Finance (EN) (1 站)
-- **就业/经济数据** — 出现于: SCMP (EN/中) (1 站)
+- **黄金/大宗商品** — 出现于: Yahoo Finance (EN) (1 站)
 - **美联储/利率** — 出现于: Yahoo Finance (EN) (1 站)
+- **中国/欧盟** — 出现于: SCMP (EN/中) (1 站)
 
 ## 三、检测到的主题（供参考，由总结摘要 Prompt 自行判断重要性）
 
-- 科技股/个股（4 站）
-- 中国/欧盟（2 站）
+- 科技股/个股（3 站）
 - 伊朗/中东局势（1 站）
-- 就业/经济数据（1 站）
+- 黄金/大宗商品（1 站）
 - 美联储/利率（1 站）
+- 中国/欧盟（1 站）
 - 关税/贸易政策（0 站）
 - 油价/能源（0 站）
 - 加密货币（0 站）
-- 黄金/大宗商品（0 站）
+- 就业/经济数据（0 站）
 - 中国政策（0 站）
