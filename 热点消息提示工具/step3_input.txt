@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：晚间**
-**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
+**当前模式：早间**
+**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`晚间热点线索 · 2026年12月28日`
+`早间热点线索 · 2026年12月29日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 晚间模式操作指令
+## 早间模式操作指令
 
-聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
+聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
 
 重点关注（按重要性排序写入）：
-1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
-2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
-3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
-4. 其他值得今晚关注的美股消息
+1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
+2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
+3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
+4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122820
+抓取时间: 2026122909
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Trump won't sign chip export control bill after all
-- Trump Accounts draw 1 million claims after a $2.8B gift
-- Palantir CEO Alex Karp sends strong warning to wealthy Americans
-- Trump Accounts draw 1 million claims after a $2.8B gift
-- Palantir CEO Alex Karp sends strong warning to wealthy Americans
-- Bitcoin vs. chip stocks: Less volatility, but smaller gains in 2026
-- The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally
-- Rich Americans seek more 'sophisticated' options to stash cash for retirement
-- BofA lists 5 market opportunities as US demographic shifts accelerate
-- Not Apple. Not Nvidia. This could be 2027's biggest stock winner
-- Rubin, rivals and regulators: What's next for Nvidia in 2027
+- U.S. markets closed
+- In Cuba, the White House could have a simpler economic picture than in Iran
+- Disney's healthcare cuts expose a growing nightmare for American workers
+- US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower
+- Disney's healthcare cuts expose a growing nightmare for American workers
+- US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower
+- Megaspeed now faces criminal charges in Singapore
+- Musk is getting the Nvidia treatment most companies only dream of
+- Veteran investor warns of a bigger shock to markets than 'complacency'
+- Trump brands Fed the US's 'biggest, most dangerous enemy'
+- GoPro grabs new meme stock momentum following influencer posts
+- Cuba strikes, China chip export bill threaten to crush year-end rally
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
-- Your Money
-- The companies dropping working spouses from health plans in 2027
-- 9 important money moves to make before the end of the year
-- Social Security COLA for 2027: How to find out how much more you'll get
-- The highest savings account rates you can get today
+- Tech & AI
+- Semiconductor stocks post wildest year since the dot-com bust
+- Palantir CEO Alex Karp sends strong warning to wealthy Americans
+- Nvidia takes on its biggest customer, SpaceX
+- Anthropic stock has soared, while OpenAI has a $20B problem
 - Popular
-- 161-year-old mall retail chain closes nearly 40 more stores
-- Your first Social Security check of 2027: Here's when it arrives
+- 5 ways to increase your income in 2027 — without a second job
+- Nvidia stock price in 2030: What a $1,000 investment could be worth
 
 ## Benzinga (EN)
 
@@ -140,29 +140,29 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- China’s military condemns ‘naked imperial ambitions’ after US strikes on Cuba
-- Military
-- Taiwan adds less-lethal weapons to counter Beijing’s maritime militia
-- Diplomacy
-- Trump says Cuba ‘ready to talk’ after US strikes drone and missile sites
-- Transport
-- Contactless trial to cut Hong Kong-Zhuhai-Macau Bridge car clearance to 20 seconds
-其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Washington condemned for treating Latin America as part of its sphere of influence after Donald Trump ordered the strikes on Havana.
-- Up to 190,000 Hong Kong cars are eligible for the Autos system from January 4, using facial recognition to cut immigration from two minutes.
-- Politics
-- China’s top legislature begins reviewing first comprehensive AI law
-- The legislation aims to balance rapid technological growth with safety, ethics and international cooperation.
-- Policy
-- ‘Unplug the internet’: Chinese firms scramble to halt AI-enabled payment attacks
-- Direct payment links between companies and banks have emerged as a weak spot for hackers, while ransomware also hits universities.
+- Trump’s Cuba strikes trigger global backlash
+- Global Economy
+- In Focus | How did Germany end up importing more machinery from China than it exports?
 - Society
-- Worker killed as mud and rocks bury him during Hong Kong retaining wall works
+- ‘Mum needs to heal’: why expats are turning to Hong Kong confinement nannies
+- US strike on Cuba raises questions over Trump’s ambitions in western hemisphere
+- China Business
+其他 (首页其他位置，按重要性排序，仅标题无摘要):
+- Allies and rivals alike question the legality of Washington’s military intervention in Havana, while Argentina and Colombia applaud the attack.
+- US president hails operation as a ‘flawless performance’ but offers few details on Washington’s long-term objectives for Havana.
+- Market rescue or revival? China stocks face a critical 2027 test
+- Following unprecedented state intervention, China’s stock market chief must convince investors the rebound can last.
+- Tech War
+- Inside the US chip bill: what it targets, how China may hit back and what’s next
+- Passed unanimously by both chambers of Congress last week, the package bundles five previously separate bills into a single law.
+- China
+- Hong Kong’s Haughey, China’s Gu among 6 moments that best capture the year
+- Challenges to the established order, records broken, new rivalries and fresh faces give 2026 a sporting edge.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 龙头纸企接连提价 ,叠加人币持续走强,纸业股可再吼?
+- 美AI芯片管制法案料可通过，避险电讯三宝可以点部署？
 - 逾50支付机构账户 传遭黑客AI网攻
 - 特威胁将攻古巴 国会拒撑要求授权
 - 老潘“后路”失灵，难逃“虽远必税”？
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22415.20-282.21(-1.24%)
+- 恒生指数22383.55-313.86(-1.38%)
                     etnet.com.hk@copyright
-- 国企指数7615.07-133.87(-1.73%)
+- 国企指数7609.85-139.09(-1.79%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,32 +187,32 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 美軍對古巴實施「精準打擊」！哈瓦那港軍事設施遭摧毀，特朗普稱行動「完全成功，不會再次打擊」
-- 特朗普突然變卦！芯片出口管制法案不簽也不否決，警告恐引發「第三次世界大戰」
-- 企業漲價上癮！「新聯儲局通訊社」聖誕發文：聯儲局恐迎殘酷二選一？
-- Leo欲追趕星鏈卻深陷「火箭荒」！亞馬遜反成SpaceX商業航天護城河助推器
-- AI黑客與量子威脅雙面夾擊！銀行把科技預算轉向網安，喊出預算「幾乎無上限」
-- 一Click即睇2026大回顧！
-- 美國空襲古巴再推升美元！華爾街最擁擠的多頭交易，2027年還能走多遠？
-- 營收放緩、燒錢驚人、估值遇冷，OpenAI的萬億美元IPO能否如期而至？
+- 富途早報 | 特朗普稱暫不必要對古巴採取更多行動；英偉達重組AI芯片測試團隊，貝森特稱馬斯克兼具技術與慈善天賦；芯天下、曦華科技今日開啓暗盤
+- 美古局勢稍緩，特朗普稱美軍已實現此次行動的軍事目標，警告古巴：可能「一路幹到底」
+- 馬斯克的「AI捷徑」：英偉達折扣與優先供貨，SpaceX算力競速搶佔先機
+- 收入缺口440億美元！OpenAI增長放緩，萬億美元IPO面臨考驗
+- 做多美元取代半導體成「最擁擠交易」！當美元綁定AI，這波漲勢究竟能走多遠？
+- 避險光環褪色：2026年黃金走勢更像股票
+- Anthropic據報繞過算力中間商，直籤52億美元十年租約，Fluidstack轉向自建數據中心
+- 美股收盤 | 美襲古巴引發避險情緒，三大指數集體收跌；芯片股逆勢收漲，阿斯麥漲超4%；稀土概念再受關注，USAR升逾13%；美元走強，大宗商品承壓
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 台積電被曝敲定2027年漲價方案：先進製程漲幅5%-10%，2納米訂單排到2028年，連續四年漲價預期升溫
-- MiniMax版SkyDive來了？動動嘴就能指揮AI操控瀏覽器：8.3秒畫出火箭，5.7秒填完表單
-- SemiAnalysis研究員眼中的明年AI：AI交易「通縮」效應強烈，新雲公司迎來清算潮，CPU增速趕上GPU，OpenAI有望翻盤
-- 北水淨買入小米集團超6億港元，加倉騰訊控股近3億港元；淨賣出智譜、阿里巴巴均近6億港元
-- 富途期貨日報｜美軍打擊古巴軍事設施，納指期貨跌逾1%；港股科指重挫3.48%；比特幣期貨跌逾3%
-- 拆解摩根士丹利 27 年投資展望：11 大投資主題，61 只股票的機會與風險
-- SpaceX橫行待變，今次能否突破？要看這兩個關鍵位
-- 期權收租｜閃迪異動成交額超4000萬美元，NAND多空分歧下高波動如何收租？
-- 期權收租｜聖誕日遭黑客盜走逾8600萬美元，Coinbase股價下跌，如何對衝波動風險？
-- 特朗普：預計不會進一步打擊古巴，但若古方報復，美方立場或將改變
+- Anthropic、OpenAI前研究員證詞曝光：爲搶發新模型降低安全標準，質疑模型安全影響晉升
+- 成交額TOP20｜英偉達尾盤轉漲；半導體設備逆勢走強，阿斯麥漲超4%；Anthropic高位回落近2%，Claude桌面應用被指內置設備監測工具
+- 比特幣熊市達425天創史上最長紀錄，市場對觸底信號現分歧
+- 美股三大指數集體收跌，道指跌0.11%，納指跌0.38%，標普500指數跌0.16%。明星科技股中，英偉達尾盤轉漲，Anthropic跌近2%；稀土公司USAR漲超13%。
+- 美國11月商品貿易逆差創歷史新高，AI投資熱潮推高進口，四季度GDP再添壓力
+- AI投資熱潮推高進口，美國11月商品貿易逆差創歷史新高
+- Claude桌面版被曝內置設備檢測模塊 賬號風控手段引發隱私爭議
+- 美軍打擊古巴後首次記者會：特朗普稱行動目標已達成，警告報復將遭「前所未見」回應
+- 特朗普爲對古巴發動的軍事打擊辯護，稱暫不必要對古巴採取更多行動
+- 如何在「黑天鵝」頻出的年代投資？
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 经济通 (繁中), 富途资讯 (繁中)
-- 加密货币: Yahoo Finance (EN), 富途资讯 (繁中)
-- 油价/霍尔木兹: SCMP (EN/中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 伊朗/中东: Yahoo Finance (EN)
 - 就业数据: SCMP (EN/中)
-- 中国/欧盟: SCMP (EN/中)
+- 美联储: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
 <!-- 资讯来源结束 -->
