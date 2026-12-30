@@ -1,32 +1,32 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026123009
+抓取时间: 2026123020
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets closed
+- U.S. markets open in 2h 30m
 - Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped
-- Stocks slip as investors weigh Trump's next move with Cuba
 - Selling early access to Trump posts likely illegal, judge says
-- Stocks slip as investors weigh Trump's next move with Cuba
+- South Korea blocks Naver's takeover of top crypto exchange
 - Selling early access to Trump posts likely illegal, judge says
+- South Korea blocks Naver's takeover of top crypto exchange
+- Stocks slip as investors weigh Trump's next move with Cuba
 - Trump Account holders to see SpaceX stock Wednesday
-- Elon Musk clarifies SpaceX's relationship with Nvidia
-- From Firmus debacle to CXMT blockbuster: Asia's IPOs of 2026
+- Stocks rise in thin trading ahead of Fed minutes
+- Gold holds decline as Treasury yields climb on inflation risk
+- Dollar reaches 22-month high as Fed minutes loom
 - Oil prices dip despite Gulf tanker attacks
-- Nissan stock on track for its worst year since 2008
-- Bitcoin's 45% crash may be hiding an even bigger threat to crypto
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Google Gemini hack: Hacker stole code from 2 AI models, company says
-- AI chip equipment leaders: fundamentals and valuations
+- The AI trade has swallowed the stock market. Investors are barely noticing
+- We dug, we pestered, we published: our favorite scoops of 2026
+- Samsung shares poised for worst quarter in 26 years on AI doubts
 - DeepSeek beat OpenAI and Anthropic in a $1,000 test: What it means for the AI trade
-- XPeng CEO says humanoid robots may outpace car profits
 - Popular
-- Warren Buffett candy store closes after 45 years
+- Inherited a $640,000 IRA at 58? How to avoid a big tax hit
 - Musk is giving kids more SpaceX shares Wednesday. How to get them.
 
 ## Benzinga (EN)
@@ -37,31 +37,31 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Young Chinese officials warned to put party and country ahead of own ambitions
-- Diplomacy
-- China’s military build-up raises crisis risk with US and allies, Pentagon warns
-- Law and Crime
-- Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million
-- China Business
-- From comfort food to global chain: Chinese ‘malatang’ king’s South Korea test
+- How Etihad’s code-share deal could boost global exposure of China’s C919 jet
+- Science
+- Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft
+- Society
+- University student, 28, arrested over Kowloon Tong MTR bomb hoax
+- Big Tech
+- China’s smartphone market set to ‘continue declining’ as US$75 subsidy cut
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- People’s Daily commentary says frustrated careerists may sink into the ‘abyss of corruption’.
-- China’s Yangguofu Group has almost 7,000 restaurants worldwide, but its focus is on quality, while ensuring franchised outlets can thrive.
-- ‘More powerful than rare earths’: China has plenty of ways to hit back at the US
-- Academic who has advised Beijing says it ‘still has cards to play’, including pharmaceutical ingredients and power transformers.
-- US and China clash at UN Security Council over strikes on Cuba
-- Beijing rejects claims of Chinese military and intelligence sites on the island, while US allies question the justification for the attack.
-- Banking & Finance
-- How hedge funds, quant firms may fuel Hong Kong’s two-speed office recovery
-- New tax perks could lure more fund managers to Central, even as non-core areas lag and single-sector risks mount, analysts say.
-- Tech
+- UAE carrier will become the first foreign airline to sell seats on selected domestic C919 services operated by China Eastern.
+- The national subsidies, which are set to be removed in 2027, had acted as a ‘cushion’ propping up China’s struggling smartphone market.
+- Policy
+- China narrows 2027 trade-in subsidies amid fiscal caution and waning returns
+- The NDRC has allocated the first batch of 40 billion yuan in ultra-long, special treasury bond funds to support the programme next year.
+- Global Economy
+- Chinese exporters face choice as India tariffs phone cases: relocate or lose out?
+- The duty follows a sharp rise in China’s share of the phone cover market and could disrupt supply chains through third countries, analysts say.
+- Economics
+- Will Trump’s offshoring review stall India’s US$100 billion hub boom?
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
 - 市监总局明年深入整治内卷式竞争，科技股应如何部署？
-- 京沪高铁首开直达车 全程4小时8分钟
-- 马来亚银行遭网攻 未授权转移逾百万
+- 元旦假期出入境旅客 料日均236万人次年增7%
+- 伦敦20年人口净减180万 OECD居首
 - 老潘“后路”失灵，难逃“虽远必税”？
 - 指数环球商品外汇
 - 国金观点
@@ -71,9 +71,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22496.09+112.54(+0.50%)
+- 恒生指数22709.03+212.94(+0.95%)
                     etnet.com.hk@copyright
-- 国企指数7646.54+36.69(+0.48%)
+- 国企指数7725.42+78.88(+1.03%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,31 +84,33 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 美國新國會開局即擬限制特朗普海外動武；五大AI巨頭CEO 2月9日赴國會作證；英偉達AI芯片市場地位迎挑戰，SpaceX申請部署605顆衛星；次日凌晨03:00聯儲局將公佈12月貨幣政策會議紀要
-- 史無前例！美國五大AI巨頭CEO首次同台，2月9日直面民主黨主導的國會質詢
-- 美股收盤 | 三大指數連續第二日收跌，標普500觸發4月以來首次死叉；芯片指數下挫，美光跌超4%；多隻網安股再創新高；美債收益率升破5%
-- 每買100美元就賣出97美元，美股個人投資者還會在大跌時接盤嗎？
-- 440億美元七年期美債拍賣需求疲弱，尾差創三年最大，投標倍數降至五年最低
+- 今夜凌晨3點！聯儲局年內最後一份會議紀要或透露加息節奏，市場押注1月加息概率約85%
+- 美股投資必備！新年1月重磅大事搶先看，這些影響漲跌的日子都圈出來了
+- 比特幣從高點回撤68%，高盛：已現熊市後期特徵
+- 「薩姆規則」創始人警告：2027年，美國經濟數據的可信度將面臨三大考驗
+- SK海力士豪擲69億美元鎖定光刻機! 存儲超級週期迎分水嶺，DRAM向上、NAND向下?
+- 北水加倉港股超18億港元，淨買入農業銀行近7億港元，淨賣出MINIMAX近7億港元
+- 抵制「內卷式」競爭！京滬市監部門聯合約談美團外賣、淘寶閃購、京東外賣
 - 一Click即睇2026大回顧！
-- 成交額TOP20｜Anthropic等五大AI公司CEO將齊赴美國國會作證；IONQ逆勢大漲8%，公司獲納入標普中盤400指數；SpaceX申請部署605顆衛星
-- NAND價格或已見頂！三星、SK海力士據傳雙雙收緊擴產計劃
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 報道：蘋果初步批准三星顯示M17 OLED材料套裝，擬用於iPhone 20週年款
-- Coinbase等平台「股票永續合約」被叫停！美國法官：風險太大，7天內暫停
-- 美股三大指數集體收跌，道指跌0.05%，納指跌0.61%，標普500指數跌0.34%。存儲概念走低，美光跌超4%，SK海力士跌超3%。
-- 美襲古巴遭多國批評，聯合國安理會緊急開會，中俄強烈譴責，英國不支持美動武
-- 英偉達AI霸權鬆動：谷歌預計明年芯片產量追平，客戶轉向谷歌和AMD，黃仁勳麻煩繼續
-- 馬斯克要把「星鏈」搬上月球！SpaceX申請部署605顆衛星，打造地月高速通信網絡
-- 谷歌聖誕節遭黑客入侵，兩款Gemini 4模型代碼被盜，硅谷AI安全警報拉響
-- 美國樓市降溫：10月FHFA房價意外下跌0.6%，實際房價連續17個月下跌
-- SpaceX提交Lunarlink月球通信網絡申請，擬發射605顆衛星搭建月球通信網絡
-- 投資60多年才真正弄懂複利和時間！《長線制勝》作者埃利斯最新長談，如何通向理性的投資決策……
+- 富途期貨日報｜API原油庫存意外大增，原油期貨跌逾1%；以太幣期貨漲近3%領漲加密；聯儲局12月紀要今晚凌晨3點公布
+- 期權收租｜專利勝訴免付13億美元，MRNA單日逆勢上漲
+- 期權收租｜納入標普中盤400指數，量子股IONQ放量突破
+- 實測騰訊小元：接入全量微信小程序後，能幫用戶辦多少事？
+- 收市速睇 | 三大指數齊漲，恒指漲1.01%；汽車、鋰電池股走高，比亞迪股份漲超6%，寧德時代漲超4%；MINIMAX大跌16%
+- AI前景疑慮加深，三星電子四季度股價跌34%，創2000年來最差季度
+- 寧德時代市值重返萬億！新能源車補貼擴圍疊加鋰電產能調控，板塊集體爆發
+- 告別「賣鏟人」神話？華爾街預言：明年AI贏家要變……
+- 2027年，美股AI牛市還有多大空間？華爾街押注下一輪領漲者
+- QQQ於50與200天線之間徘徊，會向上還是向下突破？從這兩個關鍵位看線索
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 加密货币: Yahoo Finance (EN), 富途资讯 (繁中)
-- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
-- 美国关税: Yahoo Finance (EN)
+- 黄金/大宗: Yahoo Finance (EN), SCMP (EN/中)
+- 美国关税: SCMP (EN/中)
 - 油价/霍尔木兹: Yahoo Finance (EN)
+- 加密货币: Yahoo Finance (EN)
+- 美联储: Yahoo Finance (EN)
+- 中国/欧盟: SCMP (EN/中)
 
 --- 粘贴结束 ---
