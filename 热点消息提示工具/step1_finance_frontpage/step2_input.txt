@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026122920
+抓取时间: 2026123009
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 31m
-- In Cuba, the White House could have a simpler economic picture than in Iran
-- Disney's healthcare cuts expose a growing nightmare for American workers
-- US strikes Cuba as Trump cites 'imminent threat', lowering stocks
-- Disney's healthcare cuts expose a growing nightmare for American workers
-- US strikes Cuba as Trump cites 'imminent threat', lowering stocks
-- Megaspeed now faces criminal charges in Singapore
-- Musk is getting the Nvidia treatment most companies only dream of
-- Pentagon removes Chinese memory linchpin CXMT from blacklist
-- Veteran investor warns of a bigger shock to markets than 'complacency'
-- Worst December since 1981 hits munis as investors yank cash
-- Trump brands Fed the US's 'biggest, most dangerous enemy'
+- U.S. markets closed
+- Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped
+- Stocks slip as investors weigh Trump's next move with Cuba
+- Selling early access to Trump posts likely illegal, judge says
+- Stocks slip as investors weigh Trump's next move with Cuba
+- Selling early access to Trump posts likely illegal, judge says
+- Trump Account holders to see SpaceX stock Wednesday
+- Elon Musk clarifies SpaceX's relationship with Nvidia
+- From Firmus debacle to CXMT blockbuster: Asia's IPOs of 2026
+- Oil prices dip despite Gulf tanker attacks
+- Nissan stock on track for its worst year since 2008
+- Bitcoin's 45% crash may be hiding an even bigger threat to crypto
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Chinese AI companion app barred by Apple scores $1B value
-- Korea's world-beating stock rally turns into AI cautionary tale
-- Semiconductor stocks post wildest year since the dot-com bust
-- Palantir CEO Alex Karp sends strong warning to wealthy Americans
+- Google Gemini hack: Hacker stole code from 2 AI models, company says
+- AI chip equipment leaders: fundamentals and valuations
+- DeepSeek beat OpenAI and Anthropic in a $1,000 test: What it means for the AI trade
+- XPeng CEO says humanoid robots may outpace car profits
 - Popular
-- Jim Cramer calls major tech stock a 'buy, buy, buy'
-- Nvidia stock price in 2030: What a $1,000 investment could be worth
+- Warren Buffett candy store closes after 45 years
+- Musk is giving kids more SpaceX shares Wednesday. How to get them.
 
 ## Benzinga (EN)
 
@@ -37,29 +37,29 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- Chinese shipyards capture 94% of global car carrier orders amid EV export boom
-- Science
-- China’s Optics Valley star physicist falls under investigation
-- Tech War
-- Moore Threads targets US-China computing gap with new 256-chip AI system
-- Business
-- Hong Kong home prices fall for second straight month as rents hit record high
+- Young Chinese officials warned to put party and country ahead of own ambitions
+- Diplomacy
+- China’s military build-up raises crisis risk with US and allies, Pentagon warns
+- Law and Crime
+- Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million
+- China Business
+- From comfort food to global chain: Chinese ‘malatang’ king’s South Korea test
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Record orders for specialised vehicle carriers highlight the growing global reach of Chinese carmakers.
-- Forecasts from major property agencies and financial institutions point to an average increase of about 4.5 per cent in home prices in 2027.
-- Policy
-- Air China’s Cuba flight remains on track despite US strikes. Will it take off?
-- The Chinese flag carrier has yet to alter its Wednesday service to Havana, even as other international airlines suspend flights.
-- Money
-- 8 of mainland’s 10 richest people lost wealth this year. Who defied the trend?
-- Midea’s He Xiangjian and ByteDance’s Zhang Yiming gained ground amid AI stock swings, with analysts saying 2027 may favour traditional sectors.
-- Global Economy
-- How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?
+- People’s Daily commentary says frustrated careerists may sink into the ‘abyss of corruption’.
+- China’s Yangguofu Group has almost 7,000 restaurants worldwide, but its focus is on quality, while ensuring franchised outlets can thrive.
+- ‘More powerful than rare earths’: China has plenty of ways to hit back at the US
+- Academic who has advised Beijing says it ‘still has cards to play’, including pharmaceutical ingredients and power transformers.
+- US and China clash at UN Security Council over strikes on Cuba
+- Beijing rejects claims of Chinese military and intelligence sites on the island, while US allies question the justification for the attack.
+- Banking & Finance
+- How hedge funds, quant firms may fuel Hong Kong’s two-speed office recovery
+- New tax perks could lure more fund managers to Central, even as non-core areas lag and single-sector risks mount, analysts say.
+- Tech
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 渣打月内二度故障,网络安全兼加息忧虑银行股点部署?
+- 市监总局明年深入整治内卷式竞争，科技股应如何部署？
 - 京沪高铁首开直达车 全程4小时8分钟
 - 马来亚银行遭网攻 未授权转移逾百万
 - 老潘“后路”失灵，难逃“虽远必税”？
@@ -84,31 +84,31 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 年度盘点｜北水年内净买港股超4500亿港元：腾讯登顶、阿里垫底、AI新秀上位
-- 美古局勢稍緩，特朗普稱美軍已實現此次行動的軍事目標，警告古巴：可能「一路幹到底」
-- 伯恩斯坦：美軍打擊古巴，美國軍工股未必受益
-- NAND價格或已見頂！三星、SK海力士據傳雙雙收緊擴產計劃
-- AI基建投資熱潮能持續多久？Evercore聚焦2028年
+- 富途早報 | 美國新國會開局即擬限制特朗普海外動武；五大AI巨頭CEO 2月9日赴國會作證；英偉達AI芯片市場地位迎挑戰，SpaceX申請部署605顆衛星；次日凌晨03:00聯儲局將公佈12月貨幣政策會議紀要
+- 史無前例！美國五大AI巨頭CEO首次同台，2月9日直面民主黨主導的國會質詢
+- 美股收盤 | 三大指數連續第二日收跌，標普500觸發4月以來首次死叉；芯片指數下挫，美光跌超4%；多隻網安股再創新高；美債收益率升破5%
+- 每買100美元就賣出97美元，美股個人投資者還會在大跌時接盤嗎？
+- 440億美元七年期美債拍賣需求疲弱，尾差創三年最大，投標倍數降至五年最低
 - 一Click即睇2026大回顧！
-- 國務院國資委有關負責同志就健全中央企業常態化穩市機制答記者問：將加大回購增持力度
-- 北水減倉港股超24億港元，淨買入農業銀行近7億港元，淨賣出藥明生物近2億港元
+- 成交額TOP20｜Anthropic等五大AI公司CEO將齊赴美國國會作證；IONQ逆勢大漲8%，公司獲納入標普中盤400指數；SpaceX申請部署605顆衛星
+- NAND價格或已見頂！三星、SK海力士據傳雙雙收緊擴產計劃
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 「大空頭」Burry：AI泡沫已破，但現在還不是做空英偉達的時候
-- 富途期貨日報｜美國對古巴動武，美元與美債收益率齊升；美伊談判前景黯淡，WTI原油重返81美元；白銀期貨主連漲超2.5%
-- 黃金明年還有新低？貴金屬巨頭的答案是：先熬過上半年，再等V形反彈
-- 硬剛白宮兩年，聯儲局守住了獨立性，卻消不掉質疑聲
-- 期權收租｜期權異動超2100萬美元，英特爾收復20日均線
-- 從關稅驚魂到英偉達單日暴漲31%！五圖復盤2026年「特朗普交易」，總統發帖還能左右華爾街嗎？
-- 收市速睇 | 三大指數齊漲，恒指漲0.5%；半導體股走高，瑤芯微上市首日大漲超94%，華虹宏力漲超4%；光通信股走強，中際旭創漲近7%
-- 暗盤情報 | 「端側AI芯片產品提供商」曦華科技暗盤現漲近101%，一手賺3917港元
-- 暗盤情報 | 「存儲芯片供應商」芯天下暗盤現漲近72%，一手賺2712港元
-- 日元逼近年內低點，日本散戶押注干預，多家機構爲何認爲還沒到出手時機？
+- 報道：蘋果初步批准三星顯示M17 OLED材料套裝，擬用於iPhone 20週年款
+- Coinbase等平台「股票永續合約」被叫停！美國法官：風險太大，7天內暫停
+- 美股三大指數集體收跌，道指跌0.05%，納指跌0.61%，標普500指數跌0.34%。存儲概念走低，美光跌超4%，SK海力士跌超3%。
+- 美襲古巴遭多國批評，聯合國安理會緊急開會，中俄強烈譴責，英國不支持美動武
+- 英偉達AI霸權鬆動：谷歌預計明年芯片產量追平，客戶轉向谷歌和AMD，黃仁勳麻煩繼續
+- 馬斯克要把「星鏈」搬上月球！SpaceX申請部署605顆衛星，打造地月高速通信網絡
+- 谷歌聖誕節遭黑客入侵，兩款Gemini 4模型代碼被盜，硅谷AI安全警報拉響
+- 美國樓市降溫：10月FHFA房價意外下跌0.6%，實際房價連續17個月下跌
+- SpaceX提交Lunarlink月球通信網絡申請，擬發射605顆衛星搭建月球通信網絡
+- 投資60多年才真正弄懂複利和時間！《長線制勝》作者埃利斯最新長談，如何通向理性的投資決策……
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 伊朗/中东: Yahoo Finance (EN)
-- 黄金/大宗: Yahoo Finance (EN)
-- 美联储: Yahoo Finance (EN)
-- 中国/欧盟: SCMP (EN/中)
+- 加密货币: Yahoo Finance (EN), 富途资讯 (繁中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中)
+- 美国关税: Yahoo Finance (EN)
+- 油价/霍尔木兹: Yahoo Finance (EN)
 
 --- 粘贴结束 ---
