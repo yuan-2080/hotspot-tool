@@ -7,8 +7,8 @@
 你是港美股热点运营助手，服务于一个在中国做港美股内容运营的团队。
 你的输出将直接发到 Slack 群，供团队确认当日运营优先级，无需再二次加工。
 
-**当前模式：晚间**
-**覆盖时间段：今日08:00 - 20:00（美股开盘前）**
+**当前模式：早间**
+**覆盖时间段：昨日22:00 - 今日09:00（美股隔夜收盘）**
 
 ---
 
@@ -30,7 +30,7 @@
 ## 输出格式（严格遵守）
 
 第一行输出标题，固定为（直接复制，不修改任何字）：
-`晚间热点线索 · 2026年12月30日`
+`早间热点线索 · 2026年12月31日`
 
 空一行后，输出正文条目，每条格式：
 `* 事实描述（含关键数据）。仅写资讯来源中已明确发生的涨跌，不推断其他标的受到联动。标的代码直接写在正文中，结尾不另加标的列表。`
@@ -62,15 +62,15 @@
 
 ---
 
-## 晚间模式操作指令
+## 早间模式操作指令
 
-聚焦：今晚美股开盘前的运营清单。不涉及港股，只关注美股。
+聚焦：隔夜美股收盘结果 + 影响今日港股开盘的信息。
 
 重点关注（按重要性排序写入）：
-1. 盘前重要财报及初步反应（EPS/营收 vs 预期——仅限资讯来源中有明确数据）
-2. 盘前个股异动（涨跌 5% 以上 + 原因一句话）
-3. 影响今晚开盘情绪的宏观事件（Fed 官员讲话、重要数据——仅限资讯来源中明确出现）
-4. 其他值得今晚关注的美股消息
+1. 美股三大指数昨夜涨跌及核心驱动，一句话概括（必须有资讯来源支撑，不得推断）
+2. 个股重大异动（财报或重大消息驱动涨跌 5% 以上）
+3. 隔夜重要宏观数据（非农/CPI/PCE/美联储表态——仅限资讯来源中明确出现）
+4. 隔夜消息中可能影响港股相关板块的内容，重点关注：光通信、存储/HBM、半导体、中概互联网等；若有明确利好/利空驱动，须点明对应港股板块或个股
 
 ---
 
@@ -104,33 +104,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026123020
+抓取时间: 2026123109
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- U.S. markets open in 2h 30m
-- Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped
-- Selling early access to Trump posts likely illegal, judge says
-- South Korea blocks Naver's takeover of top crypto exchange
-- Selling early access to Trump posts likely illegal, judge says
-- South Korea blocks Naver's takeover of top crypto exchange
-- Stocks slip as investors weigh Trump's next move with Cuba
-- Trump Account holders to see SpaceX stock Wednesday
-- Stocks rise in thin trading ahead of Fed minutes
-- Gold holds decline as Treasury yields climb on inflation risk
-- Dollar reaches 22-month high as Fed minutes loom
-- Oil prices dip despite Gulf tanker attacks
+- U.S. markets closed
+- Fed officials eye 'gradual' hikes with a jumbo backup
+- Stocks fall with Fed minutes, Santa Claus rally in focus
+- US bans prediction market contracts tied to war, terrorism, and death
+- Stocks fall with Fed minutes, Santa Claus rally in focus
+- US bans prediction market contracts tied to war, terrorism, and death
+- Musk denies NYT report and announces Tesla-Anthropic deal
+- Mexico presses ahead on Cuba oil as Trump threat looms
+- AI could change the world and still wreck your stock portfolio in 2027
+- Bitcoin is headed for its first back-to-back losing years ever: 'The depths of despair'
+- Property taxes increased by 30% in recent years. Which states are feeling it the most?
+- AI threats send CrowdStrike and other cybersecurity stocks higher
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- The AI trade has swallowed the stock market. Investors are barely noticing
-- We dug, we pestered, we published: our favorite scoops of 2026
-- Samsung shares poised for worst quarter in 26 years on AI doubts
-- DeepSeek beat OpenAI and Anthropic in a $1,000 test: What it means for the AI trade
+- Rubrik CEO warns about the collapse of the 'cybersecurity middle'
+- Snap to pay up to $500M, overhaul platform to settle US teen addiction claims
+- Cybertruck winds down as Bezos-backed Slate builds its $24,950 truck
+- Apple's record $14.5 billion inventory raises memory chip price peak worries for Micron
 - Popular
-- Inherited a $640,000 IRA at 58? How to avoid a big tax hit
-- Musk is giving kids more SpaceX shares Wednesday. How to get them.
+- Warren Buffett candy store closes after 45 years
+- Here's what's changing for retirees in Medicare, Social Security, and more in 2027
 
 ## Benzinga (EN)
 
@@ -140,29 +140,29 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- How Etihad’s code-share deal could boost global exposure of China’s C919 jet
-- Science
-- Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft
+- US companies and 3 countries were main winners from Iran war: Chinese analysis
+- Diplomacy
+- How China hawk Mike Waltz’s new role as Trump spokesman is set to clip his wings
 - Society
-- University student, 28, arrested over Kowloon Tong MTR bomb hoax
-- Big Tech
-- China’s smartphone market set to ‘continue declining’ as US$75 subsidy cut
+- In Focus | Free shipping isn’t free: Hong Kong reckons with the costs of online shopping
+- Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes
+- Politics
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- UAE carrier will become the first foreign airline to sell seats on selected domestic C919 services operated by China Eastern.
-- The national subsidies, which are set to be removed in 2027, had acted as a ‘cushion’ propping up China’s struggling smartphone market.
+- Russia, Turkey and Oman all benefited from the conflict in different ways, according to new research.
+- One resident describes worsening electricity shortages while a visitor eyeing departure says, ‘all I can do is wait’.
+- From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power?
+- Social media has been awash with videos of China travel, shopping hauls and everyday Chinese habits this year as sentiment changes direction.
 - Policy
-- China narrows 2027 trade-in subsidies amid fiscal caution and waning returns
-- The NDRC has allocated the first batch of 40 billion yuan in ultra-long, special treasury bond funds to support the programme next year.
-- Global Economy
-- Chinese exporters face choice as India tariffs phone cases: relocate or lose out?
-- The duty follows a sharp rise in China’s share of the phone cover market and could disrupt supply chains through third countries, analysts say.
-- Economics
-- Will Trump’s offshoring review stall India’s US$100 billion hub boom?
+- Is China’s return to US coal a demand rebound, or just a chip in trade bargaining?
+- In November, China imported 78,500 tonnes of coal from the US, the first notable pickup since imports fell to negligible levels after May 2025.
+- Banking & Finance
+- All change? Hong Kong faces upheaval with 8 head regulators due to finish terms
+- Bosses of financial bodies including the SFC, MPFA, Insurance Authority, AFRC and HKEX will see their current terms expire in 2027.
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
-- 市监总局明年深入整治内卷式竞争，科技股应如何部署？
+- 内地贷款贴息政策延至明年底，边类内需股最值博？
 - 元旦假期出入境旅客 料日均236万人次年增7%
 - 伦敦20年人口净减180万 OECD居首
 - 老潘“后路”失灵，难逃“虽远必税”？
@@ -174,9 +174,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22709.03+212.94(+0.95%)
+- 恒生指数22723.81+227.72(+1.01%)
                     etnet.com.hk@copyright
-- 国企指数7725.42+78.88(+1.03%)
+- 国企指数7732.12+85.58(+1.12%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -187,30 +187,30 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 今夜凌晨3點！聯儲局年內最後一份會議紀要或透露加息節奏，市場押注1月加息概率約85%
+- 富途早報 | 聯儲局會議紀要顯示強烈加息傾向，美股三連跌；特朗普考慮重啓對伊朗大規模打擊；Anthropic曾遭遇類似谷歌的網絡攻擊；港股下午休市
+- 聯儲局會議紀要強烈鷹派：幾乎所有官員支持繼續加息，多數指出通脹回落停滯，兩人曾考慮12月加息50點子
+- 黑客盯上的不止谷歌？Anthropic被曝遭遇類似網絡攻擊未遂
+- SpaceX被曝盜用Claude訓練Grok、一度遭「斷供」，馬斯克反駁、自曝特斯拉上週與Anthropic籤長約
 - 美股投資必備！新年1月重磅大事搶先看，這些影響漲跌的日子都圈出來了
-- 比特幣從高點回撤68%，高盛：已現熊市後期特徵
-- 「薩姆規則」創始人警告：2027年，美國經濟數據的可信度將面臨三大考驗
-- SK海力士豪擲69億美元鎖定光刻機! 存儲超級週期迎分水嶺，DRAM向上、NAND向下?
-- 北水加倉港股超18億港元，淨買入農業銀行近7億港元，淨賣出MINIMAX近7億港元
-- 抵制「內卷式」競爭！京滬市監部門聯合約談美團外賣、淘寶閃購、京東外賣
+- 「數據災備」崛起？網安公司Rubrik CEO：網安是一場無止境的飢餓遊戲，所有人都會被攻擊，重點是「多快恢復」
+- 特朗普考慮重啓對伊朗大規模打擊！海湖莊園緊急磋商
 - 一Click即睇2026大回顧！
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 富途期貨日報｜API原油庫存意外大增，原油期貨跌逾1%；以太幣期貨漲近3%領漲加密；聯儲局12月紀要今晚凌晨3點公布
-- 期權收租｜專利勝訴免付13億美元，MRNA單日逆勢上漲
-- 期權收租｜納入標普中盤400指數，量子股IONQ放量突破
-- 實測騰訊小元：接入全量微信小程序後，能幫用戶辦多少事？
-- 收市速睇 | 三大指數齊漲，恒指漲1.01%；汽車、鋰電池股走高，比亞迪股份漲超6%，寧德時代漲超4%；MINIMAX大跌16%
-- AI前景疑慮加深，三星電子四季度股價跌34%，創2000年來最差季度
-- 寧德時代市值重返萬億！新能源車補貼擴圍疊加鋰電產能調控，板塊集體爆發
-- 告別「賣鏟人」神話？華爾街預言：明年AI贏家要變……
-- 2027年，美股AI牛市還有多大空間？華爾街押注下一輪領漲者
-- QQQ於50與200天線之間徘徊，會向上還是向下突破？從這兩個關鍵位看線索
+- 美股回調至何種程度，聯儲局才會重視？12月會議紀要披露官員容忍度
+- 馬斯克稱已投運超120萬塊英偉達Blackwell，其中100萬塊是GB300
+- 美股收盤 | AI交易擔憂與聯儲局鷹派信號共振，股指三連跌；網安股升勢不歇，PANW、CRWD漲3%；美元漲破107；國際油價五連跌
+- 自研芯片還不夠？OpenAI硬件副總裁：不排除自建晶圓廠，實現徹底的垂直整合
+- 零部件庫存只夠一天？Cox警告：若美國對加拿大加稅，北美汽車組裝廠或在數週內停產
+- 成交額TOP20｜Palantir強勢十連陽，股價創新高；特斯拉上海超級工廠年產量首破百萬輛；網安股升勢不止，PANW、CRWD漲3%
+- 美股三大指數集體收跌，道指跌0.98%，納指跌0.83%，標普500指數跌0.84%，熱門科技股普跌，英偉達、Meta跌超2%，博通、谷歌跌超1%。
+- 韓國擬砸逾9萬億韓元追趕前沿AI，瞄準10萬億參數大模型，擬部署1萬塊英偉達Rubin GPU
+- AI巨頭接連遇襲！報道：Anthropic遭遇類似谷歌的網絡攻擊，但黑客並未得逞
+- 滙豐調查：新興市場投資者信心跌至兩年最低，美國高利率和AI熱潮消退是兩大擔憂
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
-- 黄金/大宗: Yahoo Finance (EN), SCMP (EN/中)
-- 美国关税: SCMP (EN/中)
+- 伊朗/中东: SCMP (EN/中), 富途资讯 (繁中)
+- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
 - 油价/霍尔木兹: Yahoo Finance (EN)
 - 加密货币: Yahoo Finance (EN)
 - 美联储: Yahoo Finance (EN)
