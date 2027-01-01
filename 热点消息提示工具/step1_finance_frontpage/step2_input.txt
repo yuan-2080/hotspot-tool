@@ -1,33 +1,33 @@
 --- 以下可直接粘贴到《热点摘要》全面版 Prompt 的「资讯来源/粘贴内容」---
 
 【财经头版多站汇总】
-抓取时间: 2026123109
+抓取时间: 2027010109
 
 ## Yahoo Finance (EN)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - U.S. markets closed
-- Fed officials eye 'gradual' hikes with a jumbo backup
-- Stocks fall with Fed minutes, Santa Claus rally in focus
-- US bans prediction market contracts tied to war, terrorism, and death
-- Stocks fall with Fed minutes, Santa Claus rally in focus
-- US bans prediction market contracts tied to war, terrorism, and death
-- Musk denies NYT report and announces Tesla-Anthropic deal
-- Mexico presses ahead on Cuba oil as Trump threat looms
-- AI could change the world and still wreck your stock portfolio in 2027
-- Bitcoin is headed for its first back-to-back losing years ever: 'The depths of despair'
-- Property taxes increased by 30% in recent years. Which states are feeling it the most?
-- AI threats send CrowdStrike and other cybersecurity stocks higher
+- Indexes notch single-digit gains in 2026 despite late-year slump
+- China sets framework for retaliation against sanctions
+- Trump plans 35% tariff on Canadian vehicles and parts
+- China sets framework for retaliation against sanctions
+- Trump plans 35% tariff on Canadian vehicles and parts
+- IRS tax changes: Moves to make before Dec. 31
+- Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go
+- The stock market was supposed to soar in 2026. What went wrong?
+- Diversified investing again trails stocks in volatile year
+- Markets used to discount geopolitics. In 2026, that changed.
+- Copper prices jump worldwide after Trump's new tariff
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
 - Top Stories
 - Markets & Economy
 - Tech & AI
-- Rubrik CEO warns about the collapse of the 'cybersecurity middle'
-- Snap to pay up to $500M, overhaul platform to settle US teen addiction claims
-- Cybertruck winds down as Bezos-backed Slate builds its $24,950 truck
-- Apple's record $14.5 billion inventory raises memory chip price peak worries for Micron
+- Reddit CEO thinks AI will bring more jobs, not fewer
+- Tesla stock suffers second-worst annual decline of all time
+- Datadog breach shows hackers coming for cybersecurity watchdogs
+- Palantir stock hits record high as its biggest Pentagon contract surges
 - Popular
-- Warren Buffett candy store closes after 45 years
-- Here's what's changing for retirees in Medicare, Social Security, and more in 2027
+- Tesla shows Optimus V3 in action for the first time
+- Why Amazon stock crushed Microsoft, Alphabet, Meta, and Oracle in 2026
 
 ## Benzinga (EN)
 
@@ -37,31 +37,31 @@
 ## SCMP (EN/中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - Breaking China, Asia, HK News, Opinions and Insights
-- US companies and 3 countries were main winners from Iran war: Chinese analysis
-- Diplomacy
-- How China hawk Mike Waltz’s new role as Trump spokesman is set to clip his wings
+- Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed
+- Science
+- The future of AI is in China, says computational psychologist Michal Kosinski
+- 5 years on, Chinese graduate’s killing in Chicago still unresolved
 - Society
-- In Focus | Free shipping isn’t free: Hong Kong reckons with the costs of online shopping
-- Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes
-- Politics
+- Hong Kong welcomes 2027 as John Lee says city will ‘shine even brighter’
+- Economy, Trade & Business
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- Russia, Turkey and Oman all benefited from the conflict in different ways, according to new research.
-- One resident describes worsening electricity shortages while a visitor eyeing departure says, ‘all I can do is wait’.
-- From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power?
-- Social media has been awash with videos of China travel, shopping hauls and everyday Chinese habits this year as sentiment changes direction.
-- Policy
-- Is China’s return to US coal a demand rebound, or just a chip in trade bargaining?
-- In November, China imported 78,500 tonnes of coal from the US, the first notable pickup since imports fell to negligible levels after May 2025.
-- Banking & Finance
-- All change? Hong Kong faces upheaval with 8 head regulators due to finish terms
-- Bosses of financial bodies including the SFC, MPFA, Insurance Authority, AFRC and HKEX will see their current terms expire in 2027.
+- More BOJ rate increases and returning domestic capital could support the yen, but a strong US dollar remains a key obstacle, analysts say.
+- Chief executive pledges to boost the economy and improve livelihoods as crowds gather at Victoria Harbour for the New Year’s Eve fireworks.
+- Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move
+- New legislation bans Chinese carmakers from the US until at least 2042 and helps to support America in crucial space race with Beijing.
+- China Economy
+- ‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs
+- Washington’s new tariffs on refined copper have pushed up global prices, and China is feeling the effects due to its huge demand and low inventory.
+- Hongkongers face wave of fee increases in 2027, from power to parking to bus fares
+- Households and motorists feel the pinch first, while NGO warns more struggling residents may seek free food as living costs climb.
+- Business
 
 ## 经济通 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
 - 沪深港通 热点观察国际动态【FOCUS】
 - 内地贷款贴息政策延至明年底，边类内需股最值博？
-- 元旦假期出入境旅客 料日均236万人次年增7%
-- 伦敦20年人口净减180万 OECD居首
+- 新购新能源车最高补贴1.3万 促车市复苏
+- 美禁飞令范围 缩窄至古巴东部
 - 老潘“后路”失灵，难逃“虽远必税”？
 - 指数环球商品外汇
 - 国金观点
@@ -71,9 +71,9 @@
 - 环球基金：
 - ETF：
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 恒生指数22723.81+227.72(+1.01%)
+- 恒生指数22773.48+49.67(+0.22%)
                     etnet.com.hk@copyright
-- 国企指数7732.12+85.58(+1.12%)
+- 国企指数7753.47+21.35(+0.28%)
                     etnet.com.hk@copyright
 - 理财/管理
 - 时尚艺术
@@ -84,33 +84,33 @@
 
 ## 富途资讯 (繁中)
 头版/首屏 (信息来自头版首屏，优先级最高，仅标题无摘要):
-- 富途早報 | 聯儲局會議紀要顯示強烈加息傾向，美股三連跌；特朗普考慮重啓對伊朗大規模打擊；Anthropic曾遭遇類似谷歌的網絡攻擊；港股下午休市
-- 聯儲局會議紀要強烈鷹派：幾乎所有官員支持繼續加息，多數指出通脹回落停滯，兩人曾考慮12月加息50點子
-- 黑客盯上的不止谷歌？Anthropic被曝遭遇類似網絡攻擊未遂
-- SpaceX被曝盜用Claude訓練Grok、一度遭「斷供」，馬斯克反駁、自曝特斯拉上週與Anthropic籤長約
-- 美股投資必備！新年1月重磅大事搶先看，這些影響漲跌的日子都圈出來了
-- 「數據災備」崛起？網安公司Rubrik CEO：網安是一場無止境的飢餓遊戲，所有人都會被攻擊，重點是「多快恢復」
-- 特朗普考慮重啓對伊朗大規模打擊！海湖莊園緊急磋商
+- 美股收盤 | 三大股指四連跌收官2026，全年漲幅創四年來最小；銅礦股逆勢上漲，麥克莫蘭銅金漲逾12%；油價飆升；通脹預期重挫美債，美元全年漲超9%
+- 前有AI基建狂浪，後有特朗普關稅！全球搶銅潮再起，紐銅一度狂飆19%，銅礦股瘋漲
+- 布油盤中漲超7%！特朗普被曝考慮再次大規模打擊伊朗，後稱尚未決定動武
 - 一Click即睇2026大回顧！
+- 哈塞特：特朗普相信沃什能「駕馭聯儲局內部各方」，2027年美國經濟有望延續近3%增長
+- 成交額TOP20｜蘋果年漲逾24%，領跑7巨頭；特斯拉有望終結銷量兩連跌，衝擊年度交付新紀錄；微軟AI掌門人預言超級智能27年底前到來
+- 美股三大指數集體收跌，道指跌0.89%，納指跌0.96%，標普500指數跌0.9%，Anthropic跌超5%，微軟、英偉達、博通跌超1%。
+- 2026年美股贏家輸家大洗牌，能源股狂飆40%領跑，AI交易退潮、價值股逆襲
 其他 (首页其他位置，按重要性排序，仅标题无摘要):
-- 美股回調至何種程度，聯儲局才會重視？12月會議紀要披露官員容忍度
-- 馬斯克稱已投運超120萬塊英偉達Blackwell，其中100萬塊是GB300
-- 美股收盤 | AI交易擔憂與聯儲局鷹派信號共振，股指三連跌；網安股升勢不歇，PANW、CRWD漲3%；美元漲破107；國際油價五連跌
-- 自研芯片還不夠？OpenAI硬件副總裁：不排除自建晶圓廠，實現徹底的垂直整合
-- 零部件庫存只夠一天？Cox警告：若美國對加拿大加稅，北美汽車組裝廠或在數週內停產
-- 成交額TOP20｜Palantir強勢十連陽，股價創新高；特斯拉上海超級工廠年產量首破百萬輛；網安股升勢不止，PANW、CRWD漲3%
-- 美股三大指數集體收跌，道指跌0.98%，納指跌0.83%，標普500指數跌0.84%，熱門科技股普跌，英偉達、Meta跌超2%，博通、谷歌跌超1%。
-- 韓國擬砸逾9萬億韓元追趕前沿AI，瞄準10萬億參數大模型，擬部署1萬塊英偉達Rubin GPU
-- AI巨頭接連遇襲！報道：Anthropic遭遇類似谷歌的網絡攻擊，但黑客並未得逞
-- 滙豐調查：新興市場投資者信心跌至兩年最低，美國高利率和AI熱潮消退是兩大擔憂
+- 比特幣年內重挫42%，2027年恐難翻身？聯儲局加息、量子計算威脅揮之不去，渣打將目標價砍半
+- 通脹擔憂扼殺「聖誕行情」！美股年末四連跌，創1996年以來最差收官日
+- Gamma「緩衝墊」消失，美股直面宏觀風險，標普跌破7300點或引發年末拋售
+- 報道：英偉達擬投68億美元支持三星電機建廠，加碼AI芯片先進封裝基板產能
+- 押注下一代光刻機！三星擬2027年驗證High-NA EUV，劍指2028年全球首家用於DRAM量產
+- 新年寄語 | 富途資訊祝您2027年順風順水，好運連連，萬事勝意✨
+- 年度爆火推文：如何在一天之內改變你的一生
+- Model Y再扛增長大旗！特斯拉有望終結銷量兩連跌，衝擊年度交付新紀錄
+- 美股開市：三大指數小幅下跌，英偉達跌近1%
+- 唯一確定的是「不確定」！德銀CIO展望2027十大投資主題：AI敘事外溢、電力成「新黃金」，黃金避險邏輯回歸……
 
 --- 跨站重点主题（多站出现=更重要）---
 - 科技/个股: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
+- 中国/欧盟: Yahoo Finance (EN), SCMP (EN/中), 富途资讯 (繁中)
 - 伊朗/中东: SCMP (EN/中), 富途资讯 (繁中)
-- 就业数据: Yahoo Finance (EN), SCMP (EN/中)
-- 油价/霍尔木兹: Yahoo Finance (EN)
-- 加密货币: Yahoo Finance (EN)
-- 美联储: Yahoo Finance (EN)
-- 中国/欧盟: SCMP (EN/中)
+- 美国关税: Yahoo Finance (EN), SCMP (EN/中)
+- 油价/霍尔木兹: SCMP (EN/中)
+- 就业数据: Yahoo Finance (EN)
+- 美联储: SCMP (EN/中)
 
 --- 粘贴结束 ---
